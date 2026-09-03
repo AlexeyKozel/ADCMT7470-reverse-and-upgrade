@@ -1,0 +1,180 @@
+{
+  "schema": "adcmt7470-addt-word-format-v3",
+  "status": "wire/storage CONFIRMED; observed DCV B-A convention STRONG; native DCV arithmetic owner OPEN",
+  "sources": [
+    {
+      "path": "derived/firmware/M29W400B_U17_ADC7470_A01_wordswap16.bin",
+      "sha256": "A3AFB8541B332B82BFD7213661A45C8D6816C2251DBF9915BBAEB64A30DD9F03"
+    },
+    {
+      "path": "derived/protocol/WIRE_TIMING_MARGINS.json",
+      "sha256": "586EF8E1F250486EE1BCF4DD932FA389397DDFFFBBFE620A1E8A0ED0A6DC7D87"
+    },
+    {
+      "path": "derived/protocol/PAIRED_ADDT_DIFFERENCE.json",
+      "sha256": "274ABF5BB7EF538623247B4D3697FE75F52635DC0A8B95638A0809FEFFE4EECA"
+    },
+    {
+      "path": "derived/protocol/DCV_OVERLOAD_RESULT_BOUNDARY.json",
+      "sha256": "F3D8674A1F111072846B33CA5801A42ACE62D13A96E3A4B27F7867B44FA2B006"
+    },
+    {
+      "path": "derived/firmware/RESULT_LOOP_CONTEXT.json",
+      "sha256": "5AFA76F5922B06B96553BEF7A24A001C5F3EEB5636C72E3718D3BAD61E756E67"
+    }
+  ],
+  "wire_frame": {
+    "grammar": "0 framing bit + payload[31:0] MSB-first + 0 framing bit",
+    "payload_width_bits": 32,
+    "valid_frame_count": 749,
+    "bit31_is_first_payload_bit": true,
+    "outer_zero_bits_are_payload": false,
+    "direct_corpus_validation": {
+      "source_count": 7,
+      "total_frame_count": 750,
+      "valid_frame_count": 749,
+      "valid_width_bits": 34,
+      "payload_width_bits": 32,
+      "outer_bits": [
+        0,
+        0
+      ],
+      "sources": [
+        {
+          "path": "analysis/logic_analyzer/100PLC_to_1PLC/ADDT_words.json",
+          "sha256": "9BB80A8170009B32969EBB1326BC7952B096C56EF3CC2F1A63791DBC92DE5D97",
+          "frame_count": 3,
+          "valid_frame_count": 3
+        },
+        {
+          "path": "analysis/logic_analyzer/COLDSTART/ADDT_words.json",
+          "sha256": "A15AED4BB8473DA445228F6E40E84FEAB7A22DD6A9DD7E811950F42643E092B3",
+          "frame_count": 115,
+          "valid_frame_count": 114
+        },
+        {
+          "path": "analysis/logic_analyzer/DCV_NEGATIVE_OVERLOAD/ADDT_words.json",
+          "sha256": "12BC08D3C294B241E9A42CDB717496006612556071305D9FB6F7EE2A5B0F21C0",
+          "frame_count": 2,
+          "valid_frame_count": 2
+        },
+        {
+          "path": "analysis/logic_analyzer/DCV_POSITIVE_OVERLOAD/ADDT_words.json",
+          "sha256": "F68BE6CD183CC63A425B0A20E35CD7CEDC06C29BAE45CCCE25E0A5E53F1F459E",
+          "frame_count": 2,
+          "valid_frame_count": 2
+        },
+        {
+          "path": "analysis/logic_analyzer/INT_TEMP_LM35/ADDT_words.json",
+          "sha256": "DCB9EE11666B8F9A57433892F10DA5DAA38272ECDFEFF4C24DE84C7ED0F760D2",
+          "frame_count": 2,
+          "valid_frame_count": 2
+        },
+        {
+          "path": "analysis/logic_analyzer/INTCAL_DCV/ADDT_words.json",
+          "sha256": "9A7443241E91F89D46B73D84B4E13A321AB66BE4BBA60A8C93016AB291BDF81A",
+          "frame_count": 203,
+          "valid_frame_count": 203
+        },
+        {
+          "path": "analysis/logic_analyzer/INTCAL_OHM/ADDT_words.json",
+          "sha256": "B1E666D36DBE3F09FFBB986C3DD8370CFA5A4B1FEBFF40AAFD872EB370F82EFE",
+          "frame_count": 423,
+          "valid_frame_count": 423
+        }
+      ]
+    }
+  },
+  "controller_representation": {
+    "type": "uint32_t",
+    "endianness": "wire MSB-first; H8 big-endian native u32",
+    "mmio_read": "MOV.L @0x00400000,ER0 at 1093A6",
+    "byte_swap": false,
+    "mask_before_store": false,
+    "sign_extension_before_store": false,
+    "record_layout": "{meta0:u16, meta2:u16, raw:u32 at +4}"
+  },
+  "paired_result": {
+    "formula": "int32((raw_B - raw_A) mod 2^32)",
+    "status": "STRONG observed wire/controller convention; not a confirmed native DCV causal chain",
+    "coldstart_zero_volt_pair_count": 23,
+    "coldstart_difference_summary": {
+      "min": 19,
+      "max": 142,
+      "mean": 80.26086956521739,
+      "median": 82
+    },
+    "example": {
+      "a": "493F70FF",
+      "b": "493F7132",
+      "difference": 51
+    },
+    "positive_overload": {
+      "a": "09971791",
+      "b": "493F993D",
+      "difference": 1068007852
+    },
+    "negative_overload": {
+      "a": "8660C575",
+      "b": "493F966B",
+      "difference": -1025584906
+    }
+  },
+  "native_subtraction_scope": {
+    "sub_l_instruction_sites": [
+      "11E65C",
+      "11E78C"
+    ],
+    "sub_l_context_anchors": [
+      "11E652",
+      "11E782"
+    ],
+    "confirmed_dispatch_selector": 2,
+    "confirmed_function": "4W_OHM",
+    "dcv_selector": 0,
+    "dcv_targets": [
+      "11E05C",
+      "11E2F4"
+    ],
+    "dcv_native_b_minus_a_owner": "OPEN",
+    "status": "CONFIRMED dispatch correction from RESULT_LOOP_CONTEXT v5; selector0 has separate table-derived SUB.L, not visible raw A/B subtraction"
+  },
+  "negative_boundaries": [
+    "a single raw ADDT word is not a complete measurement on demonstrated paired routes",
+    "raw bit31 alone is not a positive/negative overload classifier",
+    "no embedded status field is extracted by the generic U17 receive path",
+    "wire ADDT to exact MMIO/FIFO word identity is OPEN without simultaneous bus capture",
+    "A/B physical names, metrological gain/offset and overload thresholds remain OPEN"
+  ],
+  "firmware_slices": [
+    {
+      "address_range": "10939A..1093B3",
+      "sha256": "E6295132F15E41DD42C62A6E97516F9D71D83ADA796031654F8D0DDE8FDC38F0"
+    },
+    {
+      "address_range": "109DD4..109E1F",
+      "sha256": "DA6575831BBFB9681CDE072264682C189453ED532CCE386F77B9EAD75D6BA838"
+    },
+    {
+      "address_range": "11E65C..11E673",
+      "sha256": "9767324CEAF1594A52F2F76F299E33FB8CF0E83E831E24C398774C76F2BA7238"
+    },
+    {
+      "address_range": "11E78C..11E7A3",
+      "sha256": "CCF4E6DC43D9301A58E6807155C6803729226092210000F2ED1F17B19CB9AFD3"
+    },
+    {
+      "address_range": "11E80A..11E82F",
+      "sha256": "342F8FB902467CF082FBB0ACCE9DDF3BB336AD9027536F811F7BD8114B5929D8"
+    },
+    {
+      "address_range": "1214FC..12151B",
+      "sha256": "A13CA535D4CC2B1BB83261B9611ACCA34540468626A0F32A6D64A9E3549D9C74"
+    },
+    {
+      "address_range": "14047C..14049B",
+      "sha256": "1EE32E05369A53D67E6EE9C312A528DE5CDF890424FDE4E33628C55E863D908C"
+    }
+  ],
+  "replacement_rule": "store every payload losslessly as uint32; bind to an acquisition epoch; for a demonstrated paired route subtract B-A modulo 2^32 then interpret int32; apply calibration, aggregation and status policy only afterward"
+}

@@ -1,0 +1,169 @@
+{
+  "schema": "adcmt7470-control-bit-state-map-v1",
+  "instrument": "ADCMT 7470 A01",
+  "date": "2026-08-31",
+  "scope": "OFFLINE_ONLY",
+  "conclusion": {
+    "observed_logical_state_map": "NEAR_COMPLETE_FOR_CAPTURED_MODES",
+    "generative_physical_bit_to_relay_map": "NOT_IDENTIFIABLE",
+    "controller_use": "EXACT_OBSERVED_RECIPE_REPLAY_ONLY_FOR_UNRESOLVED_FAMILIES"
+  },
+  "physical_matrix_identifiability": {
+    "settled_rows": 8,
+    "measured_binary_columns": 15,
+    "gf2_rank": 4,
+    "baseline_differential_rank": 3,
+    "nullity": 11,
+    "identical_columns": [["K1", "K9"], ["K2", "K10"], ["K3", "K20"]],
+    "always_zero_columns": ["K6", "K12", "K13", "K14", "K15", "K16", "K17"],
+    "not_measured_latching": ["K7", "K8", "K11"]
+  },
+  "families": {
+    "08": {
+      "type": "STATEFUL_STAGED_TRANSITION",
+      "fields": {
+        "bit0": {"wire_role": "FRONT_FINAL_CONTEXT", "physical": "K1_K9_ON_K2_K10_OFF_GROUP", "status": "STRONG_GROUP_ASSOCIATION"},
+        "bit1": {"wire_role": "REAR_FINAL_CONTEXT", "physical": "K2_K10_ON_K1_K9_OFF_GROUP", "status": "STRONG_GROUP_ASSOCIATION"},
+        "bit2": {"wire_role": "FRONT_TRANSITION_PULSE", "physical": "K7_K11_COMMON_PHYSICALLY_INSEPARABLE_COIL_DRIVER_DIRECTION", "status": "EXTERNALLY_VERIFIED_PARALLEL_COILS; EXACT_SET_RESET_LABEL_OPEN"},
+        "bit3": {"wire_role": "REAR_TRANSITION_PULSE", "physical": "K7_K11_COMMON_PHYSICALLY_INSEPARABLE_OPPOSITE_COIL_DRIVER_DIRECTION", "status": "EXTERNALLY_VERIFIED_PARALLEL_COILS; EXACT_SET_RESET_LABEL_OPEN"},
+        "bit4": {"wire_role": "LGU0_ASSOCIATED_PULSE", "physical": "K8_COIL_CANDIDATE", "status": "OBSERVED_CORRELATION_DIRECT_COIL_OPEN"},
+        "bit5": {"wire_role": "LGU1_ASSOCIATED_PULSE", "physical": "K8_OTHER_COIL_CANDIDATE", "status": "OBSERVED_CORRELATION_DIRECT_COIL_OPEN"},
+        "bits6_7": {"wire_role": "PRESERVED_OR_UNVARYING", "physical": "OPEN", "status": "OPEN"}
+      },
+      "exact_sequences": {
+        "front": ["0804", "0805", "0801"],
+        "rear": ["0808", "080A", "0802"],
+        "lgu0_front": ["0811", "0801"],
+        "lgu0_rear": ["0812", "0802"],
+        "lgu1_front": ["0821", "0801"],
+        "lgu1_rear": ["0822", "0802"]
+      },
+      "terminal_relay_coupling": {
+        "K7_role": "FRONT_REAR_2W_LO_AND_GUARD",
+        "K11_role": "FRONT_REAR_4W_LO",
+        "set_coils_paralleled": true,
+        "reset_coils_paralleled": true,
+        "shared_driver_pair": true,
+        "control_relation": "COMMON_AND_PHYSICALLY_INSEPARABLE",
+        "independent_K7_K11_state_possible": false,
+        "status": "EXTERNALLY_VERIFIED_CONTINUITY",
+        "open": "exact family08 bit2/bit3 to relay datasheet SET/RESET label polarity"
+      },
+      "boundary": "STATEFUL_PULSE_PLUS_TERMINAL_CONTEXT; NO_STANDALONE_SYNTHESIS"
+    },
+    "09": {
+      "type": "CALIBRATION_BANK_SELECTOR",
+      "fields": {
+        "bit0": {"candidate": "VOLTAGE_CALIBRATION_ROUTE_OR_K12", "status": "INFERRED_UNRESOLVED"},
+        "bit1": {"candidate": "K6_OR_COMMON_BANK_ENABLE", "status": "STRONG_FUNCTIONAL_CANDIDATE_DIRECT_OWNER_OPEN"},
+        "bit2": {"functional": "K13_1MOHM", "status": "STRONG"},
+        "bit3": {"functional": "K14_100KOHM", "status": "STRONG"},
+        "bit4": {"functional": "K15_10KOHM", "status": "STRONG"},
+        "bit5": {"functional": "K16_1KOHM", "status": "STRONG"},
+        "bit6": {"functional": "K17_100OHM", "status": "STRONG"},
+        "bit7": {"functional": "PRESERVED_MASK_FIELD", "status": "OPEN"}
+      },
+      "effective_words": {
+        "0906": "K6_CANDIDATE_PLUS_K13_1MOHM",
+        "090A": "K6_CANDIDATE_PLUS_K14_100KOHM",
+        "0912": "K6_CANDIDATE_PLUS_K15_10KOHM",
+        "0922": "K6_CANDIDATE_PLUS_K16_1KOHM",
+        "0942": "K6_CANDIDATE_PLUS_K17_100OHM"
+      },
+      "observed_design_rank": 5,
+      "observed_field_count": 6,
+      "null_relation": "b1 XOR b2 XOR b3 XOR b4 XOR b5 XOR b6 = 0"
+    },
+    "10_11": {
+      "type": "U1_INPUT_SELECTOR",
+      "states": {
+        "1001_11C0": {"pin": "P1", "source": "OHM_ARTIFACT_10K_SECTION_TOP", "status": "STRONG_SELECTOR_MEASURED_CONTINUITY"},
+        "1002_11C0": {"pin": "P2", "source": "OHM_ARTIFACT_100K_TAP", "status": "STRONG_SELECTOR_MEASURED_CONTINUITY"},
+        "1004_11C0": {"pin": "P3", "source": "OHM_ARTIFACT_1M_TAP", "status": "STRONG_SELECTOR_MEASURED_CONTINUITY"},
+        "1008_11A0": {"pin": "P4", "source": "4W_HI", "status": "STRONG"},
+        "1010_11A0": {"pin": "P5", "source": "4W_LO", "status": "STRONG"},
+        "1020_11A0": {"pin": "P6", "source": "+5VREF", "status": "INFERRED"},
+        "1040_1190": {"pin": "P7", "source": "2W_HI_DCV_INPUT", "status": "STRONG"},
+        "1080_1190": {"pin": "P8", "source": "AGND", "status": "STRONG"},
+        "1000_1191": {"pin": "P9", "source": "+7.15VREF", "status": "STRONG"},
+        "1000_1192": {"pin": "P10", "source": "NEGATIVE_VOLTAGE_ARTIFACTS", "status": "STRONG"},
+        "1000_11A4": {"pin": "P11", "source": "DIVIDER_1_TO_100", "status": "STRONG"},
+        "1000_11C8": {"pin": "P12", "source": "LM35D", "status": "STRONG"}
+      },
+      "family11_groups": {
+        "bit4": "P7_TO_P10_GROUP",
+        "bit5": "P4_TO_P6_AND_P11_GROUP",
+        "bit6": "P1_TO_P3_AND_P12_GROUP",
+        "bits0_3": "P9_TO_P12_SELECTORS",
+        "bit7": "PRESERVED_SHADOW_BASE_PHYSICAL_OPEN"
+      },
+      "boundary": "LOWER_AZ_KEY_OPEN"
+    },
+    "12": {
+      "type": "VOLTAGE_ARTIFACT_SELECTOR",
+      "states": {"1200": "NONE", "1201": "-10V", "1202": "-1V", "1204": "-0.1V"},
+      "status": "STRONG_LOGICAL_DIRECT_SWITCH_OPEN",
+      "preserved": "bits3_7 mask00F8"
+    },
+    "13": {
+      "type": "AMPLIFIER_GAIN_SELECTOR",
+      "states": {"1301": 100, "1302": 10, "1304": 1},
+      "status": "STRONG",
+      "preserved": "bits3_7 mask00F8"
+    },
+    "0A": {
+      "type": "FUNCTION_AND_COARSE_ROUTE_BITMAP",
+      "fields": {
+        "bit0": {"role": "ORDINARY_LOW_VOLTAGE_ROUTE", "status": "STRONG_LOGICAL"},
+        "bit1": {"role": "HIGH_VOLTAGE_DIVIDER_ROUTE", "status": "STRONG_LOGICAL_PHYSICAL_OWNER_OPEN"},
+        "bit2": {"role": "OHM_ROUTE", "physical": "K5_DISCONNECT_FUNCTION_MEASURED", "status": "STRONG_LOGICAL_DIRECT_COIL_OWNER_OPEN"},
+        "bit3": {"role": "2W_MODIFIER", "status": "STRONG_LOGICAL"},
+        "bit4": {"role": "INTCAL_DCV_ARTIFACT_ROUTE", "status": "STRONG_CONTEXTUAL"},
+        "bit5": {"role": "COLDSTART_DIAGNOSTIC_MODIFIER", "status": "OBSERVED_SEMANTICS_OPEN"},
+        "bits6_7": {"role": "PRESERVED_00C0_FIELD", "status": "OPEN"}
+      },
+      "states": {"0A00": "INTCAL_REFERENCE_OR_NEUTRAL", "0A01": "DCV_LOW", "0A02": "DCV_HIGH", "0A04": "INTCAL_OHM", "0A05": "4W_OHM", "0A0D": "2W_OHM", "0A10": "INTCAL_DCV_ARTIFACT"},
+      "ohm_to_dcv_observation": {
+        "captures": ["P78", "P113", "P193", "P199", "P207", "P219"],
+        "four_wire_discriminator": "0A05_TO_0A01_CLEARS_ONLY_BIT2",
+        "family0B_0C_update": false,
+        "physical_measurement": "CURRENT_SOURCE_RETAINS_PREVIOUS_STATE_AND_K5_DISCONNECTS_FROM_MEASUREMENT_PATH",
+        "physical_status": "MEASURED_ON_REFERENCE_INSTRUMENT",
+        "direct_decoder_to_coil_timing": "OPEN"
+      }
+    },
+    "0B_0C": {
+      "type": "JOINT_OHM_STIMULUS_CURRENT_STATE",
+      "states": {
+        "0B89_0C10": "APPROX_10MA",
+        "0B69_0C08": "APPROX_1MA",
+        "0B6D_0C08": "APPROX_2MA",
+        "0B49_0C25": "APPROX_100UA",
+        "0B29_0C26": "APPROX_10UA",
+        "0B09_0C27": "APPROX_1UA",
+        "same_0B_0C00": "ZERO_REFERENCE_LIKE_PHASE"
+      },
+      "bit2_0B_ratio": 1.99942391,
+      "status": "STRONG_JOINT_ENUMERATED_STATE_BIT_DECOMPOSITION_OPEN"
+    }
+  },
+  "controller_boundaries": [
+    "Exact observed full recipe replay is supported.",
+    "Do not synthesize arbitrary new bit combinations.",
+    "Do not use 0901 as standalone K12 command.",
+    "Do not use family09 bit1 as standalone K6 command.",
+    "Do not use family08 bits4/5 as standalone K8 SET/RESET commands.",
+    "K7 and K11 control is common and physically inseparable; do not model independent retained states.",
+    "Do not collapse AZ or 4W acquisition to a static relay vector."
+  ],
+  "parents": [
+    {"path": "derived/protocol/FAMILY08_LIVE_STATIC_CONTRACT_V70.json", "sha256": "1EA1C69241C689438E663DC6B48FA026D3EB13AE156A993FB85830D3962C5B27"},
+    {"path": "derived/hardware/RELAY_STATE_PHYSICAL_MATRIX_2026_08_30.csv", "sha256": "EFB65BEB1E218D3845D45EBDD88389DDE328C7931CDAEB92E7CB370E4EF0A22D"},
+    {"path": "derived/hardware/INPUT_MULTIPLEXER_U1_PIN_MAP_2026_08_30.json", "sha256": "EB96442CED4DAFE818DA47FA6DDE181BDC72F9D815250DFFB864D5A4974B4569"},
+    {"path": "derived/hardware/CALIBRATION_RELAY_ARTIFACT_MAP_2026_08_30.json", "sha256": "F1839F456C3B7EBB9CC7EF3E3A6BED681F9B07BFFF848AE7BAB055A2DF0A1A34"},
+    {"path": "derived/protocol/SWITCH_RELAY_DIFFERENTIAL_MATRIX_2026_08_30.json", "sha256": "2B30E7FF0A46286C2092A069A8A1794EE3735A5AA642901F8612D28441E9C599"},
+    {"path": "derived/protocol/LIVE_SWEEP_2026_08_29_MATRIX.json", "sha256": "F445DA87CA81D0683AC021A213291C7AAA4B1EB3AA3B923749B3B28D33208537"},
+    {"path": "derived/protocol/INTCAL_PAIR_DIFFERENCES.json", "sha256": "7700C929E14D0EC2567B47B46D34F107A8F7EFAB91704A476C20EAC91FBEF13C"},
+    {"path": "derived/protocol/U17_SWITCH_COMMAND_CONTRACT_V69.json", "sha256": "0ECAF21648D7BA64AE43DC760AD7468518D22ECD2AF864DD79712571B560E753"}
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "controller_contract": {
+    "candidate_transition": [
+      "1180",
+      "WAIT_T_BREAK",
+      "WORD10_SELECTORS",
+      "WORD11_SELECTORS_BANKS_OFF",
+      "WAIT_T_PREARM",
+      "WORD11_TARGET"
+    ],
+    "candidate_transition_status": "DESIGN_NOT_LIVE_APPROVED",
+    "commit_boundaries": [
+      "SUBMISSION_COMMIT",
+      "TRANSPORT_COMMIT",
+      "PHYSICAL_STATE_CONFIDENCE"
+    ],
+    "exact_source_and_target_shadow_digest_required": true,
+    "named_allowlist_required": true,
+    "on_partial_frame_or_reset": "SHADOW_UNKNOWN_BLOCK_ADTRG_NO_BLIND_RETRY",
+    "physical_state_confidence_is_readback": false,
+    "production_raw_bitmap_allowed": false,
+    "research_override": "SEPARATE_CAPABILITY_DEFAULT_DENY"
+  },
+  "encoding": {
+    "atomic_15_bit_update": false,
+    "family11_bit7": "BASE_BIT_OBSERVED_SEMANTICS_OPEN_NOT_U1_CONTROL",
+    "planes_independently_retained": "SUSTAINED_IN_TESTED_EXTERNALLY_MEASURED_STATES",
+    "word10": "0x1000 | (bitmap & 0x00FF)",
+    "word11": "0x1180 | ((bitmap >> 8) & 0x007F)"
+  },
+  "generated_at": "2026-09-03",
+  "mapping": [
+    {
+      "bitmap_bit": 0,
+      "cmdt_bit": 0,
+      "cmdt_family": "10",
+      "u1_control": "P26"
+    },
+    {
+      "bitmap_bit": 1,
+      "cmdt_bit": 1,
+      "cmdt_family": "10",
+      "u1_control": "P25"
+    },
+    {
+      "bitmap_bit": 2,
+      "cmdt_bit": 2,
+      "cmdt_family": "10",
+      "u1_control": "P24"
+    },
+    {
+      "bitmap_bit": 3,
+      "cmdt_bit": 3,
+      "cmdt_family": "10",
+      "u1_control": "P23"
+    },
+    {
+      "bitmap_bit": 4,
+      "cmdt_bit": 4,
+      "cmdt_family": "10",
+      "u1_control": "P22"
+    },
+    {
+      "bitmap_bit": 5,
+      "cmdt_bit": 5,
+      "cmdt_family": "10",
+      "u1_control": "P21"
+    },
+    {
+      "bitmap_bit": 6,
+      "cmdt_bit": 6,
+      "cmdt_family": "10",
+      "u1_control": "P20"
+    },
+    {
+      "bitmap_bit": 7,
+      "cmdt_bit": 7,
+      "cmdt_family": "10",
+      "u1_control": "P19"
+    },
+    {
+      "bitmap_bit": 8,
+      "cmdt_bit": 0,
+      "cmdt_family": "11",
+      "u1_control": "P18"
+    },
+    {
+      "bitmap_bit": 9,
+      "cmdt_bit": 1,
+      "cmdt_family": "11",
+      "u1_control": "P17"
+    },
+    {
+      "bitmap_bit": 10,
+      "cmdt_bit": 2,
+      "cmdt_family": "11",
+      "u1_control": "P16"
+    },
+    {
+      "bitmap_bit": 11,
+      "cmdt_bit": 3,
+      "cmdt_family": "11",
+      "u1_control": "P15"
+    },
+    {
+      "bitmap_bit": 12,
+      "cmdt_bit": 4,
+      "cmdt_family": "11",
+      "u1_control": "P13"
+    },
+    {
+      "bitmap_bit": 13,
+      "cmdt_bit": 5,
+      "cmdt_family": "11",
+      "u1_control": "P14"
+    },
+    {
+      "bitmap_bit": 14,
+      "cmdt_bit": 6,
+      "cmdt_family": "11",
+      "u1_control": "P29"
+    }
+  ],
+  "schema": "adcmt7470-u1-bitmap-contract-v1",
+  "scope": {
+    "analog_board": "A01_EVIDENCE_LINEAGE",
+    "bank_jfets": 3,
+    "input_jfets": 12,
+    "instrument": "ADCMT 7470",
+    "jfets": 15,
+    "state_notation": "1=JFET_ON; 0=JFET_OFF; not an electrical level"
+  },
+  "sources": [
+    {
+      "path": "experiments/logic_analyzer/live_captures/2026-09-02_executor_mux_invalid_state_gate129/RESULT.md",
+      "sha256": "C7307FFC05812E0B9A354E062902E2C17BD3914520825E5B7A031E6DF98BDD02"
+    },
+    {
+      "path": "experiments/logic_analyzer/live_captures/2026-09-02_executor_mux_same_bank_illegal_gate130/RESULT.md",
+      "sha256": "2DAAD407E7F0D2944E7113F1BCEC483D1426ED1670BB36790B82E5F185786CC8"
+    },
+    {
+      "path": "experiments/logic_analyzer/live_captures/2026-09-02_executor_mux_cross_bank_prearm_gate131/RESULT.md",
+      "sha256": "8EADC21E0A8198C57768E31B68DFE52A890275281E8C061212822DCA0BFEB1AC"
+    },
+    {
+      "path": "experiments/logic_analyzer/live_captures/2026-09-02_executor_mux_all_except_p6_p10_gate132/RESULT.md",
+      "sha256": "FD6603B6794D6FF7CD8FE937F147A36F9F8B426987B62DF920516CA4D0864678"
+    }
+  ],
+  "status": "STRONG_EXTERNAL_MODEL_PHYSICALLY_MEASURED_WIRE_BOUND",
+  "status_boundary": {
+    "STDT_8003_is_bitmap_ack": false,
+    "all_2_pow_15_states_proven": false,
+    "configuration_readback_available": false,
+    "electrical_compatibility_with_MUX36S08": "OPEN_DESIGN_CANDIDATE",
+    "glitch_free_proven": false,
+    "reset_state_known": false,
+    "update_latency_known": false
+  },
+  "tested_vectors": [
+    {
+      "cmdt": [
+        "1003"
+      ],
+      "conclusion": "ONE_HOT_INTERLOCK_REJECTED_FOR_THIS_PATTERN",
+      "name": "same_bank_p26_p25_with_p29",
+      "physical_observation": [
+        "P26=1",
+        "P25=1",
+        "P29=1"
+      ],
+      "physical_status": "EXTERNALLY_MEASURED",
+      "wire_capture": "INVALID_IDLE_ONLY"
+    },
+    {
+      "bitmap": "0x7DDF",
+      "cmdt": [
+        "10DF",
+        "11FD"
+      ],
+      "name": "all_controls_except_u1_p6_p10",
+      "off_controls": [
+        "P21",
+        "P17"
+      ],
+      "on_controls": [
+        "P15",
+        "P16",
+        "P18",
+        "P19",
+        "P20",
+        "P22",
+        "P23",
+        "P24",
+        "P25",
+        "P26",
+        "P13",
+        "P14",
+        "P29"
+      ],
+      "physical_status": "EXTERNALLY_MEASURED_CROSS_RUN_RETAINED_STATE",
+      "wire_status": "OBSERVED_IN_SEPARATE_GATE131_GATE132_CAPTURES"
+    }
+  ]
+}

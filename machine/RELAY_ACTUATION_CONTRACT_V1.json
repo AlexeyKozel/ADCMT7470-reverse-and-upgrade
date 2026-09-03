@@ -1,0 +1,237 @@
+{
+  "schema": "adcmt7470-relay-actuation-contract-v1",
+  "instrument": "ADCMT 7470 A01",
+  "status": "OFFLINE_CLASSIFICATION_PHYSICAL_CAUSAL_CLOSURE_PENDING",
+  "live_authorized": false,
+  "sources": [
+    {
+      "path": "derived/protocol/ANALOG_BOARD_SPECIFICATION_V1.json",
+      "sha256": "C2EC5C727E71464ED8C827D9C9E31A14549AD7FFA702BA58D58C5912D3891759"
+    },
+    {
+      "path": "derived/hardware/CONTROL_BIT_STATE_MAP_2026_08_31.json",
+      "sha256": "8A14BDFF63AC2DCC08B4408FACE83CCF92E8FE2F483485383BF60E7CBCD899A1"
+    },
+    {
+      "path": "derived/protocol/FAMILY08_RUNTIME_OWNER_V77.json",
+      "sha256": "267813E7149E470E2D4C3A2E692D8F3057466C50D68F61F5F696A501C64D6798"
+    },
+    {
+      "path": "derived/protocol/CMDT_SEMANTIC_MATRIX_V82.json",
+      "sha256": "4685E65BB315F82E6A2054DBE12D20B462A1D894EE0129DB168E9255D134F416"
+    },
+    {
+      "path": "reports/RESEARCH_CONTROLLER_EXPERIMENT_PLAN_2026-08-31.md",
+      "sha256": "FDCC0DAEC41B6877859859A48AC756212EC05135B3DF6524ACDE97E2E5912024"
+    }
+  ],
+  "drive_classes": {
+    "LATCHING_SET_RESET_PULSE": {
+      "members": [
+        {
+          "group": "K7_PLUS_K11",
+          "functions": [
+            "FRONT_REAR_2W_LO_GUARD",
+            "FRONT_REAR_4W_LO"
+          ],
+          "control": "COMMON_AND_PHYSICALLY_INSEPARABLE",
+          "independent_control": false,
+          "exact_set_reset_polarity": "OPEN"
+        },
+        {
+          "group": "K8",
+          "function": "LO_G",
+          "control": "SEPARATE_DRIVER_PAIR",
+          "exact_set_reset_polarity": "OPEN"
+        }
+      ],
+      "coil_after_transition": "UNPOWERED_RETAINED_CONTACT_STATE",
+      "level_hold_allowed": false,
+      "standalone_bit_emission_allowed": false,
+      "allowlisted_sequences": {
+        "front": {
+          "words": [
+            "0804",
+            "0805",
+            "0801"
+          ],
+          "emission_ready": true,
+          "scope": "WHOLE_OBSERVED_FAMILY08_SEQUENCE_ONLY"
+        },
+        "rear": {
+          "words": [
+            "0808",
+            "080A",
+            "0802"
+          ],
+          "emission_ready": true,
+          "scope": "WHOLE_OBSERVED_FAMILY08_SEQUENCE_ONLY"
+        },
+        "lgu0_front": {
+          "words": [
+            "0811",
+            "0801"
+          ],
+          "emission_ready": true,
+          "scope": "WHOLE_OBSERVED_FAMILY08_SEQUENCE_ONLY"
+        },
+        "lgu0_rear": {
+          "words": [
+            "0812",
+            "0802"
+          ],
+          "emission_ready": true,
+          "scope": "WHOLE_OBSERVED_FAMILY08_SEQUENCE_ONLY"
+        },
+        "lgu1_front": {
+          "words": [
+            "0821",
+            "0801"
+          ],
+          "emission_ready": true,
+          "scope": "WHOLE_OBSERVED_FAMILY08_SEQUENCE_ONLY"
+        },
+        "lgu1_rear": {
+          "words": [
+            "0822",
+            "0802"
+          ],
+          "emission_ready": true,
+          "scope": "WHOLE_OBSERVED_FAMILY08_SEQUENCE_ONLY"
+        }
+      },
+      "retained_state_rules": {
+        "terminal_group_state": "TRACK_FRONT_REAR_SEPARATELY",
+        "k8_lgu_state": "TRACK_SEPARATELY_FROM_TERMINAL_WORD",
+        "terminal_word_reconstructs_k8_state": false,
+        "partial_or_ambiguous_sequence": "AFFECTED_GROUP_UNKNOWN"
+      }
+    },
+    "ORDINARY_PULL_IN_THEN_HOLD": {
+      "members": [],
+      "membership_status": "OPEN_REQUIRES_MARKING_AND_CAUSAL_TEST",
+      "status": "TEST_MODEL_ONLY_NOT_ASSIGNED_TO_ANY_RELAY",
+      "lifecycle": [
+        "PULL_IN",
+        "HOLD",
+        "RELEASE"
+      ],
+      "required_observations": [
+        "contact_after_pull_in",
+        "contact_and_coil_during_hold",
+        "release_after_hold_removed"
+      ],
+      "standalone_emission_ready": false,
+      "reason": "pull-in and hold bit ownership is not yet separated causally"
+    },
+    "SUSTAINED_ON_OFF_NO_REDUCED_HOLD": {
+      "members": [
+        {
+          "relay": "K13",
+          "artifact": "1 MOhm",
+          "field": "bit2",
+          "observed_word": "0906"
+        },
+        {
+          "relay": "K14",
+          "artifact": "100 kOhm",
+          "field": "bit3",
+          "observed_word": "090A"
+        },
+        {
+          "relay": "K15",
+          "artifact": "10 kOhm",
+          "field": "bit4",
+          "observed_word": "0912"
+        },
+        {
+          "relay": "K16",
+          "artifact": "1 kOhm",
+          "field": "bit5",
+          "observed_word": "0922"
+        },
+        {
+          "relay": "K17",
+          "artifact": "100 Ohm",
+          "field": "bit6",
+          "observed_word": "0942"
+        }
+      ],
+      "status": "EXTERNALLY_OBSERVED_TOPOLOGY_STRONG_PHYSICAL_CAUSAL_TEST_PENDING",
+      "lifecycle": [
+        "ON_LEVEL_HELD",
+        "OFF_RELEASE"
+      ],
+      "separate_pull_in_bit": false,
+      "separate_reduced_hold_bit": false,
+      "latching_pulse_model": false,
+      "standalone_emission_ready": false,
+      "command_boundary": "observed family09 words are joint states with bit1/K6 candidate; do not infer isolated relay commands",
+      "off_recipe": "OPEN",
+      "automatic_safe_off_claim": false
+    },
+    "UNCLASSIFIED": {
+      "members": [
+        "K6",
+        "K12"
+      ],
+      "status": "PHYSICAL_FUNCTION_KNOWN_OR_STRONG; DRIVE_LIFECYCLE_NOT_CLOSED",
+      "standalone_emission_ready": false
+    }
+  },
+  "safety_invariants": [
+    "stock digital board physically disconnected before research-master drive",
+    "one physical owner of CMDT/ADTRG/ADRST",
+    "logic analyzer armed before every physical action",
+    "no arbitrary CMDT word or isolated bit mutation before baseline closure",
+    "never hold a latching relay coil energized",
+    "never drive K13..K17 as pulse-only while sustained-level model is current",
+    "K7 and K11 are one inseparable control group",
+    "timeout or partial sequence sets affected relay state UNKNOWN",
+    "CAL:EXT and persistent writes prohibited"
+  ],
+  "closure_tests": [
+    {
+      "id": "REL-C1",
+      "target": "K7_PLUS_K11_AND_K8",
+      "method": "whole family08 A-B-A sequences and continuity after pulse",
+      "closes": "SET/RESET direction labels and retained-state recovery"
+    },
+    {
+      "id": "REL-C2",
+      "target": "ORDINARY_PULL_IN_HOLD",
+      "method": "coil and contact observation across pull-in, hold and release",
+      "closes": "individual pull-in and hold fields"
+    },
+    {
+      "id": "REL-C3",
+      "target": "K13_TO_K17",
+      "method": "ON level, continuity while held, OFF level, release; one relay at a time",
+      "closes": "sustained drive and exact field-to-relay causality",
+      "precondition": "external terminals disconnected; K6/K12 state independently observed"
+    }
+  ],
+  "transaction_contract": {
+    "commanded_state_is_physical_proof": false,
+    "transport_complete_is_physical_proof": false,
+    "research_completion_requires": [
+      "transport_complete",
+      "coil_or_driver_observed",
+      "contact_state_physically_verified"
+    ],
+    "state_confidence_order": [
+      "UNKNOWN",
+      "COMMAND_PUBLISHED",
+      "TRANSPORT_COMPLETE",
+      "PHYSICALLY_VERIFIED"
+    ],
+    "ambiguous_or_partial_result": "AFFECTED_GROUP_UNKNOWN_NO_AUTOMATIC_RETRY"
+  },
+  "controller_boundary": {
+    "public_raw_word_api": false,
+    "family08_whole_sequence_compilation": true,
+    "family09_isolated_relay_compilation": false,
+    "ordinary_pull_hold_compilation": false,
+    "unknown_state_requires_manual_or_allowlisted_recovery": true
+  }
+}

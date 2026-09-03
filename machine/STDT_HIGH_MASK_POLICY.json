@@ -1,0 +1,201 @@
+{
+  "schema": "adcmt7470-stdt-high-mask-policy-v4",
+  "status": "CONFIRMED context-bounded consumers; bit14/bit15 physical semantics OPEN",
+  "sources": [
+    {
+      "path": "derived/firmware/M29W400B_U17_ADC7470_A01_wordswap16.bin",
+      "sha256": "A3AFB8541B332B82BFD7213661A45C8D6816C2251DBF9915BBAEB64A30DD9F03"
+    },
+    {
+      "path": "derived/protocol/PROTOCOL_DIRECT_CALL_CORPUS.json",
+      "sha256": "10D6F2D44B5879B469B24AE814613657D9EFA7012D147F8CDB283471F3495992"
+    },
+    {
+      "path": "derived/protocol/STDT_CONTEXT_CORPUS.json",
+      "sha256": "A67D9C4EEFE00D4EED932B6B503E54C3158F07CC4754A6D15AAC199FB984C228"
+    },
+    {
+      "path": "derived/protocol/STDT_GLOBAL_CENSUS_V1.json",
+      "sha256": "C0EAC36983A71F005BAABD80BFD85AE33D7FD914BBC70989490F9B054DE12F7F"
+    }
+  ],
+  "status_fetch_helper": {
+    "routine": "1096DA",
+    "mmio_read_site": "10972E",
+    "mmio_u16_address": "00400004",
+    "raw_store_site": "109734",
+    "ack_site": "109736",
+    "ack_u8_address": "0040000A",
+    "ack_value": "10",
+    "mmio_literal_occurrence_count": 1,
+    "direct_call_sites": [
+      "11DDFC",
+      "11DF34",
+      "129FD2",
+      "12C1D8",
+      "12C1F2",
+      "12F0EC",
+      "1395B8",
+      "1395E4",
+      "1396F8",
+      "139744",
+      "13A1AE",
+      "143A8A"
+    ],
+    "stored_function_pointer_occurrence_count": 0
+  },
+  "aggregate_recovery_consumer": {
+    "routine": "143A6C",
+    "mask_site": "143A96",
+    "mask": "7000",
+    "included_bits": [
+      12,
+      13,
+      14
+    ],
+    "excluded_bit": 15,
+    "nonzero_action": "109D80 reset-like pulse, then repeat 6000/status poll",
+    "zero_action": "read u32[400000] twice, then ACK04",
+    "observed_examples": {
+      "B003": "B003 & 7000 = 3000 -> retry path",
+      "8003": "8003 & 7000 = 0000 -> accepted cleanup/idle path in this context"
+    },
+    "scope_boundary": "this action is proved only for the 143A6C consumer context; 66 non-startup B003 frames exist and none has ADRST falling within the preceding 200 us, so status&7000 is not a universal response policy"
+  },
+  "individual_consumers": {
+    "bit13": {
+      "sites": [
+        "11DE0C",
+        "11DF44"
+      ],
+      "mask": "2000",
+      "role": "keep waiting only in empty result-stream workers"
+    },
+    "bit12": {
+      "contexts": [
+        "ADTRG self-test",
+        "ADRST self-test"
+      ],
+      "role": "diagnostic/event latch STRONG"
+    },
+    "bits0_1": {
+      "sites": [
+        "12C1D8",
+        "12C1F2"
+      ],
+      "mask": "0003",
+      "role": "OHM overload diagnostic conditions only"
+    },
+    "bit14": "no independent static consumer found; OPEN",
+    "bit15": "excluded from 143A6C mask and no independent policy found; OPEN"
+  },
+  "direct_caller_classification": {
+    "bit13_only": [
+      "11DDFC",
+      "11DF34"
+    ],
+    "bits0_1_only": [
+      "12C1D8",
+      "12C1F2"
+    ],
+    "bit12_selftest": [
+      "1395B8",
+      "1395E4",
+      "1396F8",
+      "139744"
+    ],
+    "aggregate_bits12_14": [
+      "143A8A"
+    ],
+    "raw_store_to_20222A": [
+      "12F0EC"
+    ],
+    "output_buffer_without_local_bit_policy": [
+      "129FD2"
+    ],
+    "status_buffer_overwritten_by_loopback_path": [
+      "13A1AE"
+    ],
+    "coverage": "all 12 direct calls; downstream indirect use of caller buffers remains OPEN"
+  },
+  "capture_counts": {
+    "coldstart_context_corpus": {
+      "8003": 141,
+      "B003": 2
+    },
+    "global_177_acquisition_corpus": {
+      "8003": 756,
+      "B003": 70
+    }
+  },
+  "captured_status_invariants": {
+    "status_fetch_count": 143,
+    "bit15_set_count": 143,
+    "bit14_set_count": 0,
+    "bits0_1_equal_3_count": 143,
+    "status_and_7000_counts": {
+      "0000": 141,
+      "3000": 2
+    },
+    "loopback_proves_positions_are_transport_data": [
+      "5555",
+      "7FFF"
+    ]
+  },
+  "direct_and_w_r0_mask_opcode_scan": {
+    "counts": {
+      "2000": 2,
+      "4000": 0,
+      "7000": 1,
+      "8000": 0,
+      "C000": 0
+    },
+    "scope_warning": "negative direct-immediate scan is not proof that indirect or combined consumers cannot exist"
+  },
+  "literal_comparison_negative_boundary": {
+    "literal_B003_byte_pair_occurrence_count": 0,
+    "direct_status_word_comparisons_found": [],
+    "interpretation": "firmware does not directly compare status with captured 8003/B003; only context-specific masks/tests are proven"
+  },
+  "ordinary_measurement_boundary": {
+    "required_gate_proved": false,
+    "reason": "ordinary DCV and +/- overload captures contain no valid STDT frames",
+    "safe_rule": "do not require or synthesize STDT high-mask polling for ordinary conversion"
+  },
+  "live_b003_boundary": {
+    "status": "OBSERVED result-stream-associated; exact semantics OPEN",
+    "total_non_startup": 66,
+    "with_preceding_addt": 64,
+    "with_preceding_adtrg_within_1s": 64,
+    "with_adrst_falling_within_200us": 0,
+    "capture_counts": {
+      "COLDSTART": 2,
+      "LIVP103A_COLDSTART_U2_8CH_50MHZ_30S_002": 2,
+      "P196_DCV_TO_2W_R5_AZ1_FRONT_001": 10,
+      "P197_2W_R5_AZ1_TO_AZ0_FRONT_001": 8,
+      "P198_2W_R5_AZ0_TO_AZ1_FRONT_001": 10,
+      "P199_2W_TO_DCV_R5_AZ1_FRONT_001": 2,
+      "P208_PREPARE_2W_R4_MEMORY_001": 6,
+      "P209_DCV_2W_DCV_R4_FAMILY2425_001": 8,
+      "P213_PREPARE_AZ0_DCV_2W_R5_001": 2,
+      "P216_DCV_TO_2W_R5_ITP10_001": 4,
+      "P217_2W_R5_ITP10_TO_ITS1MS_001": 2,
+      "P218_2W_R5_ITS1MS_TO_ITP10_001": 4,
+      "P219_2W_TO_DCV_R5_ITP10_RESTORE_001": 2,
+      "P220_2W_SPEED_ABA_REPEAT_RESTORE_001": 2,
+      "P226_2W_PER_FUNCTION_SPEED_MEMORY_RESTORE_001": 2,
+      "P38C_FRONT_4W_10K_AZ1_TRIGGER_ONLY_10S_001": 4
+    },
+    "static_compatibility": "compatible with bit13 keep-waiting behavior in empty result-stream workers; not proof of the physical bit name",
+    "safe_rule": "preserve raw u16 and dispatch by request/consumer context; do not map B003 to a global error/busy/ready/overload/stale enum"
+  },
+  "negative_boundaries": [
+    "8003 is not a generic busy/not-ready value",
+    "B003 is not a generic error/busy/ready/overload/stale value",
+    "status&7000 recovery is not a universal policy outside the 143A6C consumer context",
+    "bits12..14 are not proven ordinary-measurement gates",
+    "bit14 and bit15 cannot be named from B003/8003 alone",
+    "bit15 may be a status class/signature/valid/reserved bit; corpus cannot distinguish",
+    "bit14 may be a defensive group member or an unobserved condition; corpus never sets it"
+  ]
+}

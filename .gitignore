@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.Xil/
+*.jou
+*.log
+*.pb
+build/
+*.bit
+*.bin
+*.dcp
+*.elf
+*.hwdef
+*.xsa

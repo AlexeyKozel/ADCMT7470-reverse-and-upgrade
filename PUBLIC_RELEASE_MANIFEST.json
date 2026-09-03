@@ -1,0 +1,367 @@
+{
+  "file_count": 69,
+  "files": [
+    {
+      "path": ".gitattributes",
+      "sha256": "D60F352D0DB1404C70AFB4BB8B2CA3FD1C610572AA40720E8A0B7BAA7885418C",
+      "size_bytes": 19
+    },
+    {
+      "path": ".github/workflows/verify.yml",
+      "sha256": "46A5131BC1923686120371C5DE3C9129675BD83997A1F84DD980E957D23384C7",
+      "size_bytes": 1092
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "1DF858DDA8EA23C050BEC3A60894D823EBD06722492DC891131E7EEE19F06394",
+      "size_bytes": 113
+    },
+    {
+      "path": "NOTICE.md",
+      "sha256": "03ED5BDA433084F05ABC21CEE0792DFDD19675013D77A99CCE927CFB64B95AC7",
+      "size_bytes": 739
+    },
+    {
+      "path": "README.md",
+      "sha256": "5DCD9A71877F01B37D78158744A7D6908D1F240DDA794D0584A6556B26D5CA6C",
+      "size_bytes": 4914
+    },
+    {
+      "path": "SECURITY.md",
+      "sha256": "DC343809487BA585D5AC7B9C3315852CCF2DFE512ABE2EB02A95737F5B4845C2",
+      "size_bytes": 915
+    },
+    {
+      "path": "docs/FIVE_WIRE_INTERFACE.md",
+      "sha256": "C9C08242CF52F59018CD1BD575C5B32AB7005F7CA472B72C0EA35C8EFB6CE956",
+      "size_bytes": 14282
+    },
+    {
+      "path": "docs/PL_ARCHITECTURE.md",
+      "sha256": "E7C4C9BB73D532D7836E4AECDD1FD8DC799092A83271781C79A6EBC22F4C9C4E",
+      "size_bytes": 7698
+    },
+    {
+      "path": "docs/PROJECT_STATUS.md",
+      "sha256": "94F17C2476CCF71EC0AB1FBBB1BB71CA5C2A2666DDB4E024320F6297FE2A4BEC",
+      "size_bytes": 4865
+    },
+    {
+      "path": "docs/PROVENANCE.md",
+      "sha256": "F5FA87204229D1CE7FE223D6E1540939B610C1871B6837D5262349AC253EAEA6",
+      "size_bytes": 3648
+    },
+    {
+      "path": "docs/U1_MULTIPLEXER_UPGRADE_CANDIDATE.md",
+      "sha256": "4DD00EBEA4ACA8CF30EE5237E41295E94A7D89AECBDEBF99C2FE1685E3FB3F9B",
+      "size_bytes": 4548
+    },
+    {
+      "path": "machine/ADDT_WORD_FORMAT_CONTRACT.json",
+      "sha256": "3C3B91C5D87410EA653DB8FE407EDC699F4267DBCB9BC4BEF3073F8FE8430FB4",
+      "size_bytes": 6419
+    },
+    {
+      "path": "machine/CONTROL_BIT_STATE_MAP_2026_08_31.json",
+      "sha256": "9933C92B7E4309D51645E96DF337EF1CC65370609547C2ADFC08034C7B7D601B",
+      "size_bytes": 9364
+    },
+    {
+      "path": "machine/CURRENT_PROJECT_STATE_V1.json",
+      "sha256": "2EEF55D9859BF7CCF2BAF4A8B0B353A0A847C622AC1883AF004648EAF698BD3E",
+      "size_bytes": 3522
+    },
+    {
+      "path": "machine/INPUT_MULTIPLEXER_U1_BITMAP_CONTRACT_V1.json",
+      "sha256": "6D300A6471D0513E8F2AD438060242000F87611C433E1ED867AB284C0583597F",
+      "size_bytes": 5225
+    },
+    {
+      "path": "machine/README.md",
+      "sha256": "4F4A01E343D9E4CE83785C3112B2485DBD359B79E55208CF30D0C9E80ED4A7ED",
+      "size_bytes": 1155
+    },
+    {
+      "path": "machine/RELAY_ACTUATION_CONTRACT_V1.json",
+      "sha256": "8AABA78592C9842E25D6E78C79AFE9BBF36322F75528C2CEC16D6F11B7E4099D",
+      "size_bytes": 7504
+    },
+    {
+      "path": "machine/STDT_HIGH_MASK_POLICY.json",
+      "sha256": "5B90709560903C940543D1E30B42E00AC0DF414A9922EDE185065FC63617CA32",
+      "size_bytes": 6462
+    },
+    {
+      "path": "machine/WIRE_TEST_VECTORS.json",
+      "sha256": "2D1FDCFD32BBF2FDFDB6597F46AFAB3A13F1444960DE5B9D5FCB8F2B93FE4A78",
+      "size_bytes": 129890
+    },
+    {
+      "path": "reference/c/README.md",
+      "sha256": "5C3F9E690CAA6E314AC4FC7EB3439E433DBF0A002460DA439195FCD522B2FB56",
+      "size_bytes": 916
+    },
+    {
+      "path": "reference/c/adcmt7470_config_emission_adapter.c",
+      "sha256": "B4D0978536218A038420222382A64049F0D60932AFB832C0611B19BC22254524",
+      "size_bytes": 9550
+    },
+    {
+      "path": "reference/c/adcmt7470_config_emission_adapter.h",
+      "sha256": "E8966C87EED3216C53FEE1570F3331C563EF832D427FDA90CCFF453933815F69",
+      "size_bytes": 3776
+    },
+    {
+      "path": "reference/c/adcmt7470_config_session.c",
+      "sha256": "7927590BF08353F0CDDC338A243B0D3D80DAF063370C5C69E6470F9AFF7E5EEC",
+      "size_bytes": 15458
+    },
+    {
+      "path": "reference/c/adcmt7470_config_session.h",
+      "sha256": "367301ACE708B94CBDAAF5C51A5AA600A9DF57F6A3F1096063FEE38DD852C57A",
+      "size_bytes": 6348
+    },
+    {
+      "path": "reference/c/adcmt7470_controller_arbiter.c",
+      "sha256": "F68FF2A7B3034EE858E18B26C640CB0C467DBCA5F280AA4CFF31D883BAE28A3D",
+      "size_bytes": 16840
+    },
+    {
+      "path": "reference/c/adcmt7470_controller_arbiter.h",
+      "sha256": "28EA3F01134CEAA9151CD443061F967C782FC55A2D32A3B1DA6E72CA766F8C12",
+      "size_bytes": 6507
+    },
+    {
+      "path": "reference/c/adcmt7470_edge_receiver.c",
+      "sha256": "35EF913392A38A055185EEA2E6BF2D03691E5183F6718BD2602E3324CAF66EA7",
+      "size_bytes": 11751
+    },
+    {
+      "path": "reference/c/adcmt7470_edge_receiver.h",
+      "sha256": "A6A8077412536489B2518C6B2DA69995EC193EFC4A224B1EAA1E38F4F8EB994A",
+      "size_bytes": 3894
+    },
+    {
+      "path": "reference/c/adcmt7470_recipe_compiler.c",
+      "sha256": "7796043E99223CD2BF4DF16AF582F5A75DBCF49D98A261B32333765889723844",
+      "size_bytes": 9388
+    },
+    {
+      "path": "reference/c/adcmt7470_recipe_compiler.h",
+      "sha256": "A66713F536B0750CEFE790FAC3D0174A2E4E2A885EDEFE081A9F7E9C9A9BB6FC",
+      "size_bytes": 2262
+    },
+    {
+      "path": "reference/c/adcmt7470_transaction_fsm.c",
+      "sha256": "680C9587CC9AB9A55D21E05EC14682080FA80E546818F5850364E473BF91CD32",
+      "size_bytes": 15169
+    },
+    {
+      "path": "reference/c/adcmt7470_transaction_fsm.h",
+      "sha256": "1F43FD2B9EACCCF2885E9A0E268C2033F3A49DBEFC5C6CB2C13042360D6F40CA",
+      "size_bytes": 6196
+    },
+    {
+      "path": "reference/c/adcmt7470_wire_codec.c",
+      "sha256": "E3831DF4BCFCE424C2AF4C5A7C67DBCBAC6FFB936418A2A1193BF3EA3ECA3ED3",
+      "size_bytes": 5986
+    },
+    {
+      "path": "reference/c/adcmt7470_wire_codec.h",
+      "sha256": "04178390701AF927E41D1E87BCE4B560474EC164B51B5159D91C0604524169E5",
+      "size_bytes": 1980
+    },
+    {
+      "path": "reference/c/tests/test_config_emission_adapter.c",
+      "sha256": "9CB1B02938253AEF758F741FB979B04DACC3BA60B8570E7ECDF01EE952414614",
+      "size_bytes": 16451
+    },
+    {
+      "path": "reference/c/tests/test_config_session.c",
+      "sha256": "1EA7E89B4B93C72EE19D10275FE73884B81B3635BBB2F001B93AD538ACAEF7CD",
+      "size_bytes": 24133
+    },
+    {
+      "path": "reference/c/tests/test_controller_arbiter.c",
+      "sha256": "AA685FC74F65CD7B851FF0A3EB550580F2402F3A275E52DAFFC17C84AE7C711E",
+      "size_bytes": 29694
+    },
+    {
+      "path": "reference/c/tests/test_edge_receiver.c",
+      "sha256": "693E37D02D5E299A95C891249EDCC603F5641C33E7A084D940145DBE8FD3D2BA",
+      "size_bytes": 13384
+    },
+    {
+      "path": "reference/c/tests/test_recipe_compiler.c",
+      "sha256": "BE4AEBD37DA521624C1EF738CB76E5A1674AB4F975E210196F2EAC97995E4CB3",
+      "size_bytes": 9978
+    },
+    {
+      "path": "reference/c/tests/test_transaction_fsm.c",
+      "sha256": "8F195911104166DC0871340CECFA2CB5A9E2964B130EAF4F03F1D36D55FAD60D",
+      "size_bytes": 15981
+    },
+    {
+      "path": "reference/c/tests/test_wire_codec.c",
+      "sha256": "8E5E67F7D00EE8CCD5DE4CB3B1117CA9285B0AFC1971337A1EE6BD9875C48653",
+      "size_bytes": 3840
+    },
+    {
+      "path": "src/pl/README.md",
+      "sha256": "C798E3747E98E96E1004DDD7B1FA0FAE39F7D6357EC88FA23B4901AFC3B331F6",
+      "size_bytes": 924
+    },
+    {
+      "path": "src/pl/abi/afe_pl_abi_v2.h",
+      "sha256": "A9FB9C187DEE8215A21F36DE0C4DC808E20D062B05D68344C3A5376744551033",
+      "size_bytes": 72611
+    },
+    {
+      "path": "src/pl/abi/afe_pl_abi_v2_layout.json",
+      "sha256": "3A12FBDC43B95F8DEC663404CA0902D83D66E7EF0B539426BA7191E3D04C46A2",
+      "size_bytes": 20733
+    },
+    {
+      "path": "src/pl/host/afe_pl_abi_v2.py",
+      "sha256": "6FFF911ADAAD53B1E298EE0FADDACE0F77BDC1576D1703096FDA6A2678095AB9",
+      "size_bytes": 27851
+    },
+    {
+      "path": "src/pl/host/export_crc32c_descriptor_vectors.py",
+      "sha256": "963A0016CF5D92591BE1C9B273A10356FDE6D992C3DF10B974329DFCC67D59A7",
+      "size_bytes": 3719
+    },
+    {
+      "path": "src/pl/host/generate_abi_header.py",
+      "sha256": "721C42C0EC94A04D8AC447BDAF27E5C9E4F39425F1959D95EAD0333B0597C7CC",
+      "size_bytes": 7190
+    },
+    {
+      "path": "src/pl/host/test_u1_bitmap_transaction.py",
+      "sha256": "56F5C8AC0F4CB877FD500B88D48E20C1F7F236C2B15C07B81AFC7E9903C5DF99",
+      "size_bytes": 11913
+    },
+    {
+      "path": "src/pl/host/u1_bitmap_transaction.py",
+      "sha256": "BB79129797FC46790DF36194A105EA41983F57C2E106976B166FEDD3CD7DDF56",
+      "size_bytes": 19562
+    },
+    {
+      "path": "src/pl/rtl/afe_crc32c_byte_stream.sv",
+      "sha256": "26AAE3961885A2B2A42186203FA1FB629A5F4C2E84CCD9E3BD31169CB4A8F465",
+      "size_bytes": 2303
+    },
+    {
+      "path": "src/pl/rtl/afe_descriptor_crc32c_validator.sv",
+      "sha256": "FB506549025E63A3B6815CBAC1E972233B6D7BCBF7D03D614E93DB95CD735815",
+      "size_bytes": 8266
+    },
+    {
+      "path": "src/pl/rtl/afe_first_fault_latch.sv",
+      "sha256": "EB3283CBB24DC73D4337E4CB10821EF69E601F4156A1E2F625DAAF2FEE3EF8F5",
+      "size_bytes": 7504
+    },
+    {
+      "path": "src/pl/rtl/afe_platform_guard.sv",
+      "sha256": "60CC7DD57FFD4249BD237E6FC3AB1109C74F8662627B4947A763634DDF04DED0",
+      "size_bytes": 9485
+    },
+    {
+      "path": "src/pl/rtl/afe_protocol_raw_ring.sv",
+      "sha256": "821BBD74A39BAFC20FA5C03A404E300469F0EE9812F6FE5A2D5FDF686219C231",
+      "size_bytes": 36698
+    },
+    {
+      "path": "src/pl/rtl/afe_request_confidence_gate.sv",
+      "sha256": "7B453E29F282A41BFE9B5389D42167800838F7C2C539757FCE2FC14862B28060",
+      "size_bytes": 36429
+    },
+    {
+      "path": "src/pl/rtl/afe_submission_slot.sv",
+      "sha256": "F6B05F1BC4505F86DD7B6089F95005DC4C3463A6509B73EF8560C6BA6886A1E2",
+      "size_bytes": 31800
+    },
+    {
+      "path": "src/pl/sim/afe_descriptor_crc32c_vectors.hex",
+      "sha256": "F3C89A1AEBB768BE697F09E10E8353B6EB1C458D17C4C499D2AD3F7CF688F1DD",
+      "size_bytes": 2304
+    },
+    {
+      "path": "src/pl/sim/afe_descriptor_crc32c_vectors.json",
+      "sha256": "8D17DD84697250E6A2EC24618ADE11A523112C4B6E6167B6EF89606B362B4AFA",
+      "size_bytes": 904
+    },
+    {
+      "path": "src/pl/sim/run_crc32c_validator.ps1",
+      "sha256": "F56F5B34CDC2EA01AC412D328A179DCF0BEF5FB67AD12D2045E95234DED0AF15",
+      "size_bytes": 4222
+    },
+    {
+      "path": "src/pl/sim/run_guard_fault_hardening.ps1",
+      "sha256": "3E5FBE20CBC10F1B52D9A27F09191EA1833693A4C0456381AEB90196B2B7564E",
+      "size_bytes": 6555
+    },
+    {
+      "path": "src/pl/sim/run_request_confidence_gate.ps1",
+      "sha256": "07F86E6C46C91D0E07FCD9C1D9164B8FD50A9E98FA184C5266A3C5D420985FC0",
+      "size_bytes": 7742
+    },
+    {
+      "path": "src/pl/sim/run_stage1_dynamic.ps1",
+      "sha256": "9C8083869BC46F8373A4E9C1E67C4E3DAD5C3C347902F39A34ED2477C9E80C22",
+      "size_bytes": 5138
+    },
+    {
+      "path": "src/pl/sim/tb_afe_descriptor_crc32c_validator.sv",
+      "sha256": "7205B25D10770D5A73DFACF796BC861F4D92129A297AD48F63AD15A842D2DAE6",
+      "size_bytes": 12785
+    },
+    {
+      "path": "src/pl/sim/tb_afe_guard_fault.sv",
+      "sha256": "E9CC05531C29CD2D79BC13B560D34EEB109ACABFF9BBC1942EAD8FD81679D34F",
+      "size_bytes": 34704
+    },
+    {
+      "path": "src/pl/sim/tb_afe_protocol_raw_ring.sv",
+      "sha256": "BC770532013E887C626B7078B4F5716459C60D887B3CF71DF7D027BAAC264B0A",
+      "size_bytes": 61748
+    },
+    {
+      "path": "src/pl/sim/tb_afe_request_confidence_gate.sv",
+      "sha256": "D577ED42F54072472C4CDD0E742851AF8DBF7A2DCEB703F632FE8DAC5CDCCFF0",
+      "size_bytes": 33901
+    },
+    {
+      "path": "src/pl/sim/tb_afe_submission_slot.sv",
+      "sha256": "76AE5247B3890C3F0DFB69199B228306CEEE13544CBFB308E8E75FDF6548F920",
+      "size_bytes": 33699
+    },
+    {
+      "path": "tools/build_public_release_manifest.py",
+      "sha256": "01F5BBAD2078A1EF2936E5538DD29F7729799242E89EB8DC755CB4F6A7C3CC88",
+      "size_bytes": 3523
+    },
+    {
+      "path": "tools/validate_public_tree.py",
+      "sha256": "1C2462DE025CBA6DAAAEB5B73FB4A4A96F3B011F564E58719D6D6CB15E8D3778",
+      "size_bytes": 4306
+    }
+  ],
+  "language": "English",
+  "schema": "adcmt7470-public-release-manifest-v1",
+  "scope": {
+    "generated_vivado_trees_included": false,
+    "historical_or_rejected_hypothesis_files_included": false,
+    "live_hardware_authorization": false,
+    "projection": "CURATED_PUBLIC_SNAPSHOT",
+    "raw_firmware_included": false,
+    "raw_logic_analyzer_captures_included": false,
+    "vendor_documents_included": false
+  },
+  "source_snapshot": {
+    "controller_manifest_sha256": "37B213335527F80FC8FBB811E850A9DC3EEFF85239C6ADB1275B1826114CC521",
+    "controller_manifest_version": 82,
+    "internal_commit": "45731df97b75bc4997d97208d0d86dda1e4b6a32"
+  },
+  "version": 1
+}

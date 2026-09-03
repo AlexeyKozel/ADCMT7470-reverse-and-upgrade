@@ -1,0 +1,36 @@
+name: Verify public snapshot
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify release manifest and publication policy
+        run: |
+          python -B tools/build_public_release_manifest.py --check
+          python -B tools/validate_public_tree.py
+      - name: Test the U1 host compiler
+        run: python -B src/pl/host/test_u1_bitmap_transaction.py
+      - name: Build and run portable C reference tests
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/adcmt7470-c-tests
+          sources=(reference/c/*.c)
+          for test_source in reference/c/tests/*.c; do
+            test_name="$(basename "$test_source" .c)"
+            gcc -std=c99 -Wall -Wextra -Werror -Ireference/c \
+              "${sources[@]}" "$test_source" \
+              -o "/tmp/adcmt7470-c-tests/$test_name"
+            "/tmp/adcmt7470-c-tests/$test_name"
+          done

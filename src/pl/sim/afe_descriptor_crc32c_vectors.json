@@ -1,0 +1,30 @@
+{
+  "algorithm": "CRC32C Castagnoli reflected",
+  "coverage_rule": "all 384 bytes with offsets 12..15 forced to zero",
+  "crc_field_offset": 12,
+  "crc_field_size": 4,
+  "descriptor_size": 384,
+  "initial_value": "0xFFFFFFFF",
+  "polynomial_reflected": "0x82F63B78",
+  "schema": "afe_pl_v2_descriptor_crc32c_vectors.v1",
+  "status": "OFFLINE_GOLDEN_VECTORS_ONLY",
+  "vectors": [
+    {
+      "computed_crc32c": "0x3D616C09",
+      "index": 0,
+      "length": 384,
+      "name": "abi_structural",
+      "sha256": "A9F83C4DB681E8D5CADB94F9F0BD17C839FCFC295BF931D97C09B5328190A5AF",
+      "stored_crc32c": "0x3D616C09"
+    },
+    {
+      "computed_crc32c": "0x36C26C63",
+      "index": 1,
+      "length": 384,
+      "name": "crc_only_patterned",
+      "sha256": "B528DE03FEC2F05661E6FE03C45CF7D81934096FA4835177AEC1D9496A747181",
+      "stored_crc32c": "0x36C26C63"
+    }
+  ],
+  "xor_output": "0xFFFFFFFF"
+}

@@ -1,0 +1,100 @@
+{
+  "schema": "adcmt7470-current-public-project-state-v1",
+  "version": 1,
+  "snapshot_date": "2026-09-03",
+  "language": "English",
+  "scope": "Current evidence-backed state only; no historical hypothesis corpus",
+  "source_identity": {
+    "internal_commit": "45731df97b75bc4997d97208d0d86dda1e4b6a32",
+    "controller_manifest_version": 82,
+    "controller_manifest_sha256": "37B213335527F80FC8FBB811E850A9DC3EEFF85239C6ADB1275B1826114CC521"
+  },
+  "five_wire_interface": {
+    "signals": {
+      "CMDT": {
+        "direction": "controller_to_analog",
+        "role": "16-bit command/state transport",
+        "idle": "HIGH"
+      },
+      "ADTRG": {
+        "direction": "controller_to_analog",
+        "role": "active-low conversion trigger",
+        "idle": "HIGH"
+      },
+      "ADRST": {
+        "direction": "controller_to_analog",
+        "role": "active-low reset/abort-related pulse",
+        "idle": "HIGH"
+      },
+      "ADDT": {
+        "direction": "analog_to_controller",
+        "role": "framed 32-bit raw instrument-ADC conversion result",
+        "idle": "HIGH"
+      },
+      "STDT": {
+        "direction": "analog_to_controller",
+        "role": "16-bit contextual status/readback transport",
+        "idle": "HIGH"
+      }
+    },
+    "nominal_bit_cell_ns": 666.667,
+    "generic_command_acknowledgement": "NOT_IDENTIFIED",
+    "electrical_integration_complete": false
+  },
+  "cmdt": {
+    "canonical_native_oem_sources": 190,
+    "canonical_native_oem_valid_frames": 19461,
+    "inclusive_current_inventory_paths": 198,
+    "inclusive_current_inventory_valid_frames": 20100,
+    "observed_high_byte_values": 27,
+    "observed_exact_words": 127,
+    "family08_canonical_stateful_replay": "71_OF_71",
+    "family08_inclusive_compatibility_replay": "84_OF_84",
+    "arbitrary_word_live_synthesis_allowed": false
+  },
+  "u1": {
+    "model": "retained_two_plane_15_control_bitmap",
+    "plane_widths": [8, 7],
+    "multi_hot_observed": true,
+    "hardware_one_hot_interlock_demonstrated": false,
+    "all_32768_states_verified": false,
+    "atomic_update": false,
+    "physical_readback": false,
+    "production_policy": "NAMED_ALLOWLIST_ONLY"
+  },
+  "acquisition": {
+    "one_trigger_per_conversion": true,
+    "conversion_timeout_policy": "FATAL_ACQUISITION_FAULT",
+    "raw_addt_preserved": true,
+    "raw_stdt_preserved": true,
+    "generic_phase_identity_complete": false,
+    "ordinary_ohms_live_complete": false,
+    "metrological_validation_complete": false
+  },
+  "resistance_thermal_emf_compensation": {
+    "physical_source_off_code": "0C00",
+    "source_off_below_measurement_resolution": "LESS_THAN_1_NA",
+    "family_0b_step_retained": true,
+    "k5_transition_required": false,
+    "paired_on_off_profile": "DESIGN_CAPABILITY_OPEN_VALIDATION"
+  },
+  "pl_v2": {
+    "status": "OFFLINE_SCAFFOLD_NOT_SAFE_FOR_LIVE_LOAD",
+    "abi_present": true,
+    "ownership_integrity_fault_and_ring_primitives_present": true,
+    "host_u1_compiler_present": true,
+    "integrated_top_present": false,
+    "five_wire_codecs_integrated": false,
+    "u1_rtl_sequencer_present": false,
+    "current_hash_dynamic_simulation_complete": false,
+    "synthesis_and_implementation_complete": false,
+    "bitstream_present": false,
+    "live_validation_complete": false
+  },
+  "overall": {
+    "offline_controller_implementation_ready": true,
+    "bounded_implementation_work_ready": true,
+    "unrestricted_replacement_controller_ready": false,
+    "live_hardware_authorization_in_public_repository": false
+  }
+}

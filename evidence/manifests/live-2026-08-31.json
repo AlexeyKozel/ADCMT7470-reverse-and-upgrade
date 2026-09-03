@@ -1,0 +1,64 @@
+{
+  "schema": "adcmt7470-raw-capture-package-v1",
+  "status": "RAW_ACQUISITION_BYTES_UNMODIFIED_AND_SHA256_VERIFIED",
+  "instrument": "ADCMT 7470",
+  "package_id": "live-2026-08-31",
+  "capture_count": 2,
+  "logical_size_bytes": 5000000512,
+  "canonical_selection_source": {
+    "path": "derived/protocol/WIRE_TIMING_SOURCE_MANIFEST_V1.json",
+    "sha256": "61FEECB3A640F2E87D1D03522EA992411CE21FDB7E0B3013B233B2AFA9D7866B",
+    "content_digest": "AADCB62BF1C5832F3A9A367B048B33AEEB270C4595A0D3D1BA4BE494F2EB58E3"
+  },
+  "archive_tool": "bsdtar 3.8.8 - libarchive 3.8.8 zlib/1.2.13.1-motley liblzma/5.8.1 bz2lib/1.0.8 libzstd/1.5.7 cng/2.0 libb2/bundled ",
+  "captures": [
+    {
+      "capture_id": "LIVP103A_COLDSTART_U2_8CH_50MHZ_30S_002",
+      "context": "STARTUP_COLDSTART",
+      "package_id": "live-2026-08-31",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-31/LIVP103A_COLDSTART_U2_8CH_50MHZ_30S_002/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 1500000256,
+      "sha256": "CCC59029167ED326400E76D5726047467E262D86898DA83CF394AA8297B70CD0",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {
+        "SYS_RESET": 5,
+        "U2_IN1_DCV_ARTIFACT": 6,
+        "U2_IN4_PLUS5REF": 7
+      },
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "LIVP103B_INCAL_DCV_U2_8CH_50MHZ_70S_001",
+      "context": "INTERNAL_CALIBRATION",
+      "package_id": "live-2026-08-31",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-31/LIVP103B_INCAL_DCV_U2_8CH_50MHZ_70S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 3500000256,
+      "sha256": "4CB5ADD070B16C1F56F1657C810EF12EB0D71A6EF5DC6743E97DD9707A9FDD08",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {
+        "SYS_RESET": 5,
+        "U2_IN1_DCV_ARTIFACT": 6,
+        "U2_IN4_PLUS5REF": 7
+      },
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    }
+  ]
+}

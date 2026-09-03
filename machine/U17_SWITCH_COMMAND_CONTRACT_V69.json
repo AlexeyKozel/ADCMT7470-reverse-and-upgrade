@@ -1,0 +1,425 @@
+{
+  "schema": "adcmt7470-u17-switch-command-contract-v69",
+  "instrument": "ADCMT 7470 A01",
+  "status": "CONFIRMED static command/table wiring; STRONG field roles; physical device/node realization OPEN",
+  "scope": "OFFLINE_U17_A01_PLUS_DOCUMENTARY_MANUAL",
+  "sources": [
+    {
+      "path": "derived/firmware/M29W400B_U17_ADC7470_A01_wordswap16.bin",
+      "sha256": "A3AFB8541B332B82BFD7213661A45C8D6816C2251DBF9915BBAEB64A30DD9F03"
+    },
+    {
+      "path": "7470manual.pdf",
+      "sha256": "89E87D1F381CF45AE129283C9BFB90D5A7EB008DEE0166B1545420FAA0B5C604",
+      "role": "documentary command semantics only"
+    },
+    {
+      "path": "derived/protocol/CMDT_KIND1_TRANSITION_CONTRACT.json",
+      "sha256": "EFE0E932EAF1B24A9420D7AAEFB344029B0F5281B1A64E42B252F2A242F2213B"
+    }
+  ],
+  "runtime_base": "0x100000",
+  "ranges": {
+    "lgu_setter": {
+      "runtime_start": "0x1255E6",
+      "runtime_end_exclusive": "0x125690",
+      "length": 170,
+      "sha256": "0A97512D71B34C1416C03B953B81BD0784F859C613B6A935991805C41834400E"
+    },
+    "ochk_setter": {
+      "runtime_start": "0x125ECA",
+      "runtime_end_exclusive": "0x125F30",
+      "length": 102,
+      "sha256": "F65CB89972C03488F616E3D5288AE6DBEECB07F6684ECC2C77169B2526D3406E"
+    },
+    "lgu_selector": {
+      "runtime_start": "0x12F7E2",
+      "runtime_end_exclusive": "0x12F840",
+      "length": 94,
+      "sha256": "0D46A11FE693DEF0C42DCD86A215B5617A1E0490C31E1B880A224D2EA89D323D"
+    },
+    "ochk_selector": {
+      "runtime_start": "0x12F840",
+      "runtime_end_exclusive": "0x12F898",
+      "length": 88,
+      "sha256": "FF19D207A3C456E1196176CF6FAF97355B1D257542D288DC22A95FCE62741391"
+    },
+    "kind1_sequencer": {
+      "runtime_start": "0x12EBA4",
+      "runtime_end_exclusive": "0x12ED22",
+      "length": 382,
+      "sha256": "3F90159694E927B64454D97052D0E3050261361F8EBB4412CF27B32E33DA0211"
+    }
+  },
+  "command_table": {
+    "record_size": 14,
+    "records": [
+      {
+        "runtime": "0x14C900",
+        "command": "IN",
+        "string_ptr": "0x14CDC2",
+        "domain": [
+          0,
+          1
+        ],
+        "raw_hex": "002059140014CDC2000100000001",
+        "sha256": "A0CD0C7219933447434ED5C852CCDF44F739BA657092397E2346366DCAFB1C50",
+        "field0_pointer": "0x205914",
+        "boundary": "field0 pointer is CONFIRMED by the command row, but its effective runtime ownership is OPEN"
+      },
+      {
+        "runtime": "0x14C90E",
+        "command": "LGU",
+        "string_ptr": "0x14CDC5",
+        "domain": [
+          0,
+          1
+        ],
+        "raw_hex": "002059100014CDC5000100000001",
+        "sha256": "03022A770B62BB257F591AC42A480E45905D4DD6FB1EEED4E30061D2F8F01D92",
+        "state_ptr": "0x205910"
+      },
+      {
+        "runtime": "0x14C91C",
+        "command": "OCHK",
+        "string_ptr": "0x14CDC9",
+        "domain": [
+          0,
+          1
+        ],
+        "raw_hex": "002059120014CDC9000100000001",
+        "sha256": "A3A5D7355F0EBA74DEF6AC9857675EBDE34497924607577E3D7541DC04844A27",
+        "state_ptr": "0x205912"
+      }
+    ],
+    "claim": "CONFIRMED raw rows bind LGU/OCHK to one-byte RAM states and bind IN to a documented field0 pointer, all with domain 0..1"
+  },
+  "setters_and_selectors": {
+    "LGU": {
+      "state_ptr": "0x205910",
+      "setter": "0x1255E6",
+      "setter_to_selector_call": "0x125676 -> 0x12F7E2, argument R0=R5",
+      "selector_pointer_table": "0x149F46",
+      "command_row_domain": [
+        0,
+        1
+      ],
+      "selector_signed_upper_bound": 2,
+      "selector_boundary": "0x12F7E2 rejects only r5 > 2 via signed cmp/ble; selector 2 exists, negative direct-entry indices remain OPEN and are outside the documented command-row domain",
+      "documentary": {
+        "LGU0": "GUARD FLOAT",
+        "LGU1": "GUARD connected to LOW",
+        "manual_pdf_page": 72
+      }
+    },
+    "OCHK": {
+      "state_ptr": "0x205912",
+      "setter": "0x125ECA",
+      "setter_to_selector_call": "0x125F1E -> 0x12F840, argument R0=R5",
+      "selector_pointer_table": "0x149F8A",
+      "command_row_domain": [
+        0,
+        1
+      ],
+      "selector_signed_upper_bound": 1,
+      "selector_boundary": "0x12F840 rejects only r5 > 1 via signed cmp/ble; negative direct-entry indices remain OPEN and are outside the documented command-row domain",
+      "documentary": {
+        "OCHK0": "4WΩ check OFF",
+        "OCHK1": "4WΩ check ON",
+        "manual_pdf_pages": [
+          33,
+          67
+        ]
+      }
+    },
+    "IN": {
+      "field0_pointer": "0x205914",
+      "command_row_domain": [
+        0,
+        1
+      ],
+      "documentary": {
+        "IN0": "FRONT",
+        "IN1": "REAR",
+        "manual_pdf_page": 72
+      },
+      "boundary": "command row and field0 pointer are CONFIRMED; whether field0 is the effective runtime owner and how IN reaches CMDT/MMIO remain OPEN"
+    }
+  },
+  "family08_descriptors": [
+    {
+      "runtime": "0x149EF2",
+      "label": "LGU0",
+      "kind": 1,
+      "state_ptr": "0x20218C",
+      "raw_word": "0x0805",
+      "preserve_mask": "0x0000",
+      "native_delay": 0,
+      "sentinel_kind": "0x0058",
+      "raw_hex": "00010020218C08050000000000000058000000000000000000000000",
+      "sha256": "BA66C82A059466CB6AE424DCB9B4CA3716573EA115AC9A339E52E400833D1782"
+    },
+    {
+      "runtime": "0x149F0E",
+      "label": "LGU1",
+      "kind": 1,
+      "state_ptr": "0x20218C",
+      "raw_word": "0x080A",
+      "preserve_mask": "0x0000",
+      "native_delay": 0,
+      "sentinel_kind": "0x0058",
+      "raw_hex": "00010020218C080A0000000000000058000000000000000000000000",
+      "sha256": "96B58F0E260261F379DEFC11B186728AE383819C8581411904BB0DC8D8688CAD"
+    },
+    {
+      "runtime": "0x149F2A",
+      "label": "LGU snapshot/restore selector 2",
+      "kind": 1,
+      "state_ptr": "0x20218C",
+      "raw_word": "0x0800",
+      "preserve_mask": "0x00FC",
+      "native_delay": 0,
+      "sentinel_kind": "0x0058",
+      "raw_hex": "00010020218C080000FC000000000058000000000000000000000000",
+      "sha256": "E275F81184C8840DDD1142267B06F27EE1A1941A07F2DCA52A98C47E597EA3B7"
+    },
+    {
+      "runtime": "0x149F52",
+      "label": "OCHK0",
+      "kind": 1,
+      "state_ptr": "0x20218C",
+      "raw_word": "0x0810",
+      "preserve_mask": "0x00CF",
+      "native_delay": 0,
+      "sentinel_kind": "0x0058",
+      "raw_hex": "00010020218C081000CF000000000058000000000000000000000000",
+      "sha256": "39213408CFB3630B18D5CBC2FE0EA9BF137E275BC73DACEDACE12A109623933E"
+    },
+    {
+      "runtime": "0x149F6E",
+      "label": "OCHK1",
+      "kind": 1,
+      "state_ptr": "0x20218C",
+      "raw_word": "0x0820",
+      "preserve_mask": "0x00CF",
+      "native_delay": 0,
+      "sentinel_kind": "0x0058",
+      "raw_hex": "00010020218C082000CF000000000058000000000000000000000000",
+      "sha256": "815B1CDD681143B3DE10BBE175FC261863A0BAE8310394BFA02D171C69F38291"
+    }
+  ],
+  "pointer_tables": {
+    "0x149F46": [
+      "0x149EF2",
+      "0x149F0E",
+      "0x149F2A"
+    ],
+    "0x149F8A": [
+      "0x149F52",
+      "0x149F6E"
+    ]
+  },
+  "selector_helpers": {
+    "LGU": {
+      "runtime_start": "0x12F7E2",
+      "runtime_end_exclusive": "0x12F840",
+      "raw_hex": "01006DF60FF601006DF51B971B870D05792500024F0A790000636FE0FFFA402A17F50FD01070010078006B2000149F4601006FE0FFF601006F60FFF65E12EBA46FE0FFFA6BA5002022206F60FFFA40000B870B9701006D7501006D765470",
+      "prologue_to_rts": "full helper body including RTS",
+      "bounded_interpretation": [
+        "signed compare rejects only r5 > 2",
+        "accepted path sign-extends r5, scales it by 4, loads pointer table 0x149F46, fetches descriptor and calls 0x12EBA4",
+        "selector 2 is statically present; negative direct-entry indices remain OPEN"
+      ]
+    },
+    "OCHK": {
+      "runtime_start": "0x12F840",
+      "runtime_end_exclusive": "0x12F898",
+      "raw_hex": "01006DF60FF601006DF51B971B870D05792500014F0A790000636FE0FFFA402417F50FD01070010078006B2000149F8A01006FE0FFF601006F60FFF65E12EBA46FE0FFFA6F60FFFA40000B870B9701006D7501006D765470",
+      "prologue_to_rts": "full helper body including RTS",
+      "bounded_interpretation": [
+        "signed compare rejects only r5 > 1",
+        "accepted path sign-extends r5, scales it by 4, loads pointer table 0x149F8A, fetches descriptor and calls 0x12EBA4",
+        "negative direct-entry indices remain OPEN"
+      ]
+    }
+  },
+  "kind1_parent_algorithm": {
+    "parent_schema": "adcmt7470-cmdt-kind1-transition-contract-v1",
+    "entry": "12EBA4",
+    "desired_expression": "raw | (u8[20219D] & mask)",
+    "groups": [
+      "0030",
+      "000F"
+    ],
+    "transition_bit_contribution": "0800",
+    "fixed_internal_delays": [
+      {
+        "after_sender": "12EC30",
+        "argument_load_site": "12EC38",
+        "argument_load_opcode": "7A0000000064",
+        "delay_call_site": "12EC3E",
+        "delay_call_opcode": "5E112586",
+        "opaque_units": "0064"
+      },
+      {
+        "after_sender": "12EC46",
+        "argument_load_site": "12EC4E",
+        "argument_load_opcode": "7A0000000028",
+        "delay_call_site": "12EC54",
+        "delay_call_opcode": "5E112586",
+        "opaque_units": "0028"
+      },
+      {
+        "after_sender": "12EC9E",
+        "argument_load_site": "12ECA6",
+        "argument_load_opcode": "7A0000000014",
+        "delay_call_site": "12ECAC",
+        "delay_call_opcode": "5E112586",
+        "opaque_units": "0014"
+      },
+      {
+        "after_sender": "12ECCC",
+        "argument_load_site": "12ECD4",
+        "argument_load_opcode": "7A0000000050",
+        "delay_call_site": "12ECDA",
+        "delay_call_opcode": "5E112586",
+        "opaque_units": "0050"
+      }
+    ],
+    "algorithm": {
+      "group_0030_bridge": [
+        "if old&0030 differs and desired&0030 is nonzero",
+        "send((old&00C3)|0800|(desired&0030)); delay(0064)",
+        "send((old&00C3)|0800); delay(0028); *state_ptr=(old&00C3)|0800"
+      ],
+      "group_000F_transition": [
+        "if old&000F differs from desired&000F, t=0",
+        "if desired&000C: t=0800|(desired&000C); send(t); delay(0014)",
+        "if desired&0003: t=0800|(desired&000F); send(t)",
+        "delay(0050); t=0800|(t&0003); send(t); *state_ptr=t"
+      ],
+      "final": "u16[20219C]=desired"
+    }
+  },
+  "field_map": {
+    "0x000F": {
+      "role": "LGU/guard selection in the recovered command path",
+      "values": {
+        "0x5": "LGU0 / FLOAT",
+        "0xA": "LGU1 / LOW"
+      },
+      "status": "STRONG static plus documentary; electrical realization unmeasured"
+    },
+    "0x0030": {
+      "role": "OCHK 4WΩ lead-check selection in the recovered command path",
+      "values": {
+        "0x10": "OCHK0 / OFF",
+        "0x20": "OCHK1 / ON"
+      },
+      "status": "STRONG static plus documentary; exact switched nodes unmeasured"
+    },
+    "0x0800": {
+      "role": "transition contribution used by the staged kind1 sequencer",
+      "status": "CONFIRMED construction; physical meaning OPEN"
+    }
+  },
+  "wire_predictions": [
+    {
+      "action": "LGU0",
+      "logical_descriptor_target": "0x0805",
+      "actual_cmdt": "stateful staged sequence; exact intermediate words depend on old u16[0x20219C]"
+    },
+    {
+      "action": "LGU1",
+      "logical_descriptor_target": "0x080A",
+      "actual_cmdt": "stateful staged sequence; exact intermediate words depend on old u16[0x20219C]"
+    },
+    {
+      "action": "OCHK0",
+      "logical_descriptor_target": "0x0810 | (u8[0x20219D] & 0x00CF)",
+      "actual_cmdt": "stateful staged sequence; preserve/bridge behavior must be evaluated from prior shadow"
+    },
+    {
+      "action": "OCHK1",
+      "logical_descriptor_target": "0x0820 | (u8[0x20219D] & 0x00CF)",
+      "actual_cmdt": "stateful staged sequence; preserve/bridge behavior must be evaluated from prior shadow"
+    }
+  ],
+  "delay_sites": [
+    {
+      "after_sender": "0x12EC30",
+      "call": "0x12EC38",
+      "native_delay_argument": 100,
+      "argument_load_site": "0x12EC38",
+      "argument_load_opcode": "7A0000000064",
+      "delay_call_site": "0x12EC3E",
+      "delay_call_opcode": "5E112586",
+      "role": "after bridge word for 0x0030 transition"
+    },
+    {
+      "after_sender": "0x12EC46",
+      "call": "0x12EC4E",
+      "native_delay_argument": 40,
+      "argument_load_site": "0x12EC4E",
+      "argument_load_opcode": "7A0000000028",
+      "delay_call_site": "0x12EC54",
+      "delay_call_opcode": "5E112586",
+      "role": "after clear word for 0x0030 transition"
+    },
+    {
+      "after_sender": "0x12EC9E",
+      "call": "0x12ECA6",
+      "native_delay_argument": 20,
+      "argument_load_site": "0x12ECA6",
+      "argument_load_opcode": "7A0000000014",
+      "delay_call_site": "0x12ECAC",
+      "delay_call_opcode": "5E112586",
+      "role": "after first staged 0x000F intermediate word when desired&0x000C != 0"
+    },
+    {
+      "after_sender": "0x12ECCC",
+      "call": "0x12ECD4",
+      "native_delay_argument": 80,
+      "argument_load_site": "0x12ECD4",
+      "argument_load_opcode": "7A0000000050",
+      "delay_call_site": "0x12ECDA",
+      "delay_call_opcode": "5E112586",
+      "role": "before final staged 0x000F commit word"
+    }
+  ],
+  "raw_absolute_jsr_pattern_census": {
+    "boundary": "raw byte-pattern census; instruction alignment/reachability is not implied for every site",
+    "targets": {
+      "0x12F7E2": [
+        "0x125676",
+        "0x12F0A4",
+        "0x131562",
+        "0x13161A",
+        "0x133218",
+        "0x1332CC",
+        "0x133370",
+        "0x1333C0",
+        "0x133410",
+        "0x1334A2"
+      ],
+      "0x12F840": [
+        "0x125F1E",
+        "0x133212",
+        "0x1332C4"
+      ]
+    }
+  },
+  "classification": {
+    "switching_mechanism": "STRONG staged physical-control intent from field groups, bridge words and fixed delays",
+    "relay_identity": "OPEN; static code does not distinguish relay, analog switch, ASIC output or mixed realization",
+    "in_front_rear_cmdt": "OPEN; no setter-to-family08 or other CMDT edge recovered"
+  },
+  "open": [
+    "exact physical relay/switch/ASIC nodes driven by family08",
+    "conversion of native delay arguments to time and required live tolerances",
+    "initial u16[0x20219C]/u8[0x20219D] at each host-command boundary",
+    "IN0/IN1 execution path from u8[0x205914] to physical front/rear selection",
+    "intended semantics of direct negative selector indices if helper entry is called outside the documented command-row domain",
+    "whether any family08 sender return failure is surfaced by the external ADC command parser"
+  ]
+}

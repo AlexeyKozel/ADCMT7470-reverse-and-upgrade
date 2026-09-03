@@ -19,8 +19,9 @@ The public scope covers:
 - an experimental Antminer/Xilinx Zynq PL scaffold.
 
 Front-panel emulation, GPIB compatibility, exact original display arithmetic,
-native NVM writes, proprietary firmware, vendor manuals, and unrestricted live
-control are outside this public release.
+native NVM writes, vendor manuals, and unrestricted live control are outside
+this public release. A hash-bound U17 external-Flash snapshot is included as
+research evidence; it is not a complete bootable firmware image.
 
 ## Evidence status
 
@@ -44,6 +45,9 @@ See [Project Status](docs/PROJECT_STATUS.md) and the
 [Five-Wire Interface Specification](docs/FIVE_WIRE_INTERFACE.md).
 The measured U1 control freedom and one explicitly non-validated replacement
 option are documented in [U1 Multiplexer Upgrade Candidate](docs/U1_MULTIPLEXER_UPGRADE_CANDIDATE.md).
+The complete logic-analyzer acquisition inventory and the U17 binary evidence
+package are documented in [Evidence Corpus](evidence/README.md). Current U17
+static findings are summarized in [U17 Firmware Analysis](docs/U17_FIRMWARE_ANALYSIS.md).
 
 ## Current controller and PL status
 
@@ -69,18 +73,21 @@ machine/     Selected compact machine-readable contracts and test vectors
 reference/c/ Portable C reference components and unit tests
 src/pl/host/ Python ABI and fail-closed U1 transaction compiler
 src/pl/      Selected ABI, RTL primitives, testbenches, and simulation runners
-tools/       Public release-manifest builder and validator
+tools/       Evidence decoding and inspection utilities
+evidence/    Hash-bound raw capture and U17 evidence packages
+.github/     CI and publication-integrity plumbing
 ```
 
-Raw firmware, FPGA configuration data, manuals, raw captures, local project
-journals, generated Vivado outputs, and private workspace paths are not part of
-this projection.
+Vendor manuals, local project journals, generated Vivado outputs, private
+workspace paths, and historical/rejected hypothesis files are not part of this
+projection. Raw captures and U17 binary evidence are distributed as ZIP files
+because their uncompressed logical size is about 81.7 GB.
 
 ## Quick verification
 
 ```powershell
-python -B tools/build_public_release_manifest.py --check
-python -B tools/validate_public_tree.py
+python -B .github/scripts/build_public_release_manifest.py --check
+python -B .github/scripts/validate_public_tree.py
 python -B src/pl/host/test_u1_bitmap_transaction.py
 ```
 

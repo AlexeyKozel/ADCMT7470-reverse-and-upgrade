@@ -1,0 +1,48 @@
+{
+  "schema": "adcmt7470-u17-binary-evidence-package-v1",
+  "status": "RAW_DUMP_PRESERVED_DERIVED_FILES_HASH_BOUND",
+  "instrument": "ADCMT 7470 A01",
+  "acquisition": {
+    "device": "M29W400B in U17 position",
+    "method": "desoldered device read with XGecu T76 verification enabled",
+    "independent_second_read": false,
+    "boundary": "Snapshot predates a later INT CAL operation and is not the complete self-contained instrument firmware."
+  },
+  "files": [
+    {
+      "archive_path": "ROM_dump/M29W400B@TSOP48_U17_ADC7470_A01.BIN",
+      "role": "RAW_U17_FLASH_DUMP",
+      "size_bytes": 524288,
+      "sha256": "9F3C193CE15F4B6ADB0E76035D74130CCB65EE0252F3C7B36825C1EF947A0696"
+    },
+    {
+      "archive_path": "derived/firmware/M29W400B_U17_ADC7470_A01_wordswap16.bin",
+      "role": "DERIVED_16_BIT_BYTE_SWAPPED_VIEW",
+      "size_bytes": 524288,
+      "sha256": "A3AFB8541B332B82BFD7213661A45C8D6816C2251DBF9915BBAEB64A30DD9F03"
+    },
+    {
+      "archive_path": "derived/firmware/XCS30XL_U17_EXPRESS.bin",
+      "role": "DERIVED_XCS30XL_EXPRESS_CONFIGURATION_PAYLOAD",
+      "size_bytes": 37337,
+      "sha256": "AF35E6D7B062107BE34871EDC87C927A7AFEA8641A6133CE1CE454A22B2BD6ED"
+    }
+  ],
+  "xcs30xl_extraction": {
+    "source_offset": 458752,
+    "transform": [
+      "wordswap16",
+      "bitreverse8"
+    ],
+    "header_hex": "FFFFF2048EC1D2",
+    "declared_bit_count": 298689,
+    "prom_size_bits": 298696,
+    "frame_count": 933,
+    "frame_length_bytes": 40,
+    "body_length_bytes": 37320,
+    "post_frame_padding_bytes": 10,
+    "exact_transport_size_equation_bits": "56 + 933*320 + 80 = 298696",
+    "body_sha256": "C0F121FD2E9772AF809E7A57E61CA5387A16E67675F2FC8AE473082291C68950",
+    "boot_authority": "OPEN"
+  }
+}

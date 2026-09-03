@@ -17,10 +17,14 @@ jobs:
           python-version: "3.12"
       - name: Verify release manifest and publication policy
         run: |
-          python -B tools/build_public_release_manifest.py --check
-          python -B tools/validate_public_tree.py
+          python -B .github/scripts/build_public_release_manifest.py --check
+          python -B .github/scripts/validate_public_tree.py
       - name: Test the U1 host compiler
         run: python -B src/pl/host/test_u1_bitmap_transaction.py
+      - name: Test the raw-capture edge extractor
+        run: python -B tools/evidence/tests/test_extract_cross_data_edges.py
+      - name: Reproduce the XCS30XL payload from published U17 bytes
+        run: python -B tools/evidence/tests/test_extract_xcs30xl_express_bitstream.py
       - name: Build and run portable C reference tests
         shell: bash
         run: |

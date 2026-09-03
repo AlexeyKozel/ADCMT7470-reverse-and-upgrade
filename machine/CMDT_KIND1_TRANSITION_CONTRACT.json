@@ -1,0 +1,96 @@
+{
+  "schema": "adcmt7470-cmdt-kind1-transition-contract-v1",
+  "status": "CONFIRMED static command construction; physical bit meanings and delay units OPEN",
+  "source": "derived/firmware/M29W400B_U17_ADC7470_A01_wordswap16.bin",
+  "source_sha256": "A3AFB8541B332B82BFD7213661A45C8D6816C2251DBF9915BBAEB64A30DD9F03",
+  "runtime_base": "100000",
+  "sequencer": {
+    "entry": "12EBA4",
+    "descriptor_fields": {
+      "state_ptr": "+02 BE32",
+      "raw": "+06 BE16",
+      "mask": "+08 BE16"
+    },
+    "shadow_desired_address": "20219C",
+    "shadow_low_byte_address": "20219D",
+    "desired_expression": "raw | (u8[20219D] & mask)",
+    "group_masks": [
+      "0030",
+      "000F"
+    ],
+    "transition_bit_contribution": "0800",
+    "sender_target": "109B8C",
+    "sender_sites": [
+      "12EC30",
+      "12EC46",
+      "12EC9E",
+      "12ECCC",
+      "12ECF0"
+    ],
+    "fixed_internal_delays": [
+      {
+        "after_sender": "12EC30",
+        "argument_load_site": "12EC38",
+        "argument_load_opcode": "7A0000000064",
+        "delay_call_site": "12EC3E",
+        "delay_call_opcode": "5E112586",
+        "opaque_units": "0064"
+      },
+      {
+        "after_sender": "12EC46",
+        "argument_load_site": "12EC4E",
+        "argument_load_opcode": "7A0000000028",
+        "delay_call_site": "12EC54",
+        "delay_call_opcode": "5E112586",
+        "opaque_units": "0028"
+      },
+      {
+        "after_sender": "12EC9E",
+        "argument_load_site": "12ECA6",
+        "argument_load_opcode": "7A0000000014",
+        "delay_call_site": "12ECAC",
+        "delay_call_opcode": "5E112586",
+        "opaque_units": "0014"
+      },
+      {
+        "after_sender": "12ECCC",
+        "argument_load_site": "12ECD4",
+        "argument_load_opcode": "7A0000000050",
+        "delay_call_site": "12ECDA",
+        "delay_call_opcode": "5E112586",
+        "opaque_units": "0050"
+      }
+    ],
+    "algorithm": {
+      "group_0030_bridge": [
+        "if old&0030 differs and desired&0030 is nonzero",
+        "send((old&00C3)|0800|(desired&0030)); delay(0064)",
+        "send((old&00C3)|0800); delay(0028); *state_ptr=(old&00C3)|0800"
+      ],
+      "group_000F_transition": [
+        "if old&000F differs from desired&000F, t=0",
+        "if desired&000C: t=0800|(desired&000C); send(t); delay(0014)",
+        "if desired&0003: t=0800|(desired&000F); send(t)",
+        "delay(0050); t=0800|(t&0003); send(t); *state_ptr=t"
+      ],
+      "final": "u16[20219C]=desired"
+    },
+    "native_return_behavior": "returns the last 109B8C result, or zero if no sender branch ran; intermediate sender failures are overwritten and not tested"
+  },
+  "dispatcher": {
+    "entry": "12ED22",
+    "kind1_call": "12ED70",
+    "descriptor_delay_handler": "12EAFA",
+    "descriptor_delay_call": "12ED80",
+    "note": "kind=1 sequencer does not read descriptor +0A itself; common dispatcher applies nonzero descriptor delay after the sequencer"
+  },
+  "controller_policy": {
+    "replay": "preserve event order and opaque delay values exactly",
+    "error_handling": "an alternative controller should check every transport send even though native sequencer only returns the final result"
+  },
+  "open": [
+    "physical meanings of 0800, 0030 and 000F",
+    "conversion of native delay arguments to time",
+    "electrical safe-state meaning of each transition"
+  ]
+}

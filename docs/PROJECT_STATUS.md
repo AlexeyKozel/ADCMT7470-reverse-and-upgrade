@@ -14,6 +14,7 @@ Controller manifest v82 SHA-256:
 | Family08 state model | `CONFIRMED, bounded` | Exact stateful replay covers 71/71 canonical frames. | Physical meaning and safe synthesis of every possible state are incomplete. |
 | U1 multiplexer control | `STRONG, bounded` | Retained `8 + 7` control planes and multi-hot capability were externally measured. | Safe physical configurations must be enforced by the replacement controller. |
 | Startup replay | `CONFIRMED offline` | The captured startup trace is executable as a hash-bound oracle. | It is not proven to be minimal or universally safe for live startup. |
+| U17 static analysis | `CONFIRMED / STRONG, bounded` | External-Flash dump, XCS30XL payload, diagnostic routines, command builders, and MMIO read census are published. | Low-address firmware, boot ownership, direct MMIO-to-pin causality, and complete binary coverage remain open. |
 | Status and recovery | `CONFIRMED static / OBSERVED wire` | Contextual STDT handling, self-test, epoch, and fail-closed recovery contracts exist. | Physical producer causality, queue drain, freshness, and live timeout limits remain open. |
 | Ordinary acquisition | `CONFIRMED offline / OPEN live` | Nineteen static output plans and bounded DCV lifecycle contracts exist. | Live validity, generic phase identity, ordinary ohms acquisition, and metrology remain open. |
 | PL v2 | `OFFLINE SOURCE SCAFFOLD` | ABI, integrity, ownership primitives, and a host-side U1 compiler are present. | No integrated sequencer, physical top, current-hash full simulation, or live authorization. |
@@ -27,6 +28,10 @@ Controller manifest v82 SHA-256:
 - U1 15-bit bitmap evidence and a source-bound host transaction compiler;
 - a portable C wire/transaction reference layer;
 - PL ABI v2 and isolated integrity, ownership, ring, fault, and guard primitives;
+- all 397 raw logic-analyzer acquisitions with per-file SHA-256 and explicit
+  canonical-versus-supplemental evidence status;
+- the raw U17 dump, derived binary views, and current U17 static-analysis
+  contracts;
 - English evidence, interface, architecture, and provenance documents.
 
 ## Important findings

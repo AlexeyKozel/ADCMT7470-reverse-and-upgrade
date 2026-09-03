@@ -1,0 +1,3416 @@
+{
+  "schema": "adcmt7470-raw-capture-package-v1",
+  "status": "RAW_ACQUISITION_BYTES_UNMODIFIED_AND_SHA256_VERIFIED",
+  "instrument": "ADCMT 7470",
+  "package_id": "live-2026-08-29",
+  "capture_count": 170,
+  "logical_size_bytes": 32843792640,
+  "canonical_selection_source": {
+    "path": "derived/protocol/WIRE_TIMING_SOURCE_MANIFEST_V1.json",
+    "sha256": "61FEECB3A640F2E87D1D03522EA992411CE21FDB7E0B3013B233B2AFA9D7866B",
+    "content_digest": "AADCB62BF1C5832F3A9A367B048B33AEEB270C4595A0D3D1BA4BE494F2EB58E3"
+  },
+  "archive_tool": "bsdtar 3.8.8 - libarchive 3.8.8 zlib/1.2.13.1-motley liblzma/5.8.1 bz2lib/1.0.8 libzstd/1.5.7 cng/2.0 libb2/bundled ",
+  "captures": [
+    {
+      "capture_id": "P100_REAR_2W_TO_4W_OHM_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P100_REAR_2W_TO_4W_OHM_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "87FCBD7E768D5B3BDEE4FC5E6EB13D43EF5095E8DF40F36BB6CBFFE268232E7F",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P101_REAR_4W_R5_TO_R2_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P101_REAR_4W_R5_TO_R2_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "01CC127966AA3DB2DE6B8EB30DA3D267716DF82D2D8BE7C43D7E86B06BB80A80",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P102_REAR_4W_R2_TO_R5_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P102_REAR_4W_R2_TO_R5_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "3DD27666C26AB6769A7D5B8F53F2D1EE2655C0B5B651ADF2F67721E8029D626E",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P103_REAR_4W_R5_TO_R3_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P103_REAR_4W_R5_TO_R3_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "FF0BBFF9B06CAEAD0AD7D04FE267871735D25FB1279DB41A0B93F8C54291C3D8",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P104_REAR_4W_R3_TO_R5_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P104_REAR_4W_R3_TO_R5_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "41653388CA3FE89CFFE4B06E7E835A78B361A658CEC1E2CE653AA59CF387BE7F",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P105_REAR_4W_R5_TO_R4_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P105_REAR_4W_R5_TO_R4_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "46755AA18955E22345BA733738C29D0CE70A6480B3D3E557FE85A10DAAF1AE5E",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P106_REAR_4W_R4_TO_R5_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P106_REAR_4W_R4_TO_R5_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "B09C0E72AAB54CB3698FB89FBF7A77E24FC4C998E5F592A593ED388E3F68A6F5",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P107_REAR_4W_R5_TO_R6_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P107_REAR_4W_R5_TO_R6_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "F0EAF49809D02594F79EF97568E72C1D22135E2B3C90A57D2E9D998CAB905A58",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P108_REAR_4W_R6_TO_R5_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P108_REAR_4W_R6_TO_R5_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "E5AB6792349FB3B71E3803FD4E4361390FDAFAE72EEDBA9C943322A408202B3B",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P109_REAR_4W_R5_TO_R7_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P109_REAR_4W_R5_TO_R7_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "AE804019DE6043BB13D615FEF25D2380F5B1362325F3B6D3879276F565688ABA",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P10_INI_CONTINUOUS_AZ1_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P10_INI_CONTINUOUS_AZ1_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "5B4DF176A7D4E3383F5655AB69C997320CAE0F47366D733F291F91FCF8073CE7",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P110_REAR_4W_R7_TO_R5_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P110_REAR_4W_R7_TO_R5_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "D1EB20942A019294CDE1C6B5B01751663ACBCB23BFDB94AD6FF391A20BE1881C",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P111_REAR_4W_R5_TO_R8_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P111_REAR_4W_R5_TO_R8_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "08B9BF84E55EAC5F924F17286172583906450CB74ACDB1082587C89BC003CEA7",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P112_REAR_4W_R8_TO_R5_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P112_REAR_4W_R8_TO_R5_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "A165C947BAD568BB4ED2642A46103850970E612F24654DDA5C237B7011D751D3",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P113_REAR_4W_TO_DCV_FOR_LOG_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P113_REAR_4W_TO_DCV_FOR_LOG_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "652020923A726C5C5FACC6293DEA5B7F3F1B99A0B8DFEB0701C80B62953582ED",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P114_REAR_LOGUARD_OFF_TO_ON_50MHZ_5S_001",
+      "context": "TERMINAL_RELAY_TRANSITION",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P114_REAR_LOGUARD_OFF_TO_ON_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "26E5E500034E75302A321A35316CD789AD145D0350421380E496F902FDC0F798",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P115_REAR_LOGUARD_ON_TO_OFF_50MHZ_5S_001",
+      "context": "TERMINAL_RELAY_TRANSITION",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P115_REAR_LOGUARD_ON_TO_OFF_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "CC554A2EECAB648268C7126FF7FFE24E411D2F7E4F3362B2A55BE11524C59874",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P116_REAR_TO_FRONT_FOR_LOG_50MHZ_5S_001",
+      "context": "TERMINAL_RELAY_TRANSITION",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P116_REAR_TO_FRONT_FOR_LOG_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "A6018C136486D5F8DE0F0986F7EC5D58B87F39FAC135657BD4378913D462E29D",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P117_FRONT_LOGUARD_OFF_TO_ON_50MHZ_5S_001",
+      "context": "TERMINAL_RELAY_TRANSITION",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P117_FRONT_LOGUARD_OFF_TO_ON_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "3325D1D011CCF084FF6F21360FA50AC694C0F7AEC9C5F748551CA0A48D3C46E9",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P118_FRONT_LOGUARD_ON_TO_OFF_50MHZ_5S_001",
+      "context": "TERMINAL_RELAY_TRANSITION",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P118_FRONT_LOGUARD_ON_TO_OFF_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "5DA88F42697C65AA21A385A943393A234A2E1794D920443F2F3A7FB6E4D8D904",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P119_FRONT_DCV_ITP10_TO_ITS1MS_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P119_FRONT_DCV_ITP10_TO_ITS1MS_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "934AC68B7717AF98BA56B9EDB3FAE4F27C524B95B3EEE60C7D26DB0E7E42742D",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P11_CONTINUOUS_AZ1_TO_AZ0_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P11_CONTINUOUS_AZ1_TO_AZ0_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "A88F22A8D6902B20B52ED6C08FC7CF477B9AE9D3663BFEB7AADC5845941A8948",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P120_FRONT_DCV_ITS1MS_TO_ITP10_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P120_FRONT_DCV_ITS1MS_TO_ITP10_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "A9C46C150CF79444D62F3CD8DCCDAF9B048045DAB31453427F0B67774107A302",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P121_FRONT_DCV_ITP10_TO_ITP1_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P121_FRONT_DCV_ITP10_TO_ITP1_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "3DB1742BB8C3C26C25815CD034237603D7D557902369FD447F86CDE62148D2CD",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P122_FRONT_DCV_ITP1_TO_ITP10_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P122_FRONT_DCV_ITP1_TO_ITP10_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "B66E93971FA84DE101C795311208DEF2B80326F1046ADEE53EE5F5B74CD0F48B",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P123_FRONT_DCV_ITP10_TO_ITP5_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P123_FRONT_DCV_ITP10_TO_ITP5_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "E12BA3D716502D9CD4687EC3AECBA144DA990820A45DFAF3F2298798A9EAAF3E",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P124_FRONT_DCV_ITP5_TO_ITP10_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P124_FRONT_DCV_ITP5_TO_ITP10_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "BF0A88D9332C55340A072BFB9793AB91C2D4C2360B74CCF2D7C7320A2AD7C56F",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P125_FRONT_DCV_ITP10_TO_ITP100_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P125_FRONT_DCV_ITP10_TO_ITP100_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "61058EED20C79C6B2E9B9D4BC8D2691F359FDCF1906811FF8AAD8AE9914863AF",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P126_FRONT_DCV_ITP100_TO_ITP10_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P126_FRONT_DCV_ITP100_TO_ITP10_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "EEFAE1634E8D27D69F2F98D8C86A47DF77C01FFC883A171484A6AB0FAB6AC36F",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P127_SPEED_MEAS_SET_BUS_TRIGGER_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P127_SPEED_MEAS_SET_BUS_TRIGGER_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "99A4C3D86183DA09F3125D9C66D0B492B2B20DF23AEBB2C3FFA3115978F68E4B",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P128_SPEED_MEAS_RESULT_STORE_ON_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P128_SPEED_MEAS_RESULT_STORE_ON_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "10A61EF7E5CFAD0FE56F30DF5F6B9DE30466125E5DDEB51F5025D17103CF048D",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P130_MEAS_SET_ITS1MS_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P130_MEAS_SET_ITS1MS_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "72736A13F3F2777C00FA8F2669EA07894412637006054D2898398FA6315C4CCF",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P132_MEAS_ITS1MS_SINGLE_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P132_MEAS_ITS1MS_SINGLE_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "E79FB55F7C8CCF0FF5CFC1EA500577DAE534C6291C99489819C40245BDAA5C7C",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P133_MEAS_SET_ITP1_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P133_MEAS_SET_ITP1_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "76E75B4CD27BED83874D4DB8BF58077D9491331BE746EB030F03BAFCFFCC7A08",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P135_MEAS_ITP1_SINGLE_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P135_MEAS_ITP1_SINGLE_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "01B5DEF683FBD05DEB95AB3DA7B3A96D1F2620D5CC292C011500D057C928971B",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P136_MEAS_SET_ITP5_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P136_MEAS_SET_ITP5_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "FB6F8DB2463DB2C5D92EB1342948032DE57A1D295359B466B65BE241458B2112",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P138_MEAS_ITP5_SINGLE_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P138_MEAS_ITP5_SINGLE_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "4715CE9F7C9274473757C90711CF956E09CDE633E5D2ADCE5DC6722FFF851CDB",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P139_MEAS_SET_ITP10_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P139_MEAS_SET_ITP10_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "6D219D3C5B8401A7CB27BDB18D21D5AF1EB50645DC893ED4948B78E7470CDC27",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P141_MEAS_ITP10_SINGLE_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P141_MEAS_ITP10_SINGLE_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "2C29BDD73F707F8AF06B0ACE3A0C2B7BD5ADE1A9235D5279272112B8F607BDB6",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P142_MEAS_SET_ITP100_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P142_MEAS_SET_ITP100_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "3BBDF1376CB7F7962B0D737898D444462FFF759BADF302801DE88714F59949CE",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P144_MEAS_ITP100_TRIGGER_ONLY_10S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P144_MEAS_ITP100_TRIGGER_ONLY_10S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 312500480,
+      "sha256": "BAF5D2D9DCE05F0A66B08E0EFC5901BB897638D20CA11589E2042968FB27F97F",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P146_RESTORE_ITP10_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P146_RESTORE_ITP10_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "277E13DE0F4F7FF47F8BBB85F653FA45DE9CAE5B6DF5A25AE59B2E80C1CE1E85",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P148_RESTORE_TRIGGER_MANUAL_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P148_RESTORE_TRIGGER_MANUAL_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "91C5B6AF048D7529D00A778C10D83E3E903B87039FAAD2880A5DCEA9115CEE03",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P158_DAC0_DCV10_AZ1_FRESH_RESULT_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P158_DAC0_DCV10_AZ1_FRESH_RESULT_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 250000000,
+      "sha256": "38739CE7D48C29266C6C166EC5671935824460CCDE883EB4606AC3AD573855A8",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P15_RESTORE_AZ1_IDLE_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P15_RESTORE_AZ1_IDLE_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "E976167223E5AD2156398C31A29B272F67908916A14DA230EAA201DC4AD0BDAA",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P160_DACPLUS7_DCV10_AZ1_FRESH_RESULT_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P160_DACPLUS7_DCV10_AZ1_FRESH_RESULT_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 250000000,
+      "sha256": "7A1E0689F822CF2F719D4CE61B57111A129826A3997593DC373C16F578EF8848",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P162_DACMINUS7_DCV10_AZ1_FRESH_RESULT_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P162_DACMINUS7_DCV10_AZ1_FRESH_RESULT_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 250000000,
+      "sha256": "3D682BF0B9890DE85AD8A7FEABF8224F788CAB74CD29363A01A5582768B28BB8",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P167_R4_DAC0_AZ1_ONESHOT_FRESH_RESULT_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P167_R4_DAC0_AZ1_ONESHOT_FRESH_RESULT_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 250000000,
+      "sha256": "C1818E4A3A0EF5BFA03345B050C111C5A406423AA1E1040F8627511CE1996136",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P168_R4_DAC_PLUS1_AZ1_ONESHOT_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P168_R4_DAC_PLUS1_AZ1_ONESHOT_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 250000000,
+      "sha256": "071DBBE1A2966595F4D6D9CB1705F2DD9FB19324E53228CDD009F53C88B61E6B",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P169_R4_DAC_PLUS1P1_AZ1_ONESHOT_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P169_R4_DAC_PLUS1P1_AZ1_ONESHOT_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 250000000,
+      "sha256": "80F2D71FBDD3348284AD2D8FE846E8F6765B6EC93C1F4AE35BB5F85C3E449322",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P170_R4_DAC_PLUS1P2_AZ1_ONESHOT_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P170_R4_DAC_PLUS1P2_AZ1_ONESHOT_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 250000000,
+      "sha256": "D1C969A6C1A2EF2E6E463216606C87DD87D23685A330876FAF9E0ABD7C001C66",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P171_R4_DAC_PLUS1P25_AZ1_ONESHOT_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P171_R4_DAC_PLUS1P25_AZ1_ONESHOT_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 250000000,
+      "sha256": "6EBAA2E62389E259F0EFCE15DAECB98251626216DA9E30E1B453F695085895A3",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P172_R4_DAC_PLUS1P3_AZ1_ONESHOT_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P172_R4_DAC_PLUS1P3_AZ1_ONESHOT_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 250000000,
+      "sha256": "1FF8DBBFC2549A832B648FEFE1B10CE75A7996938827F8434C8D9BF0618149A5",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P173_R4_DAC_PLUS1P35_AZ1_ONESHOT_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P173_R4_DAC_PLUS1P35_AZ1_ONESHOT_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 250000000,
+      "sha256": "7B6B5530CCEF88ACB0171487B2D56461021566790E3F3827002196AE32266026",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P174_R4_DAC_PLUS2_AZ1_ONESHOT_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P174_R4_DAC_PLUS2_AZ1_ONESHOT_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 250000000,
+      "sha256": "AC1C68DB1A9F702DDE90C1D5E4AE08D5942EB63755B06E45D1CBA2326AF70166",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P175_R4_DAC_MINUS1_AZ1_ONESHOT_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P175_R4_DAC_MINUS1_AZ1_ONESHOT_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 250000000,
+      "sha256": "FF3AF3AF6C9A9331EC7ED454B02DFECC63A20A0C5E328B425978555F5F715A53",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P176_R4_DAC_MINUS1P1_AZ1_ONESHOT_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P176_R4_DAC_MINUS1P1_AZ1_ONESHOT_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 250000000,
+      "sha256": "18301D38B5581B904C53EC80959C9EA653868943962958D760FAC5DDDAD73144",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P177_R4_DAC_MINUS1P2_AZ1_ONESHOT_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P177_R4_DAC_MINUS1P2_AZ1_ONESHOT_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 250000000,
+      "sha256": "55B31FAF4E0FF7091F8E29B0DB57EEC9EF7D1AAFDD7B403C020081232F2F95F2",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P178_R4_DAC_MINUS1P25_AZ1_ONESHOT_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P178_R4_DAC_MINUS1P25_AZ1_ONESHOT_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 250000000,
+      "sha256": "04291EC5D09D707EEBF088ABBCA4AAF4B2C34C9855D887BF6AC560563456C93B",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P179_R4_DAC_MINUS1P3_AZ1_ONESHOT_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P179_R4_DAC_MINUS1P3_AZ1_ONESHOT_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 250000000,
+      "sha256": "DD58755773F13C7E52E28955A6F2DCF11388861EB2A31A8067973E08575AA863",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P180_R4_DAC_MINUS1P35_AZ1_ONESHOT_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P180_R4_DAC_MINUS1P35_AZ1_ONESHOT_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 250000000,
+      "sha256": "4AE6986A3D71C5FDF5AAC8C2EED1D790EF46A22B008194D1C34C5DF72E81975A",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P181_R4_DAC_MINUS2_AZ1_ONESHOT_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P181_R4_DAC_MINUS2_AZ1_ONESHOT_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 250000000,
+      "sha256": "AE981C1DD781389956338C449A4FCF9846DEFCC2A6DCBFE3F8298C2CF18298B5",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P184_AUTO_IMMEDIATE_CONTINUOUS_DAC0_STEADY_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P184_AUTO_IMMEDIATE_CONTINUOUS_DAC0_STEADY_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 250000000,
+      "sha256": "D9D21B4243865B2470241CAFD7BD84A0537405E9909E18AD8086B7D48A04F354",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P185_AUTO_CONTINUOUS_DAC0_TO_PLUS10_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P185_AUTO_CONTINUOUS_DAC0_TO_PLUS10_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 312500480,
+      "sha256": "5FF2F73B9D648097B56A5DCE8508BDAD97658C1442BCFAAB9B148C484BE85B0F",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P186_AUTO_R3_TO_R4_DAC0_TO_PLUS0P130_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P186_AUTO_R3_TO_R4_DAC0_TO_PLUS0P130_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 312500480,
+      "sha256": "118EDB9BB5344F977FF069D294781BB8E598DB37EEEDA44EB2522004C4B4193A",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P187_AUTO_R4_TO_R3_DAC0P130_TO_PLUS0P090_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P187_AUTO_R4_TO_R3_DAC0P130_TO_PLUS0P090_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 312500480,
+      "sha256": "B4E345F89A8645CE21DAB7BD882A7AC891527666EC1A2BE130752921C1AB0256",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P188_AUTO_R4_TO_R5_DAC1P15_TO_1P25_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P188_AUTO_R4_TO_R5_DAC1P15_TO_1P25_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 312500480,
+      "sha256": "04DD913FFD514A107902E1FAF6C64A029C632B6B55467E39380857A24B3504B0",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P189_AUTO_R5_TO_R4_DAC1P25_TO_PLUS0P900_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P189_AUTO_R5_TO_R4_DAC1P25_TO_PLUS0P900_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 312500480,
+      "sha256": "60324D66A1C66DD22FDED91DED907915546EB28042BF76774C2C0390A3ED4484",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P190_DCV_AUTO_TO_4W_R5_AZ1_FRONT_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P190_DCV_AUTO_TO_4W_R5_AZ1_FRONT_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 312500480,
+      "sha256": "14673D2ACE016D4CB976C9DE23A5FFDDF9969F169EF8A44641000AB3EC023DFA",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P191_4W_R5_AZ1_TO_AZ0_FRONT_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P191_4W_R5_AZ1_TO_AZ0_FRONT_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 312500480,
+      "sha256": "9B6A54569ECFBD48B1E997D7D7700EC3288BE8FD12EA14EFAD220465570F4719",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P192_4W_R5_AZ0_TO_AZ1_FRONT_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P192_4W_R5_AZ0_TO_AZ1_FRONT_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 312500480,
+      "sha256": "5B9F7ED43703287712164970ADCB4395A278A328EC84FF74FD1F101F8B6E3BB3",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P193_4W_TO_DCV_R5_AZ1_FRONT_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P193_4W_TO_DCV_R5_AZ1_FRONT_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 312500480,
+      "sha256": "8CA8EE783FC9FB2774782FCB008F5A67140BC9621EF9DAC65B4F4B371EA83D7A",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P194_DCV_R5_AZ1_TO_AZ0_FRONT_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P194_DCV_R5_AZ1_TO_AZ0_FRONT_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 312500480,
+      "sha256": "B765FEA8EF14FF9086AD3EE42AF94A7F9DF5915DBA99B4D03D223B72072C33AF",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P195_DCV_R5_AZ0_TO_AZ1_FRONT_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P195_DCV_R5_AZ0_TO_AZ1_FRONT_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 312500480,
+      "sha256": "9277B85779DF27A3A2B843C519F10DD6EDB03CC75C949F90629167725C75F687",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P196_DCV_TO_2W_R5_AZ1_FRONT_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P196_DCV_TO_2W_R5_AZ1_FRONT_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 312500480,
+      "sha256": "A18CB37A4B83505ED20EEF984533ECA0FECC0BD555F87B5167F7AEF67F88422E",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P197_2W_R5_AZ1_TO_AZ0_FRONT_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P197_2W_R5_AZ1_TO_AZ0_FRONT_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 312500480,
+      "sha256": "C8DB126688C54C84D9AD8FB9B03292269B87DC9B0DFDF9B28DF0C4E52DCDE02C",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P198_2W_R5_AZ0_TO_AZ1_FRONT_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P198_2W_R5_AZ0_TO_AZ1_FRONT_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 312500480,
+      "sha256": "CA1B9968E8BB101D9A7E728E9FEF52AE08C31A277CCD2DE98081C03D032293C2",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P199_2W_TO_DCV_R5_AZ1_FRONT_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P199_2W_TO_DCV_R5_AZ1_FRONT_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 312500480,
+      "sha256": "5344D40BEE26535D23711CF03704A76B934E2C15A669BBA249A19E341B39811F",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P200_DCV_R5_TO_R4_FAMILY2425_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P200_DCV_R5_TO_R4_FAMILY2425_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "D1148139821B8E708AC677147531B9082A2235C6B9FDF62ECCE99A1A5561F9D0",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P208_PREPARE_2W_R4_MEMORY_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P208_PREPARE_2W_R4_MEMORY_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 312500480,
+      "sha256": "74A4E3218B202FE9A5C453B3911C9EDF74A4198BEBFB54BF64DFB8438F13EE4D",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P209_DCV_2W_DCV_R4_FAMILY2425_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P209_DCV_2W_DCV_R4_FAMILY2425_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 312500480,
+      "sha256": "7970A9A94DE5F4AC5AEAE70E77301C6CFEE395D50C89232392A1EAB8FD914473",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P20_REAR_DCV_AZ1_MEASUREMENT_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P20_REAR_DCV_AZ1_MEASUREMENT_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "9A40CC085F80216709A60D1FEA01D4CD26D291BD949B37678EAB86560BA4A533",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P210_PREPARE_DCV_2W_R6_MEMORY_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P210_PREPARE_DCV_2W_R6_MEMORY_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 312500480,
+      "sha256": "6A4E4007147B689E1C87400638A1AC24E150947586A7D1A7FA398AEF896E49DE",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P211_DCV_2W_DCV_R6_FAMILY2425_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P211_DCV_2W_DCV_R6_FAMILY2425_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 312500480,
+      "sha256": "91577CE278A033C4684FAB0177B877A5D5792E3B0F5729536A89CCD46C34FD2B",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P212_DCV_R6_TO_R5_RESTORE_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P212_DCV_R6_TO_R5_RESTORE_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 312500480,
+      "sha256": "B3627C7946699F87C001D866000D7F5A716718B3B6AE55AF655AA32A150AFFEC",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P213_PREPARE_AZ0_DCV_2W_R5_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P213_PREPARE_AZ0_DCV_2W_R5_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 312500480,
+      "sha256": "CC662C7B0E73DB59A64098D0CA7EA49EC627A9DFF661D0AABB45A470D67DAC2B",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P214_DCV_2W_DCV_R5_AZ0_FAMILY2425_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P214_DCV_2W_DCV_R5_AZ0_FAMILY2425_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 312500480,
+      "sha256": "A0E9F3BA1EFE07AA0E5DF84347BDAA67FBDA9172A7B5327F5DA21A72971D1D22",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P215_RESTORE_DCV_R5_AZ1_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P215_RESTORE_DCV_R5_AZ1_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 312500480,
+      "sha256": "ADA654D92E7FA8ED46A721ACCC837AB5AA224AC819640960AB74EB1283B7F8A6",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P216_DCV_TO_2W_R5_ITP10_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P216_DCV_TO_2W_R5_ITP10_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "2EA122669CFC7750862DDC1F42B4D0004F8EF24E70DF824A18ACE770C5CE08A4",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P217_2W_R5_ITP10_TO_ITS1MS_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P217_2W_R5_ITP10_TO_ITS1MS_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "8D3A2CE79D852FF338F34722ACB932D18A1D6A72914F677F58B7A8A5D3DD4FAB",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P218_2W_R5_ITS1MS_TO_ITP10_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P218_2W_R5_ITS1MS_TO_ITP10_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "705F82AA1A3096637C50A7874F22FB109E2875FC7DBE352753C6DA7847B9CCBB",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P219_2W_TO_DCV_R5_ITP10_RESTORE_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P219_2W_TO_DCV_R5_ITP10_RESTORE_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "D741271A0845ED411649EDCBA40F23D5C6029A7449CF6BDB41706F39F97C352C",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P220_2W_SPEED_ABA_REPEAT_RESTORE_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P220_2W_SPEED_ABA_REPEAT_RESTORE_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 312500480,
+      "sha256": "1642BBE6FEE99A1880205CA5D9194F0A2367DE7F18DA6C1D484B7A0B03D19E07",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P223_FINAL_RECOVER_DCV_ITP10_AFTER_P221_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P223_FINAL_RECOVER_DCV_ITP10_AFTER_P221_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "2A9C3040B52D1F58C44DC9435EAF6950E6181567AE9F6A658EDF7F239328580D",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P224_4W_PER_FUNCTION_SPEED_MEMORY_RESTORE_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P224_4W_PER_FUNCTION_SPEED_MEMORY_RESTORE_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 312500480,
+      "sha256": "6CEE68569384C417F6B504EFE04BC1992048E0CF739A05976156488BA6E493E6",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P226_2W_PER_FUNCTION_SPEED_MEMORY_RESTORE_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P226_2W_PER_FUNCTION_SPEED_MEMORY_RESTORE_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 312500480,
+      "sha256": "C007A29C2200ECD15A963B821673781913CD63AD9DA45B43A5E0F71463C0CBEE",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P227_RESERVED_STAND_IDENTITY_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P227_RESERVED_STAND_IDENTITY_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "E03D90C95B00B04AB23FFB6347DF50DBB85C342C84D1B8DA5FBC391D68F42D1F",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P228_DCV_AZ1_TO_AZ0_SETTLE_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P228_DCV_AZ1_TO_AZ0_SETTLE_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 218750080,
+      "sha256": "113EDB9D6EC51B492C45F10D44E7803EE320CB2800BCF3C503930319B4EE7572",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P229_DCV_AZ0_SETTLED_IDENTITY_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P229_DCV_AZ0_SETTLED_IDENTITY_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "29EBAF0A1BABBCFA425FEA06B589D4F84147657C4987F125CEA05CE0645E1DD7",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P230_DCV_AZ0_TO_AZ1_SETTLE_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P230_DCV_AZ0_TO_AZ1_SETTLE_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 218750080,
+      "sha256": "829E5CB0F87ADD6FF9A134DC73F3C3A21DF83032723791949CEEEEBB202ACF53",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P234_DCV_ITP5_FAST_IDENTITY_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P234_DCV_ITP5_FAST_IDENTITY_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 62500480,
+      "sha256": "F778F1CCFFAB5C3DC36636054A4A60FA4B5493CB6FC6086D7021C1C412217CAF",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P235_DCV_ITP5_TO_ITS1MS_SETTLE_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P235_DCV_ITP5_TO_ITS1MS_SETTLE_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "B8564C3719A3F676ECA9F5E3724490769CB003CD7B100FB339DDC6829B84DA97",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P236_DCV_ITS1MS_FAST_IDENTITY_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P236_DCV_ITS1MS_FAST_IDENTITY_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 62500480,
+      "sha256": "3253CB2056AD92F105AE7C1B90156A766C6D8C4AF7A4A7644EF9B71C1CD5BCD7",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P237_DCV_ITS1MS_TO_ITP10_RESTORE_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P237_DCV_ITS1MS_TO_ITP10_RESTORE_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 218750080,
+      "sha256": "17E6B7C89BFFBAE472D043562E0FB3534041F505B2E70798A580E86C7BFC960E",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P238_DCV_ITP10_TO_ITS1MS_REPEAT_A_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P238_DCV_ITP10_TO_ITS1MS_REPEAT_A_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "CEE1723CF2F2E3D977E47EA51D4E1DBBE2E265F254F225F4087BA4833E9970DA",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P239_DCV_ITS1MS_TO_ITP10_RESTORE_A_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P239_DCV_ITS1MS_TO_ITP10_RESTORE_A_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 218750080,
+      "sha256": "4298CC1A328B57B32775E0851FF20D88FCE5CEC47F88C5FE6C036BFF7652A150",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P23_REAR_DCV_AZ0_MEASUREMENT_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P23_REAR_DCV_AZ0_MEASUREMENT_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "839DCD033CCC03D4E70302F6C5391828E47C98ECBEE7275B8F0F94541BE04CF9",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P240_DCV_ITP10_TO_ITS1MS_REPEAT_B_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P240_DCV_ITP10_TO_ITS1MS_REPEAT_B_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "8F72DF3EAA6D34EE402E3163965041FC35075368D85EBBBF50809AE819E2D28E",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P241_DCV_ITS1MS_TO_ITP10_RESTORE_B_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P241_DCV_ITS1MS_TO_ITP10_RESTORE_B_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 218750080,
+      "sha256": "3AF03D48F1917AC8523BE680B92DC20596D111A23C7ED448CFE7E1B269799A0D",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P34_FRONT_2W_10K_AZ1_MEASUREMENT_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P34_FRONT_2W_10K_AZ1_MEASUREMENT_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "2A83A0717660442810681238C2AA05512D1EA36D6882466C54B1753345DDAAF4",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P38C_FRONT_4W_10K_AZ1_TRIGGER_ONLY_10S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P38C_FRONT_4W_10K_AZ1_TRIGGER_ONLY_10S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 312500480,
+      "sha256": "6C6E7D4FF1C472B1E046E8029D40CB7FF32120BF5643A76493F5A9BF729C8C54",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P43_DCV_R5_TO_R3_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P43_DCV_R5_TO_R3_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "F174166193F94E8EB934C5677839F3F338A60A4A67531DAFA3A3CF46757ABA14",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P44_DCV_R3_TO_R5_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P44_DCV_R3_TO_R5_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "31C012A5ADBBD5ECCA9F8A94C9B8FBB853D94018E01A299998C97DDC43176634",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P45_DCV_R5_TO_R4_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P45_DCV_R5_TO_R4_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "9744BEE01C0F77E62404AEB31BDA6CB8B872DA303EADDC69B0A87233AC589264",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P46_DCV_R4_TO_R5_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P46_DCV_R4_TO_R5_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "857698C9BCE90DF4BDCC43BCDFDD0E2F6C260868B2BE8E4B74B2691D0F243D9D",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P47_DCV_R5_TO_R6_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P47_DCV_R5_TO_R6_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "4964FBB06F740D13FE07420A4F88536CE1FAC7F80CB396C33E66E6CEE50F0F6F",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P48_DCV_R6_TO_R5_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P48_DCV_R6_TO_R5_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "8588009ECF078B05143060B8E46BB42C40FCF4826FAEB53163CF884C744B2610",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P49_DCV_R5_TO_R7_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P49_DCV_R5_TO_R7_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "B6284B741F11DE7731B44B62B3EF5B4F54CD2089A5194E4880DF4F217F1D8C6F",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P50_DCV_R7_TO_R5_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P50_DCV_R7_TO_R5_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "BD6147FF163EF62C16372FA90E07D825E618FEDFA9CE0828E91B9F32E4A9304F",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P51_DCV_TO_2W_OHM_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P51_DCV_TO_2W_OHM_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "12EA67932DDDB124537C7372E3CA1BB8E414FD5C1350568342111716F6ED633E",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P52_2W_R5_TO_R2_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P52_2W_R5_TO_R2_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "F581E4674E0508EA3D169D0ACBF0742768F6FC6C0123D25B92998FA4FC680FCB",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P53_2W_R2_TO_R5_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P53_2W_R2_TO_R5_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "6B051C255D6EFF9A7AD9884C12BDF9CDCF034BADB2624A97C02A4E3EA2B49AE0",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P54_2W_R5_TO_R3_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P54_2W_R5_TO_R3_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "D204E06C91C4933470E87816F20E3E194EBFEE97A30CE8F13649EA27E49356DD",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P55_2W_R3_TO_R5_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P55_2W_R3_TO_R5_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "25C2FD4CA6EEE0E271E5FA5B55213FEB10D5CE8A909E65D212D30F00EAF4878A",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P56_2W_R5_TO_R4_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P56_2W_R5_TO_R4_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "1A7E0860DE235DF9BB862EB701BEC300BB184F1F22F5CEAABFE3E5AB0BA20E34",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P57_2W_R4_TO_R5_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P57_2W_R4_TO_R5_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "0A5C02155CF9E706356CF294F3FB5EFE08CED13DFC80C17A78DA99989B639E9E",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P58_2W_R5_TO_R6_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P58_2W_R5_TO_R6_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "AC7B59DBCC93DAD00287FF5483B2A5D68B66825F93033E7F9D67D26BC944E24D",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P59_2W_R6_TO_R5_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P59_2W_R6_TO_R5_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "23B654F3B1C415A9091665CB3887CDD5B3524BE3BBF0940A3619F6C8B63ECBF1",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P5_AZ1_TO_AZ0_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P5_AZ1_TO_AZ0_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "0D9E35CC37782EEAE8CCC2D2F450292010631A8410AE67922C29D68557111BF5",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P60_2W_R5_TO_R7_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P60_2W_R5_TO_R7_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "2703A3C37AB770C92D1032BC554D7E8D9A773A1B6D3447D3C02419F9032CF6FC",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P61_2W_R7_TO_R5_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P61_2W_R7_TO_R5_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "6C091BB6E0253E771B6779742988A1D4820D96EF983CA28290AC4B906EB60C58",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P62_2W_R5_TO_R8_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P62_2W_R5_TO_R8_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "A3AA8CF34D1BD46BD65F92CB1A9316281D8F2D4D362605B1CD4F95E2AC4A9105",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P63_2W_R8_TO_R5_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P63_2W_R8_TO_R5_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "C6328C7E167AB9C90ABBB1524AC5BC22AB213A7F001A0C88F5DA29C870002D05",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P64_2W_TO_4W_OHM_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P64_2W_TO_4W_OHM_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "B8176C0BE4392FD524DCAEF4540894CFE50A4B04789A4F769DCB9CAEF21E0442",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P65_4W_R5_TO_R2_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P65_4W_R5_TO_R2_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "C4979170DB889054CDADCC6F1AF943F6AD0EA7E082ED2858BB8599978AFEDE2A",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P66_4W_R2_TO_R5_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P66_4W_R2_TO_R5_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "32871BB632EEB14F193EE81E068A67DCDBFE5452D1E51DE746E96984E45DDF97",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P67_4W_R5_TO_R3_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P67_4W_R5_TO_R3_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "EE879C6BD6867A525362847DCF7D75513EA5E62FD3381F8D3CA77BC67B20A892",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P68_4W_R3_TO_R5_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P68_4W_R3_TO_R5_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "622F09D29B3B41B54331320E7B2A57FC533539D98A30E24467299D8BC80C1ACB",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P69_4W_R5_TO_R4_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P69_4W_R5_TO_R4_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "211F66B37986F34B21C5DC711E102F8B8BB6EAFDDBF30C2DC8BD9C449A2182D6",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P6_AZ0_TO_AZ1_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P6_AZ0_TO_AZ1_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "483B9B50C1992F55FAC458C2B92C39A2CDAECBD38B89877CD9121849CA4645CC",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P70_4W_R4_TO_R5_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P70_4W_R4_TO_R5_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "4BB7002F7C289904C2F30A61F0F5723C333C6995CE8B40AA84AC61B1849DA11B",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P71_4W_R5_TO_R6_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P71_4W_R5_TO_R6_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "307CC308D62426E81CEFABC63E9F0EBAE31C27D2766F5983B7447457353232C1",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P72_4W_R6_TO_R5_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P72_4W_R6_TO_R5_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "EF426E3E4C01D531E56F1D9479C287E563866F3C7BE5059E4DC41344D606EAEB",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P73_4W_R5_TO_R7_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P73_4W_R5_TO_R7_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "56219D6E99CD6F8F43EB6201A4A7B4A21946C6AD1D5BA714FBC8CA91A5A834F8",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P74_4W_R7_TO_R5_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P74_4W_R7_TO_R5_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "8D34199F5865439B8653FA994D7CCA824BF1491F0BFD6BA2A8C769CF10985A0F",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P75_4W_R5_TO_R8_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P75_4W_R5_TO_R8_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "9744F4B595E594CBE1F90463D770CBA8313BD02012B77AA3C3BDCE9E7B12A907",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P76_4W_R8_TO_R5_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P76_4W_R8_TO_R5_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "57EC10AACF920A0D9EE8B2588D92014A7AF428B7FEE8A863FEEBB030D76B2402",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P77_FRONT_TO_REAR_50MHZ_5S_001",
+      "context": "TERMINAL_RELAY_TRANSITION",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P77_FRONT_TO_REAR_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "82370AFA241059A2B360E0B821412BDE247F3FA4F05CEBC5BD2AEBDA1E483D8C",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P78_REAR_4W_TO_DCV_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P78_REAR_4W_TO_DCV_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "BFD9ECD7B6B3E441BE84859AB95EFDF43421CA587DC90F6E339E310C6BBDF901",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P79_REAR_DCV_R5_TO_R3_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P79_REAR_DCV_R5_TO_R3_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "97756D06667FD462027B54EA923E91ADDB40D2BC70B49DC430F0D41E85C8DF70",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P80_REAR_DCV_R3_TO_R5_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P80_REAR_DCV_R3_TO_R5_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "69F81693B45CBB0936657DAD64D8857294976A882A4CD38C5FAB0D643B63EA4A",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P81_REAR_DCV_R5_TO_R4_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P81_REAR_DCV_R5_TO_R4_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "17B348740793E8A11E5CADFC891E582BF52FD1525A7377B3B08AB314D3830699",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P82_REAR_DCV_R4_TO_R5_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P82_REAR_DCV_R4_TO_R5_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "C47B8EC0933C370170D8DAE0067FF94E27DC7A9AED898C851A59B2FF2C870F10",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P83_REAR_DCV_R5_TO_R6_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P83_REAR_DCV_R5_TO_R6_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "A6728E07BF5AAF8A47A85E2738E52375FB8D44DA4763AEBA8143D5258590AD16",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P84_REAR_DCV_R6_TO_R5_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P84_REAR_DCV_R6_TO_R5_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "4ED5BE52A3A872AC76D407ED3E8BD0BA087A200A79A86E0F7958C29772099FE0",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P85_REAR_DCV_R5_TO_R7_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P85_REAR_DCV_R5_TO_R7_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "9634ACFCB6977E03F0D385BA5C9D6D9A95506B5F895B604C8F0A8F3C2134C609",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P86_REAR_DCV_R7_TO_R5_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P86_REAR_DCV_R7_TO_R5_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "3A8D82BD2D10768438DEDE5FECEAB29CDE24B5CBA4E7EB533B84676CA55D1C1F",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P87_REAR_DCV_TO_2W_OHM_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P87_REAR_DCV_TO_2W_OHM_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "9B1B03B3E2D910B488D520C4908EC0DA0CB0C90D57120AB0700AD9EFA6BA6567",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P88_REAR_2W_R5_TO_R2_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P88_REAR_2W_R5_TO_R2_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "8A925D28C04631DA54E36A506F6B08557ED913E75540B45A0F2768CCEC3C20C6",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P89_REAR_2W_R2_TO_R5_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P89_REAR_2W_R2_TO_R5_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "CCBD5B5A0F33072BA992F5D20F27F59345758FFFA4E243B6B02698B553E5541C",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P90_REAR_2W_R5_TO_R3_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P90_REAR_2W_R5_TO_R3_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "03CFBD06EDA2C3401C85EBD7636B123F649801BC83C07E953982906465BB8EC8",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P91_REAR_2W_R3_TO_R5_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P91_REAR_2W_R3_TO_R5_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "01C985D009EAE09DD4A5AFF2793A4858E3D504BF83E35A605F4401EC8207BDE5",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P92_REAR_2W_R5_TO_R4_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P92_REAR_2W_R5_TO_R4_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "3E434A830F70F73BA5F46425A99EC9CE908CB0BE652F7ED777F12BC7206F06FD",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P93_REAR_2W_R4_TO_R5_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P93_REAR_2W_R4_TO_R5_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "DB2D92FB1FE7961297AE04C1E75A99A176C06670C6903F42B8783FC89FB352A0",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P94_REAR_2W_R5_TO_R6_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P94_REAR_2W_R5_TO_R6_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "D1CB3C6337F7D8198A1F2A79D82BB000CB5FFCE540FAC732B4577D638BAEA4DB",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P95_REAR_2W_R6_TO_R5_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P95_REAR_2W_R6_TO_R5_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "9CA700963DB7F0357AEDB25187ADB375F5E4C823716908C1A9BDF717BFCECBAA",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P96_REAR_2W_R5_TO_R7_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P96_REAR_2W_R5_TO_R7_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "31E885A31926F4D0E79E26B39509493D92EA493CB5BF034891806563DD24B7F9",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P97_REAR_2W_R7_TO_R5_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P97_REAR_2W_R7_TO_R5_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "DA6E7A2E26FAE040E2EA512EF956546AD8303E096428B31D9789E4E2C1264955",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P98_REAR_2W_R5_TO_R8_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P98_REAR_2W_R5_TO_R8_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "38C25166AA3B08DAA0098DB34EBB8D574437262FE7D65662F5EE05026EFA214B",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    },
+    {
+      "capture_id": "P99_REAR_2W_R8_TO_R5_50MHZ_5S_001",
+      "context": "LIVE_OTHER",
+      "package_id": "live-2026-08-29",
+      "archive_path": "experiments/logic_analyzer/live_captures/2026-08-29/P99_REAR_2W_R8_TO_R5_50MHZ_5S_001/capture.raw",
+      "source_format": "raw",
+      "size_bytes": 156250240,
+      "sha256": "076085E2DFDACCBF9569C5A404A82637EA467FA960A1FA3EDB8FA1F8668912EE",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LIVE_RAW",
+      "acquisition_status": "COMPLETE"
+    }
+  ]
+}

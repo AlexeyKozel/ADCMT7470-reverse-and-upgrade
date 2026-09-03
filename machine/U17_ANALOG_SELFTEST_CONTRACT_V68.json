@@ -1,0 +1,360 @@
+{
+  "schema": "adcmt7470-u17-analog-selftest-contract-v68",
+  "instrument": "ADCMT 7470 A01",
+  "status": "CONFIRMED static transport/test structure plus OBSERVED cold-start wire oracle; physical producer and MMIO-to-pin identity OPEN",
+  "scope": "OFFLINE_A01_U17_AND_SINGLE_COLDSTART_CAPTURE",
+  "sources": [
+    {
+      "path": "derived/firmware/M29W400B_U17_ADC7470_A01_wordswap16.bin",
+      "sha256": "A3AFB8541B332B82BFD7213661A45C8D6816C2251DBF9915BBAEB64A30DD9F03"
+    },
+    {
+      "path": "derived/protocol/CONTROLLER_COLDSTART_ORACLE.json",
+      "sha256": "980192BA02E8D23016906A856B915354D4A6DD31EFFFCB5A2742F67FDF7E5D3A"
+    }
+  ],
+  "runtime_base": "0x100000",
+  "ranges": {
+    "adtrg_line_test": {
+      "runtime_start": "0x139554",
+      "runtime_end_exclusive": "0x13967E",
+      "length": 298,
+      "sha256": "2DEDEC80EEB0CE83909E36EBE0C01CAA47E151C93C8714AA60CAC1406B74DE98"
+    },
+    "adrst_line_test": {
+      "runtime_start": "0x13967E",
+      "runtime_end_exclusive": "0x1397DA",
+      "length": 348,
+      "sha256": "E3691377AFE9E7A865657F3C156535192CBE5A0F5DCB947475FCE6E4B1DD39A1"
+    },
+    "loopback_readback": {
+      "runtime_start": "0x13A178",
+      "runtime_end_exclusive": "0x13A2B8",
+      "length": 320,
+      "sha256": "6D2317AD9987B9A1DC56E6574C70D819E18405E7D9B980B9B45BC855D5A06BD7"
+    },
+    "common_cleanup_status": {
+      "runtime_start": "0x143A6C",
+      "runtime_end_exclusive": "0x143ADA",
+      "length": 110,
+      "sha256": "3293A4B7992A7579DFD71FDA67FEE411DBCFF41B8098DE41C7786CF7FAEFA114"
+    },
+    "status_fetch_6000": {
+      "runtime_start": "0x1096DA",
+      "runtime_end_exclusive": "0x109768",
+      "length": 142,
+      "sha256": "5DD8D57EC9CE2B4E32D9AAACE66AEEAA38AF890FD1A2C20503B89702B901CF3A"
+    },
+    "cmdt_sender_bounded_prefix": {
+      "runtime_start": "0x109B8C",
+      "runtime_end_exclusive": "0x109BBC",
+      "length": 48,
+      "sha256": "6C80FA48F8B8BEC530FA3134AF1008E9B16219F5E912996AD48976A2DAB36990",
+      "boundary_status": "BOUNDED_PREFIX_ONLY; complete function boundary OPEN"
+    }
+  },
+  "critical_bytes": {
+    "0x139584": "5E143A6C",
+    "0x1395B8": "5E1096DA",
+    "0x1395C8": "5E139208",
+    "0x1395CC": "79000003",
+    "0x1395E4": "5E1096DA",
+    "0x1395F8": "7340460A",
+    "0x1395FC": "79000063",
+    "0x139614": "5E109DBE",
+    "0x1396DC": "5E109C60",
+    "0x1396E0": "79000003",
+    "0x1396F8": "5E1096DA",
+    "0x13970C": "7340460A",
+    "0x139710": "79000063",
+    "0x139730": "5E109D80",
+    "0x139744": "5E1096DA",
+    "0x139758": "7340470A",
+    "0x13975C": "79000063",
+    "0x13A1AE": "5E1096DA",
+    "0x13A1D0": "5E109B8C",
+    "0x13A1D8": "5E109768",
+    "0x13A20C": "6F60FFFA1D504708",
+    "0x13A214": "79000063",
+    "0x13A278": "7A0099999999",
+    "0x143A7E": "5E109D80",
+    "0x143A8A": "5E1096DA",
+    "0x143A96": "79607000",
+    "0x143A9E": "5E109D80",
+    "0x143AA4": "01006B2000400000",
+    "0x143AB2": "01006B2000400000",
+    "0x143AC2": "6AA80040000A"
+  },
+  "raw_absolute_jsr_pattern_sites": {
+    "boundary": "raw byte-pattern census; instruction alignment/code reachability is not proven by this field",
+    "targets": {
+      "0x1096DA": [
+        "0x11DDFC",
+        "0x11DF34",
+        "0x129FD2",
+        "0x12C1D8",
+        "0x12C1F2",
+        "0x12F0EC",
+        "0x1395B8",
+        "0x1395E4",
+        "0x1396F8",
+        "0x139744",
+        "0x13A1AE",
+        "0x143A8A"
+      ],
+      "0x109D80": [
+        "0x1247FA",
+        "0x129EC2",
+        "0x139730",
+        "0x143A7E",
+        "0x143A9E"
+      ],
+      "0x109768": [
+        "0x13A1D8"
+      ],
+      "0x143A6C": [
+        "0x137F22",
+        "0x1387A2",
+        "0x139238",
+        "0x139304",
+        "0x1393EA",
+        "0x139584",
+        "0x139652",
+        "0x1396AE",
+        "0x1397AE",
+        "0x13A1BE",
+        "0x13A24C",
+        "0x143B8C"
+      ]
+    }
+  },
+  "test_function_table": {
+    "record_size": 14,
+    "records": [
+      {
+        "runtime": "0x13AD0E",
+        "length": 14,
+        "function": "0x139554",
+        "test_id": "0x0012",
+        "raw": "0013955400120000000000000001",
+        "sha256": "E831DD3A5D95184B93C43F23A8CEE2CA89E26FAFDBE0573A2ABF3CEDCAE7016D"
+      },
+      {
+        "runtime": "0x13AD1C",
+        "length": 14,
+        "function": "0x13967E",
+        "test_id": "0x0013",
+        "raw": "0013967E00130000000000000001",
+        "sha256": "4EAB1096934DBDF04C09C363B4EC345580B6D87E3690E8E9365F8CA84A288385"
+      }
+    ],
+    "claim": "CONFIRMED raw mapping test ID 0x12/0x13 to 0x139554/0x13967E"
+  },
+  "static_contracts": {
+    "adtrg_line_test": {
+      "entry": "0x139554",
+      "test_id": "0x0012",
+      "retry_count": 3,
+      "status_fetch": "0x1096DA",
+      "tested_status_bit": 12,
+      "condition_mismatch_failure_return": "0x0063",
+      "other_nonzero_helper_returns": "propagated opaque",
+      "sequence": [
+        "cleanup",
+        "status fetch",
+        "7000 acquisition wrapper",
+        "up to 3 status polls for bit12 set",
+        "finalize",
+        "cleanup"
+      ],
+      "line_semantics": "STRONG from static test topology and matching wire oracle; FPGA/pin causality OPEN"
+    },
+    "adrst_line_test": {
+      "entry": "0x13967E",
+      "test_id": "0x0013",
+      "retry_count_per_phase": 3,
+      "status_fetch": "0x1096DA",
+      "pulse_helper": "0x109D80",
+      "tested_status_bit": 12,
+      "phase1_exhaustion_temporary_local": "0x0063; execution continues to pulse and the next phase-2 status fetch overwrites this local",
+      "phase2_condition_mismatch_failure_return": "0x0063",
+      "other_nonzero_helper_returns": "propagated opaque",
+      "sequence": [
+        "CMDT 4000 wrapper",
+        "up to 3 polls observing bit12 set",
+        "phase-1 exhaustion stores temporary 0x0063 but does not terminate",
+        "pulse helper",
+        "phase-2 status fetch overwrites prior local",
+        "up to 3 polls for bit12 clear",
+        "report",
+        "cleanup"
+      ],
+      "line_semantics": "STRONG behavioral ADRST association; direct latch-to-pin ownership OPEN"
+    },
+    "loopback": {
+      "entry": "0x13A178",
+      "send_helper": "0x109B8C",
+      "read_helper": "0x109768",
+      "read_register": "u16[0x00400006]",
+      "comparison": "exact u16 equality with input word",
+      "echo_mismatch_failure_return": "0x0063",
+      "other_nonzero_helper_returns": "propagated/combined opaque",
+      "wire_cases": [
+        {
+          "test_word": "0000",
+          "cmdt_stdt_projection_capture_events": [
+            116,
+            117,
+            118,
+            119,
+            120
+          ],
+          "samples": [
+            258577184,
+            258579889,
+            258580460,
+            258583147,
+            258583718
+          ],
+          "other_events_within_capture_event_interval": []
+        },
+        {
+          "test_word": "5555",
+          "cmdt_stdt_projection_capture_events": [
+            131,
+            132,
+            134,
+            135,
+            136
+          ],
+          "samples": [
+            258608471,
+            258611175,
+            258611744,
+            258614434,
+            258615005
+          ],
+          "other_events_within_capture_event_interval": [
+            {
+              "capture_event": 133,
+              "sample": 258611478,
+              "end_sample": 258612578,
+              "role": "expect",
+              "operation": "addt_frame",
+              "payload": "00000000"
+            }
+          ]
+        },
+        {
+          "test_word": "2AAA",
+          "cmdt_stdt_projection_capture_events": [
+            147,
+            148,
+            149,
+            150,
+            151
+          ],
+          "samples": [
+            258639758,
+            258642462,
+            258643033,
+            258645720,
+            258646292
+          ],
+          "other_events_within_capture_event_interval": []
+        },
+        {
+          "test_word": "7FFF",
+          "cmdt_stdt_projection_capture_events": [
+            162,
+            163,
+            164,
+            165,
+            166
+          ],
+          "samples": [
+            258671044,
+            258673748,
+            258674320,
+            258677007,
+            258677578
+          ],
+          "other_events_within_capture_event_interval": []
+        }
+      ],
+      "wire_case_representation": "CMDT/STDT projection with all other events inside each capture-event interval exported separately"
+    },
+    "common_cleanup_status": {
+      "entry": "0x143A6C",
+      "status_mask": "0x7000",
+      "loop": "pulse/status retry until masked status is zero",
+      "post_loop_reads": [
+        "u32[0x00400000]",
+        "u32[0x00400000]"
+      ],
+      "post_loop_ack": "u8 0x04 -> 0x0040000A",
+      "read_semantics": "OPEN: drain/read-to-clear/latch/diagnostic alternatives"
+    }
+  },
+  "error_descriptors": {
+    "record_size": 28,
+    "record_base_and_first_code_field": "0x15B100",
+    "record_start_formula": "0x15B100 + selector*0x1C",
+    "string_pointer_offset": "0x18",
+    "physical_selector_slots_before_string_pool": "0x00..0xC4 (197 records); logical filtering semantics OPEN",
+    "records": [
+      {
+        "runtime_start": "0x15B1FC",
+        "table_index": "0x09",
+        "string_pointer": "0x15C715",
+        "text": "Communication error (Analog)",
+        "code_a": "0x00D2",
+        "code_b": "0x00D2",
+        "record_size": 28,
+        "raw": "00D200D206000000000000000000000000000000000000010015C715",
+        "sha256": "E8510A12F2B2ACC234ED8BEBEA047BC5A2E8C6B39845C8C8F16D4FA4B0F8EC4C"
+      },
+      {
+        "runtime_start": "0x15B2F8",
+        "table_index": "0x12",
+        "string_pointer": "0x15C797",
+        "text": "ADTRG line error",
+        "code_a": "0x00D4",
+        "code_b": "0x00D4",
+        "record_size": 28,
+        "raw": "00D400D406000000000000000000000000000000000000010015C797",
+        "sha256": "2A90AFD512F4219B95C14A44B85188A7BAD47A0A49AE763A583740F5B3F0C1A2"
+      },
+      {
+        "runtime_start": "0x15B314",
+        "table_index": "0x13",
+        "string_pointer": "0x15C7A8",
+        "text": "ADRST line error",
+        "code_a": "0x00D5",
+        "code_b": "0x00D5",
+        "record_size": 28,
+        "raw": "00D500D506000000000000000000000000000000000000010015C7A8",
+        "sha256": "964940F5DDE10A4BB518C5C999BD9400666A4633A2AB8505C697B795CE21E7B1"
+      }
+    ],
+    "routine_to_descriptor_dispatch": "OPEN; no direct static edge recovered",
+    "generic_failure_0x0063_to_descriptor_code": "OPEN; do not equate 0x0063 with 0x00D4/0x00D5"
+  },
+  "controller_implications": [
+    "Single cold-start capture supplies an observed logical replay candidate 36C6, u16 test word, exact STDT echo, 36C4, STDT 36C4. Static loopback code confirms exact u16 send/readback comparison, but capture-to-routine binding, repeatability and minimality remain OPEN.",
+    "ADTRG/ADRST diagnostics use status bit12 with bounded three-attempt polling phases. ADTRG mismatch and ADRST phase-2 mismatch synthesize 0x0063; ADRST phase-1 exhaustion is nonterminal because phase-2 status overwrites the temporary local. Other nonzero helper returns remain opaque and are propagated.",
+    "Recovery must preserve status and discarded-read ordering; discarded u32 values are not application measurements.",
+    "Error descriptor codes 0x00D2/0x00D4/0x00D5 are confirmed table data, but their dispatcher edge is OPEN."
+  ],
+  "open_boundaries": [
+    "MMIO register to FPGA pin mapping",
+    "physical producer and causality of status bit12",
+    "timing tolerance and safe live retry delays",
+    "freshness and FIFO/read-to-clear semantics of u32[0x00400000]",
+    "direct mapping from test ID/routine to descriptor index",
+    "instruction alignment and code reachability of whole-image raw absolute-JSR pattern census",
+    "binding of captured 36C6/test/echo/36C4 sequence to the static loopback routine",
+    "semantics and required handling of concurrent ADDT during loopback",
+    "electrical and metrological validity"
+  ]
+}

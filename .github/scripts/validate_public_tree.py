@@ -4,15 +4,18 @@
 from __future__ import annotations
 
 import json
+import hashlib
 import re
 import sys
+import zipfile
 from pathlib import Path
 
 import build_public_release_manifest as release_manifest
 
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
 MAX_PUBLIC_FILE_BYTES = 5 * 1024 * 1024
+MAX_EVIDENCE_ARCHIVE_BYTES = 40 * 1024 * 1024
 FORBIDDEN_SUFFIXES = {
     ".bit",
     ".bin",
@@ -68,6 +71,77 @@ class PublicTreeError(RuntimeError):
     """Raised on any public projection policy violation."""
 
 
+def sha256(path: Path) -> str:
+    digest = hashlib.sha256()
+    with path.open("rb") as source:
+        for chunk in iter(lambda: source.read(1024 * 1024), b""):
+            digest.update(chunk)
+    return digest.hexdigest().upper()
+
+
+def validate_evidence_assets(errors: list[str]) -> None:
+    evidence_manifest_path = (
+        ROOT / "evidence" / "manifests" / "EVIDENCE_RELEASE_MANIFEST.json"
+    )
+    corpus_manifest_path = (
+        ROOT / "evidence" / "manifests" / "CAPTURE_CORPUS_MANIFEST.json"
+    )
+    if not evidence_manifest_path.is_file() or not corpus_manifest_path.is_file():
+        errors.append("evidence corpus manifests are missing")
+        return
+
+    evidence = json.loads(evidence_manifest_path.read_text(encoding="utf-8"))
+    corpus = json.loads(corpus_manifest_path.read_text(encoding="utf-8"))
+    assets = evidence.get("assets", [])
+    if evidence.get("asset_count") != len(assets):
+        errors.append("evidence asset_count mismatch")
+    archive_dir = ROOT / "evidence" / "archives"
+    actual_names = {path.name for path in archive_dir.glob("*.zip")}
+    declared_names = {str(row.get("filename")) for row in assets}
+    if actual_names != declared_names:
+        errors.append("evidence archive set does not match evidence manifest")
+
+    for row in assets:
+        name = str(row.get("filename"))
+        path = archive_dir / name
+        if not path.is_file():
+            continue
+        if path.stat().st_size != int(row.get("size_bytes", -1)):
+            errors.append(f"evidence size mismatch: {name}")
+        if sha256(path) != str(row.get("sha256", "")).upper():
+            errors.append(f"evidence SHA-256 mismatch: {name}")
+        try:
+            with zipfile.ZipFile(path) as archive:
+                names = archive.namelist()
+        except (OSError, zipfile.BadZipFile) as exc:
+            errors.append(f"invalid evidence ZIP: {name}: {exc}")
+            continue
+        for member in names:
+            member_path = Path(member)
+            if member_path.is_absolute() or ".." in member_path.parts:
+                errors.append(f"unsafe ZIP member: {name}: {member}")
+        required_manifest = (
+            "U17_BINARY_PACKAGE_MANIFEST.json"
+            if row.get("kind") == "U17_BINARY_EVIDENCE"
+            else "CAPTURE_PACKAGE_MANIFEST.json"
+        )
+        if names.count(required_manifest) != 1:
+            errors.append(f"missing or duplicate package manifest: {name}")
+
+    packages = corpus.get("packages", [])
+    capture_names = {
+        str(row.get("filename"))
+        for row in assets
+        if row.get("kind") == "RAW_LOGIC_ANALYZER_CAPTURES"
+    }
+    if {str(row.get("filename")) for row in packages} != capture_names:
+        errors.append("capture package set does not match evidence assets")
+    if corpus.get("capture_count") != 397:
+        errors.append("unexpected complete capture count")
+    if corpus.get("logical_size_bytes") != 81734613436:
+        errors.append("unexpected complete capture logical size")
+
+
 def validate() -> dict[str, object]:
     release_manifest.check_manifest()
     manifest = json.loads(release_manifest.OUTPUT.read_text(encoding="utf-8"))
@@ -80,7 +154,18 @@ def validate() -> dict[str, object]:
             errors.append(f"forbidden directory: {relative.as_posix()}")
         if path.suffix.lower() in FORBIDDEN_SUFFIXES:
             errors.append(f"forbidden artifact: {relative.as_posix()}")
-        if path.stat().st_size > MAX_PUBLIC_FILE_BYTES:
+        is_evidence_archive = (
+            relative.parts[:2] == ("evidence", "archives")
+            and path.suffix.lower() == ".zip"
+        )
+        if path.suffix.lower() == ".zip" and not is_evidence_archive:
+            errors.append(f"archive outside evidence/archives: {relative.as_posix()}")
+        size_limit = (
+            MAX_EVIDENCE_ARCHIVE_BYTES
+            if is_evidence_archive
+            else MAX_PUBLIC_FILE_BYTES
+        )
+        if path.stat().st_size > size_limit:
             errors.append(f"oversized file: {relative.as_posix()}")
         if "_RU" in path.name.upper():
             errors.append(f"localized private filename: {relative.as_posix()}")
@@ -118,6 +203,8 @@ def validate() -> dict[str, object]:
                         f"missing markdown link: {relative.as_posix()} -> {target}"
                     )
 
+    validate_evidence_assets(errors)
+
     if errors:
         raise PublicTreeError("\n".join(errors))
 
@@ -126,6 +213,7 @@ def validate() -> dict[str, object]:
         "files": manifest["file_count"],
         "language": manifest["language"],
         "max_file_bytes": MAX_PUBLIC_FILE_BYTES,
+        "max_evidence_archive_bytes": MAX_EVIDENCE_ARCHIVE_BYTES,
         "live_hardware_authorization": False,
     }
 

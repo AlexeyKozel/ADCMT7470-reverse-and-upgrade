@@ -1,0 +1,55 @@
+{
+  "schema": "adcmt7470-public-evidence-release-v1",
+  "status": "HASH_VERIFIED",
+  "asset_count": 8,
+  "assets": [
+    {
+      "filename": "adcmt7470-raw-captures-v1-legacy-dsl.zip",
+      "kind": "RAW_LOGIC_ANALYZER_CAPTURES",
+      "size_bytes": 567498,
+      "sha256": "732E5B7DE0A3005297AD4B1DCB5DF1C35F1B0EC11001CBD2254425FC6F4E0683"
+    },
+    {
+      "filename": "adcmt7470-raw-captures-v1-live-2026-08-29.zip",
+      "kind": "RAW_LOGIC_ANALYZER_CAPTURES",
+      "size_bytes": 32421057,
+      "sha256": "0444D30612C667F7A74582B758A9B4F77172FF9049B934D3D7D7F8608978C0B6"
+    },
+    {
+      "filename": "adcmt7470-raw-captures-v1-live-2026-08-31.zip",
+      "kind": "RAW_LOGIC_ANALYZER_CAPTURES",
+      "size_bytes": 14712338,
+      "sha256": "902F2432CC5DE68ABCAFF1D3C2A5C428902E70B80A58E6E7EDB8BD1412EAF36A"
+    },
+    {
+      "filename": "adcmt7470-raw-captures-v1-supplemental-live-2026-08-29.zip",
+      "kind": "RAW_LOGIC_ANALYZER_CAPTURES",
+      "size_bytes": 7818532,
+      "sha256": "30FA6F4C8D75CEA9EF5E62B75C623F03A68D8A86185330A38612671FED5C1527"
+    },
+    {
+      "filename": "adcmt7470-raw-captures-v1-supplemental-live-2026-08-31.zip",
+      "kind": "RAW_LOGIC_ANALYZER_CAPTURES",
+      "size_bytes": 1631788,
+      "sha256": "026D3E3795946D886610318DECA23F4D254ABE8D3A2FB2848BFC749461AE1C06"
+    },
+    {
+      "filename": "adcmt7470-raw-captures-v1-supplemental-live-2026-09-01.zip",
+      "kind": "RAW_LOGIC_ANALYZER_CAPTURES",
+      "size_bytes": 17671594,
+      "sha256": "0E0ABF1BC7035DED9BD9890DF611AD393B2E654DCAE8FD742FF73B1846A926E7"
+    },
+    {
+      "filename": "adcmt7470-raw-captures-v1-supplemental-live-2026-09-02.zip",
+      "kind": "RAW_LOGIC_ANALYZER_CAPTURES",
+      "size_bytes": 29247622,
+      "sha256": "439EC18F166076A28CC618009AE9FB5168069F884D6AD9D9A47BF5F356956F7E"
+    },
+    {
+      "filename": "adcmt7470-u17-binary-evidence-v1.zip",
+      "kind": "U17_BINARY_EVIDENCE",
+      "size_bytes": 252769,
+      "sha256": "5BE1149456567160AFFBF9C53FDFF8A90AFA8A582BB403744AD93971448CC512"
+    }
+  ]
+}

@@ -1,0 +1,251 @@
+{
+  "schema": "adcmt7470-u17-mmio-result-read-census-v68",
+  "instrument": "ADCMT 7470 A01",
+  "status": "CONFIRMED eight aligned CPU-visible 32-bit reads; physical MMIO-to-ADDT identity and hardware side effects OPEN",
+  "scope": "OFFLINE_A01_U17_ONLY",
+  "source": {
+    "path": "derived/firmware/M29W400B_U17_ADC7470_A01_wordswap16.bin",
+    "sha256": "A3AFB8541B332B82BFD7213661A45C8D6816C2251DBF9915BBAEB64A30DD9F03",
+    "runtime_base": "0x100000",
+    "derivation": "wordswap16 source already provenance-pinned by project"
+  },
+  "mmio_register": "0x00400000",
+  "read_opcode": "01006B2000400000",
+  "read_count": 8,
+  "read_sites": [
+    {
+      "runtime": "0x1093A6",
+      "width_bits": 32,
+      "cpu_endian": "big",
+      "raw_opcode": "01006B2000400000",
+      "owner_range": "copy_to_caller_destination",
+      "minimal_role": "pointer-output raw u32 copy; only R0 low word is zeroed, upper ER0 remains residual"
+    },
+    {
+      "runtime": "0x1093DC",
+      "width_bits": 32,
+      "cpu_endian": "big",
+      "raw_opcode": "01006B2000400000",
+      "owner_range": "receive_variant_bit2",
+      "minimal_role": "pointer-output receive with u8[0x0040000A].bit2 control"
+    },
+    {
+      "runtime": "0x10951A",
+      "width_bits": 32,
+      "cpu_endian": "big",
+      "raw_opcode": "01006B2000400000",
+      "owner_range": "receive_variant_wait_retry",
+      "minimal_role": "waited/retried pointer-output receive"
+    },
+    {
+      "runtime": "0x109620",
+      "width_bits": 32,
+      "cpu_endian": "big",
+      "raw_opcode": "01006B2000400000",
+      "owner_range": "receive_variant_caller_timeout",
+      "minimal_role": "caller-timeout/poll pointer-output receive"
+    },
+    {
+      "runtime": "0x109C32",
+      "width_bits": 32,
+      "cpu_endian": "big",
+      "raw_opcode": "01006B2000400000",
+      "owner_range": "control_ccr_consumer",
+      "minimal_role": "full-long local is dead, but CPU-visible ER0[15:8] contributes to CCR"
+    },
+    {
+      "runtime": "0x109E0C",
+      "width_bits": 32,
+      "cpu_endian": "big",
+      "raw_opcode": "01006B2000400000",
+      "owner_range": "transaction_read_ack04",
+      "minimal_role": "local full-long dead in both known direct-caller paths; read side effect and indirect use OPEN"
+    },
+    {
+      "runtime": "0x143AA4",
+      "width_bits": 32,
+      "cpu_endian": "big",
+      "raw_opcode": "01006B2000400000",
+      "owner_range": "post_status_double_read_ack",
+      "minimal_role": "post-loop MMIO read 1; local dataflow dead; hardware side effect OPEN"
+    },
+    {
+      "runtime": "0x143AB2",
+      "width_bits": 32,
+      "cpu_endian": "big",
+      "raw_opcode": "01006B2000400000",
+      "owner_range": "post_status_double_read_ack",
+      "minimal_role": "post-loop MMIO read 2; local dataflow dead; hardware side effect OPEN; then ACK04"
+    }
+  ],
+  "bounded_function_ranges": {
+    "copy_to_caller_destination": {
+      "runtime_start": "0x10939A",
+      "runtime_end_exclusive": "0x1093C0",
+      "length": 38,
+      "sha256": "7643DD3CF7DC969717471F2BD684CB48EF50DA402CD467F3C29FCEC7BAE886C2",
+      "boundary_basis": "raw control-flow reconstruction; H8_FUNCTIONS.txt is not authoritative for this range"
+    },
+    "receive_variant_bit2": {
+      "runtime_start": "0x1093C0",
+      "runtime_end_exclusive": "0x10942C",
+      "length": 108,
+      "sha256": "99C3DD9BB8576FB82660B00A9AB5C0F682E30F3A73B5F170B74CC875A16C97D2",
+      "boundary_basis": "raw control-flow reconstruction; H8_FUNCTIONS.txt is not authoritative for this range"
+    },
+    "receive_variant_wait_retry": {
+      "runtime_start": "0x10942C",
+      "runtime_end_exclusive": "0x109570",
+      "length": 324,
+      "sha256": "0DB80AF915BC3D7E63BCCA223587C68291E412EACF8AF34AF565D65DD82C8818",
+      "boundary_basis": "raw control-flow reconstruction; H8_FUNCTIONS.txt is not authoritative for this range"
+    },
+    "receive_variant_caller_timeout": {
+      "runtime_start": "0x109570",
+      "runtime_end_exclusive": "0x109672",
+      "length": 258,
+      "sha256": "FE53931DB0A91A3C13CF309255D00690AA0790428FF81006C692A3C0F19A44B0",
+      "boundary_basis": "raw control-flow reconstruction; H8_FUNCTIONS.txt is not authoritative for this range"
+    },
+    "control_ccr_consumer": {
+      "runtime_start": "0x109BFC",
+      "runtime_end_exclusive": "0x109C60",
+      "length": 100,
+      "sha256": "7ACF6B0CAEDA04CA4BEC3308D8757A8D9ED43181CA857FF6903A36BA173F0800",
+      "boundary_basis": "raw control-flow reconstruction; H8_FUNCTIONS.txt is not authoritative for this range"
+    },
+    "transaction_read_ack04": {
+      "runtime_start": "0x109DD4",
+      "runtime_end_exclusive": "0x109E2C",
+      "length": 88,
+      "sha256": "3EC50BBFB5327BFE010F7EDA6C5726E73916065F0BE90205CF4C8955846D0FA1",
+      "boundary_basis": "raw control-flow reconstruction; H8_FUNCTIONS.txt is not authoritative for this range"
+    },
+    "post_status_double_read_ack": {
+      "runtime_start": "0x143A6C",
+      "runtime_end_exclusive": "0x143ADA",
+      "length": 110,
+      "sha256": "3293A4B7992A7579DFD71FDA67FEE411DBCFF41B8098DE41C7786CF7FAEFA114",
+      "boundary_basis": "raw control-flow reconstruction; H8_FUNCTIONS.txt is not authoritative for this range"
+    }
+  },
+  "raw_absolute_jsr_pattern_sites": {
+    "boundary": "byte-pattern census only; computed indirect callers and reachability remain OPEN",
+    "targets": {
+      "0x10939A": [
+        "0x11E954",
+        "0x11EB34",
+        "0x11EB5E",
+        "0x11EB7A"
+      ],
+      "0x1093C0": [
+        "0x11E8B2",
+        "0x11E8E0",
+        "0x11EA9C",
+        "0x11EAB4"
+      ],
+      "0x10942C": [
+        "0x11E98A",
+        "0x11EA0A",
+        "0x11EA38",
+        "0x11EF5C",
+        "0x11F288",
+        "0x120E7A",
+        "0x120E94",
+        "0x129F1A",
+        "0x129F76",
+        "0x1335E6",
+        "0x1392A6",
+        "0x1392D6"
+      ],
+      "0x109570": [
+        "0x1246F8",
+        "0x124792",
+        "0x1247BA"
+      ],
+      "0x109BFC": [
+        "0x11DD38",
+        "0x11DFD6",
+        "0x11E094",
+        "0x11E19A",
+        "0x11E328",
+        "0x11E492",
+        "0x11E4F2",
+        "0x11E59A",
+        "0x11E5FA",
+        "0x11E708",
+        "0x11E750",
+        "0x11EF38",
+        "0x11F27E",
+        "0x120E70",
+        "0x120E8A",
+        "0x1246E6",
+        "0x124780",
+        "0x129E6C",
+        "0x1335DC",
+        "0x13920E"
+      ],
+      "0x109DD4": [
+        "0x109C0E",
+        "0x14433A"
+      ],
+      "0x143A6C": [
+        "0x137F22",
+        "0x1387A2",
+        "0x139238",
+        "0x139304",
+        "0x1393EA",
+        "0x139584",
+        "0x139652",
+        "0x1396AE",
+        "0x1397AE",
+        "0x13A1BE",
+        "0x13A24C",
+        "0x143B8C"
+      ]
+    }
+  },
+  "classes": {
+    "pointer_output": [
+      "0x1093A6",
+      "0x1093DC",
+      "0x10951A",
+      "0x109620"
+    ],
+    "control_consumed": [
+      "0x109C32"
+    ],
+    "known_direct_caller_data_dead_read_ack": [
+      "0x109E0C"
+    ],
+    "post_loop_data_dead_mmio_reads": [
+      "0x143AA4",
+      "0x143AB2"
+    ]
+  },
+  "cursor_correction": {
+    "producer_cursor_variable": "u32[0x00201C94]",
+    "consumer_cursor_variable": "u32[0x00201C98]",
+    "initial_slot_address": "0x0020A000",
+    "short_callbacks": [
+      "0x11EB1A",
+      "0x11EB40"
+    ],
+    "semantics": "each callback independently reserves one old producer-cursor slot, advances cursor by four, then fills that slot; sequential invocation of both callbacks is not proven",
+    "capacity_wrap_and_dispatch_event": "OPEN"
+  },
+  "abi_boundaries": {
+    "0x10939A": "stores raw u32 to caller destination and sets R0=0; full ER0 upper word remains residual/unspecified",
+    "0x109DD4": "known direct callers destroy read-derived register residue; global void ABI and indirect-use absence are not proven"
+  },
+  "open_boundaries": [
+    "MMIO word to external ADDT byte/bit identity",
+    "physical producer, freshness and buffering semantics",
+    "meaning of receive variants and u8[0x0040000A].bit2",
+    "meaning of CCR field assembled by 0x109BFC",
+    "hardware side effect of 0x109E0C and the two 0x143Axx reads",
+    "computed indirect callers",
+    "queue capacity, bounds, wrap and producer dispatch event",
+    "low-address helper behavior absent from U17"
+  ]
+}

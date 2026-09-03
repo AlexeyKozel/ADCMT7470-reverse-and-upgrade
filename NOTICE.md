@@ -11,6 +11,8 @@ Vendor names and product names are used only for identification. This project
 is independent research and is not affiliated with or endorsed by ADC
 Corporation, Advantest, AMD, Xilinx, or Bitmain.
 
-Original firmware dumps, FPGA configuration data, vendor manuals, datasheets,
-raw instrument captures, and generated Vivado build trees are intentionally
-excluded from this public projection.
+The repository includes a raw U17 external-Flash dump, derived FPGA
+configuration data, and raw logic-analyzer captures for research,
+reproducibility, and independent inspection. No ownership of third-party
+firmware is claimed, and publication does not grant a license to it. Vendor
+manuals, datasheets, and generated Vivado build trees remain excluded.

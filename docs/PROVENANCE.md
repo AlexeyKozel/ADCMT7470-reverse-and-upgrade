@@ -4,8 +4,8 @@
 
 This repository is a curated English snapshot of the current state of a larger
 local research workspace. It has a new, clean Git history. The private
-canonical workspace remains the authority for raw acquisitions and detailed
-evidence records.
+canonical workspace remains the authority for detailed evidence records. Raw
+acquisition bytes published here are hash-bound copies of that authority.
 
 The projection is intentionally not a byte-for-byte mirror.
 
@@ -33,23 +33,25 @@ public documents and comments receive new public hashes.
 - portable C reference components and tests;
 - Python ABI and U1 compiler components;
 - selected PL ABI, isolated RTL primitives, testbenches, and runners;
-- a deterministic public-release manifest and validator.
+- all 397 preserved logic-analyzer acquisitions in hash-bound ZIP packages;
+- the raw U17 external-Flash dump, a byte-swapped analysis view, and the
+  extracted XCS30XL Express configuration payload;
+- current U17 static-analysis contracts and a deterministic public-release
+  manifest.
 
 ## Excluded material
 
-- original or transformed firmware dumps;
-- FPGA configuration streams and bitstreams;
 - vendor manuals, datasheets, and generated IP;
-- raw logic-analyzer captures and local hardware-session logs;
+- local hardware-session logs and orchestration transcripts;
 - board credentials, private network addresses, and absolute workstation paths;
-- Russian internal reports, project-management files, and hypotheses imported
-  from other instrument projects;
+- Russian language internal reports, project-management files, and hypotheses
+  imported from other instrument projects;
 - historical hypothesis files and standalone obsolete analysis versions;
 - Vivado build, cache, run, checkpoint, and generated simulation trees.
 
 Exclusion does not invalidate a claim by itself. Public machine contracts pin
-their source identities and disclose when the underlying raw evidence is not
-redistributed.
+their source identities. The evidence packages preserve source bytes while
+their public manifests omit private paths and operational session narrative.
 
 Current contracts may reject unsafe input or an invalid state as part of their
 runtime API. Such rejection paths are current implementation behavior, not
@@ -73,9 +75,9 @@ publication of an old research hypothesis.
 size and SHA-256. Regenerate or verify it with:
 
 ```powershell
-python -B tools/build_public_release_manifest.py --write
-python -B tools/build_public_release_manifest.py --check
-python -B tools/validate_public_tree.py
+python -B .github/scripts/build_public_release_manifest.py --write
+python -B .github/scripts/build_public_release_manifest.py --check
+python -B .github/scripts/validate_public_tree.py
 ```
 
 The validator rejects an unlisted file, hash or size drift, Cyrillic text,

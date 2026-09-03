@@ -1,0 +1,158 @@
+{
+  "schema": "adcmt7470-raw-capture-package-v1",
+  "status": "RAW_ACQUISITION_BYTES_UNMODIFIED_AND_SHA256_VERIFIED",
+  "instrument": "ADCMT 7470",
+  "package_id": "legacy-dsl",
+  "capture_count": 7,
+  "logical_size_bytes": 40770108,
+  "canonical_selection_source": {
+    "path": "derived/protocol/WIRE_TIMING_SOURCE_MANIFEST_V1.json",
+    "sha256": "61FEECB3A640F2E87D1D03522EA992411CE21FDB7E0B3013B233B2AFA9D7866B",
+    "content_digest": "AADCB62BF1C5832F3A9A367B048B33AEEB270C4595A0D3D1BA4BE494F2EB58E3"
+  },
+  "archive_tool": "bsdtar 3.8.8 - libarchive 3.8.8 zlib/1.2.13.1-motley liblzma/5.8.1 bz2lib/1.0.8 libzstd/1.5.7 cng/2.0 libb2/bundled ",
+  "captures": [
+    {
+      "capture_id": "100PLC_to_1PLC",
+      "context": "LIVE_OTHER",
+      "package_id": "legacy-dsl",
+      "archive_path": "experiments/logic_analyzer/100PLC-1PLC_switch.dsl",
+      "source_format": "dsl",
+      "size_bytes": 816100,
+      "sha256": "1B24804FC4500573ED9A8FA6368F94BAC8203459F0788754F4BFD9FB6282C275",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LEGACY_DSL",
+      "acquisition_status": "LEGACY_NO_TRANSACTION_STATUS"
+    },
+    {
+      "capture_id": "COLDSTART",
+      "context": "STARTUP_COLDSTART",
+      "package_id": "legacy-dsl",
+      "archive_path": "experiments/logic_analyzer/coldstart_10V_10PLC_AZ@50MHz.dsl",
+      "source_format": "dsl",
+      "size_bytes": 3511231,
+      "sha256": "EF3D76FA9B5B1ED6B8443BF75034ACA0ABF16772E1D96688436CEEDE08219491",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {
+        "SYS_RST": 5
+      },
+      "source_class": "LEGACY_DSL",
+      "acquisition_status": "LEGACY_NO_TRANSACTION_STATUS"
+    },
+    {
+      "capture_id": "DCV_NEGATIVE_OVERLOAD",
+      "context": "OVERLOAD",
+      "package_id": "legacy-dsl",
+      "archive_path": "experiments/logic_analyzer/10V_10PLC_negative_overload.dsl",
+      "source_format": "dsl",
+      "size_bytes": 139856,
+      "sha256": "00C01034712B3570CEA0BF8CAA9532D380BCE29127B8F9176F2830890E48E2E8",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LEGACY_DSL",
+      "acquisition_status": "LEGACY_NO_TRANSACTION_STATUS"
+    },
+    {
+      "capture_id": "DCV_POSITIVE_OVERLOAD",
+      "context": "OVERLOAD",
+      "package_id": "legacy-dsl",
+      "archive_path": "experiments/logic_analyzer/10V_10PLC_positive_overload.dsl",
+      "source_format": "dsl",
+      "size_bytes": 139871,
+      "sha256": "FEF7B59072239A4BCF4DC5B7F661A62D57D9D35A201E86B09E1F09A7AD5CD573",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LEGACY_DSL",
+      "acquisition_status": "LEGACY_NO_TRANSACTION_STATUS"
+    },
+    {
+      "capture_id": "INTCAL_DCV",
+      "context": "INTERNAL_CALIBRATION",
+      "package_id": "legacy-dsl",
+      "archive_path": "experiments/logic_analyzer/INTCAL-DCV.dsl",
+      "source_format": "dsl",
+      "size_bytes": 8026720,
+      "sha256": "B279F0170E04D7328D20400ADE79C782F2CE5960C527635EB424094BEA90C6ED",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LEGACY_DSL",
+      "acquisition_status": "LEGACY_NO_TRANSACTION_STATUS"
+    },
+    {
+      "capture_id": "INTCAL_OHM",
+      "context": "INTERNAL_CALIBRATION",
+      "package_id": "legacy-dsl",
+      "archive_path": "experiments/logic_analyzer/INTCAL-OHM.dsl",
+      "source_format": "dsl",
+      "size_bytes": 27582595,
+      "sha256": "EB2E0208F0622D5ABE9CF6C289AC40BEAA8C3004A1BD8D00ED322394EEB5D4DA",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LEGACY_DSL",
+      "acquisition_status": "LEGACY_NO_TRANSACTION_STATUS"
+    },
+    {
+      "capture_id": "INT_TEMP_LM35",
+      "context": "LM35_INTERNAL_MEASUREMENT",
+      "package_id": "legacy-dsl",
+      "archive_path": "experiments/logic_analyzer/INT_TEMP-LM35sensor_28.8_result.dsl",
+      "source_format": "dsl",
+      "size_bytes": 553735,
+      "sha256": "D094FB088618864F9996B091228992DCB7776F7E4B59F93412D612C00D164F67",
+      "sample_rate_hz": 50000000,
+      "channel_map": {
+        "ADDT": 0,
+        "STDT": 1,
+        "ADRST": 2,
+        "ADTRG": 3,
+        "CMDT": 4
+      },
+      "additional_channels": {},
+      "source_class": "LEGACY_DSL",
+      "acquisition_status": "LEGACY_NO_TRANSACTION_STATUS"
+    }
+  ]
+}

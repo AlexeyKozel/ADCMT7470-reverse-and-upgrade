@@ -9,7 +9,7 @@ import json
 from pathlib import Path
 
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
 OUTPUT = ROOT / "PUBLIC_RELEASE_MANIFEST.json"
 SKIP_DIRS = {".git", "__pycache__", ".pytest_cache"}
 SOURCE_COMMIT = "45731df97b75bc4997d97208d0d86dda1e4b6a32"
@@ -62,8 +62,8 @@ def build_document() -> dict[str, object]:
         },
         "scope": {
             "projection": "CURATED_PUBLIC_SNAPSHOT",
-            "raw_firmware_included": False,
-            "raw_logic_analyzer_captures_included": False,
+            "raw_firmware_included": True,
+            "raw_logic_analyzer_captures_included": True,
             "vendor_documents_included": False,
             "generated_vivado_trees_included": False,
             "historical_or_rejected_hypothesis_files_included": False,

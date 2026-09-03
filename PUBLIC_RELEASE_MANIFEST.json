@@ -1,5 +1,5 @@
 {
-  "file_count": 69,
+  "file_count": 99,
   "files": [
     {
       "path": ".gitattributes",
@@ -7,9 +7,19 @@
       "size_bytes": 19
     },
     {
+      "path": ".github/scripts/build_public_release_manifest.py",
+      "sha256": "E4620DE4CF4D0181CAB44265814B74DAEF5DB0417DEFFE4C8E1094D80056C446",
+      "size_bytes": 3521
+    },
+    {
+      "path": ".github/scripts/validate_public_tree.py",
+      "sha256": "4433FE3BACB4EF708410F53F782A7C780ECFD66F42D2315300A8B026D46D3AFF",
+      "size_bytes": 7940
+    },
+    {
       "path": ".github/workflows/verify.yml",
-      "sha256": "46A5131BC1923686120371C5DE3C9129675BD83997A1F84DD980E957D23384C7",
-      "size_bytes": 1092
+      "sha256": "CFF4EDCEEF2C531716F3F2DD5D7B1AD4DBDAAA2C7952657D22857188A1B8D36A",
+      "size_bytes": 1394
     },
     {
       "path": ".gitignore",
@@ -18,13 +28,13 @@
     },
     {
       "path": "NOTICE.md",
-      "sha256": "03ED5BDA433084F05ABC21CEE0792DFDD19675013D77A99CCE927CFB64B95AC7",
-      "size_bytes": 739
+      "sha256": "7C1B469889C63DEC3C719F8BB5AA73CA995C7EC9967DEBBDECC400610DDB675D",
+      "size_bytes": 901
     },
     {
       "path": "README.md",
-      "sha256": "5DCD9A71877F01B37D78158744A7D6908D1F240DDA794D0584A6556B26D5CA6C",
-      "size_bytes": 4914
+      "sha256": "299F914C3C85F497F0252D34F5A1DC023EBE0BFBB9BF292D94ED741E1A1B809A",
+      "size_bytes": 5504
     },
     {
       "path": "SECURITY.md",
@@ -43,13 +53,18 @@
     },
     {
       "path": "docs/PROJECT_STATUS.md",
-      "sha256": "94F17C2476CCF71EC0AB1FBBB1BB71CA5C2A2666DDB4E024320F6297FE2A4BEC",
-      "size_bytes": 4865
+      "sha256": "17346E69C8D15F0F8DF4AEB9E97849AC92201BFB3B1D68A29F8079929DA0B5EB",
+      "size_bytes": 5361
     },
     {
       "path": "docs/PROVENANCE.md",
-      "sha256": "F5FA87204229D1CE7FE223D6E1540939B610C1871B6837D5262349AC253EAEA6",
-      "size_bytes": 3648
+      "sha256": "BBAB0A5B0D363557AF2F368F5720EF73070FA3E3EB0511F290E8B7AC0670943E",
+      "size_bytes": 3945
+    },
+    {
+      "path": "docs/U17_FIRMWARE_ANALYSIS.md",
+      "sha256": "46D59C7FB9197B6712E14363B9C05C123E6795F12590312FB53486816E71965D",
+      "size_bytes": 6460
     },
     {
       "path": "docs/U1_MULTIPLEXER_UPGRADE_CANDIDATE.md",
@@ -57,9 +72,114 @@
       "size_bytes": 4548
     },
     {
+      "path": "evidence/README.md",
+      "sha256": "025D45597D9ED9D549DBA3234EDF4D422E9B7911784DF577A1F9DE5F0021099D",
+      "size_bytes": 4767
+    },
+    {
+      "path": "evidence/archives/adcmt7470-raw-captures-v1-legacy-dsl.zip",
+      "sha256": "732E5B7DE0A3005297AD4B1DCB5DF1C35F1B0EC11001CBD2254425FC6F4E0683",
+      "size_bytes": 567498
+    },
+    {
+      "path": "evidence/archives/adcmt7470-raw-captures-v1-live-2026-08-29.zip",
+      "sha256": "0444D30612C667F7A74582B758A9B4F77172FF9049B934D3D7D7F8608978C0B6",
+      "size_bytes": 32421057
+    },
+    {
+      "path": "evidence/archives/adcmt7470-raw-captures-v1-live-2026-08-31.zip",
+      "sha256": "902F2432CC5DE68ABCAFF1D3C2A5C428902E70B80A58E6E7EDB8BD1412EAF36A",
+      "size_bytes": 14712338
+    },
+    {
+      "path": "evidence/archives/adcmt7470-raw-captures-v1-supplemental-live-2026-08-29.zip",
+      "sha256": "30FA6F4C8D75CEA9EF5E62B75C623F03A68D8A86185330A38612671FED5C1527",
+      "size_bytes": 7818532
+    },
+    {
+      "path": "evidence/archives/adcmt7470-raw-captures-v1-supplemental-live-2026-08-31.zip",
+      "sha256": "026D3E3795946D886610318DECA23F4D254ABE8D3A2FB2848BFC749461AE1C06",
+      "size_bytes": 1631788
+    },
+    {
+      "path": "evidence/archives/adcmt7470-raw-captures-v1-supplemental-live-2026-09-01.zip",
+      "sha256": "0E0ABF1BC7035DED9BD9890DF611AD393B2E654DCAE8FD742FF73B1846A926E7",
+      "size_bytes": 17671594
+    },
+    {
+      "path": "evidence/archives/adcmt7470-raw-captures-v1-supplemental-live-2026-09-02.zip",
+      "sha256": "439EC18F166076A28CC618009AE9FB5168069F884D6AD9D9A47BF5F356956F7E",
+      "size_bytes": 29247622
+    },
+    {
+      "path": "evidence/archives/adcmt7470-u17-binary-evidence-v1.zip",
+      "sha256": "5BE1149456567160AFFBF9C53FDFF8A90AFA8A582BB403744AD93971448CC512",
+      "size_bytes": 252769
+    },
+    {
+      "path": "evidence/manifests/CAPTURE_CORPUS_MANIFEST.json",
+      "sha256": "C51ED189748D0703D4B672A01171EDF915AF42D00722CFEDC41F26B6C7A99FA5",
+      "size_bytes": 3198
+    },
+    {
+      "path": "evidence/manifests/EVIDENCE_RELEASE_MANIFEST.json",
+      "sha256": "D347F493E9DA68C5ABD9BE57C1CA51B6559CE8E07B8A5A06F97CEBAA147A6848",
+      "size_bytes": 2104
+    },
+    {
+      "path": "evidence/manifests/U17_BINARY_PACKAGE_MANIFEST.json",
+      "sha256": "B71052EB89694E6DCEE5A89FA9A4D635B6054506971321282A34071F3B3500BF",
+      "size_bytes": 1768
+    },
+    {
+      "path": "evidence/manifests/legacy-dsl.json",
+      "sha256": "41262E51D402523425DD551BC854C487AE73ED29B4F9BDA1D63CE8782F57EFE5",
+      "size_bytes": 5284
+    },
+    {
+      "path": "evidence/manifests/live-2026-08-29.json",
+      "sha256": "8C497EC9D790F1BFC52A56DE51D6B7CA8230B0CF39A2DAAA17C441AD19DEA1A9",
+      "size_bytes": 119370
+    },
+    {
+      "path": "evidence/manifests/live-2026-08-31.json",
+      "sha256": "D08A153F0D16F5719AF537ADBE631E24C1D5811339FE57D40EB475E407FF5CE1",
+      "size_bytes": 2324
+    },
+    {
+      "path": "evidence/manifests/supplemental-live-2026-08-29.json",
+      "sha256": "399C228D01753CB89209246AA8134C774238BD2AF1BF652BBB5F5092A5A5C3D2",
+      "size_bytes": 78908
+    },
+    {
+      "path": "evidence/manifests/supplemental-live-2026-08-31.json",
+      "sha256": "28647909C097B9EAADAE402F58882650D6D68762150240B080302920C310F577",
+      "size_bytes": 2455
+    },
+    {
+      "path": "evidence/manifests/supplemental-live-2026-09-01.json",
+      "sha256": "D12D05B37963058985FED2B017F659E543713633B57B69F06CE891F57B149420",
+      "size_bytes": 10090
+    },
+    {
+      "path": "evidence/manifests/supplemental-live-2026-09-02.json",
+      "sha256": "43D5B9D649366A1B0E32924876821A4033C5CEE640A3CE17C89D1985B9EABA65",
+      "size_bytes": 224274
+    },
+    {
       "path": "machine/ADDT_WORD_FORMAT_CONTRACT.json",
       "sha256": "3C3B91C5D87410EA653DB8FE407EDC699F4267DBCB9BC4BEF3073F8FE8430FB4",
       "size_bytes": 6419
+    },
+    {
+      "path": "machine/CMDT_KIND1_TRANSITION_CONTRACT.json",
+      "sha256": "EFE0E932EAF1B24A9420D7AAEFB344029B0F5281B1A64E42B252F2A242F2213B",
+      "size_bytes": 3357
+    },
+    {
+      "path": "machine/CONTROLLER_COLDSTART_ORACLE.json",
+      "sha256": "980192BA02E8D23016906A856B915354D4A6DD31EFFFCB5A2742F67FDF7E5D3A",
+      "size_bytes": 839149
     },
     {
       "path": "machine/CONTROL_BIT_STATE_MAP_2026_08_31.json",
@@ -78,8 +198,8 @@
     },
     {
       "path": "machine/README.md",
-      "sha256": "4F4A01E343D9E4CE83785C3112B2485DBD359B79E55208CF30D0C9E80ED4A7ED",
-      "size_bytes": 1155
+      "sha256": "D9427CE37B23EFEB5AD15690F7373F8BE299B50933B8665DD5112C2ECCF8D40E",
+      "size_bytes": 1834
     },
     {
       "path": "machine/RELAY_ACTUATION_CONTRACT_V1.json",
@@ -90,6 +210,21 @@
       "path": "machine/STDT_HIGH_MASK_POLICY.json",
       "sha256": "5B90709560903C940543D1E30B42E00AC0DF414A9922EDE185065FC63617CA32",
       "size_bytes": 6462
+    },
+    {
+      "path": "machine/U17_ANALOG_SELFTEST_CONTRACT_V68.json",
+      "sha256": "82A2291B583F227496EB229ED6B5D402E4B1E69E67210AA9DC9501F6B61F0D81",
+      "size_bytes": 12035
+    },
+    {
+      "path": "machine/U17_MMIO_RESULT_READ_CENSUS_V68.json",
+      "sha256": "A4C779C800FE79A15A8683917DCB50D5DA4854E9B87629807BFCE2C256467E73",
+      "size_bytes": 8524
+    },
+    {
+      "path": "machine/U17_SWITCH_COMMAND_CONTRACT_V69.json",
+      "sha256": "0ECAF21648D7BA64AE43DC760AD7468518D22ECD2AF864DD79712571B560E753",
+      "size_bytes": 14558
     },
     {
       "path": "machine/WIRE_TEST_VECTORS.json",
@@ -337,14 +472,29 @@
       "size_bytes": 33699
     },
     {
-      "path": "tools/build_public_release_manifest.py",
-      "sha256": "01F5BBAD2078A1EF2936E5538DD29F7729799242E89EB8DC755CB4F6A7C3CC88",
-      "size_bytes": 3523
+      "path": "tools/evidence/extract_cross_data_edges.py",
+      "sha256": "2C9134BC6A3743EC0CE8C686BD511730E9473A2284E8D4268858B2F048070910",
+      "size_bytes": 8045
     },
     {
-      "path": "tools/validate_public_tree.py",
-      "sha256": "1C2462DE025CBA6DAAAEB5B73FB4A4A96F3B011F564E58719D6D6CB15E8D3778",
-      "size_bytes": 4306
+      "path": "tools/evidence/extract_xcs30xl_express_bitstream.py",
+      "sha256": "2813C07A15CC3868FA62D73ADA468AA0CEBD224D18B88738CB985F20A4A5F7FC",
+      "size_bytes": 5477
+    },
+    {
+      "path": "tools/evidence/tests/test_extract_cross_data_edges.py",
+      "sha256": "31491F91CD63DCBF31A0ACCCDA3C60CDFE2AD5880AFD8A5A12100691227CF761",
+      "size_bytes": 3173
+    },
+    {
+      "path": "tools/evidence/tests/test_extract_xcs30xl_express_bitstream.py",
+      "sha256": "39D42485F671FD75B58FC26F409D629F9BF2C45F2A745294CA868AA90F4F01CB",
+      "size_bytes": 1693
+    },
+    {
+      "path": "tools/evidence/wordswap16.py",
+      "sha256": "BC5EF445127D5A452A4E1B3EEC8E825F16357EAB9AD041FBFAF74AAD579D747C",
+      "size_bytes": 1053
     }
   ],
   "language": "English",
@@ -354,8 +504,8 @@
     "historical_or_rejected_hypothesis_files_included": false,
     "live_hardware_authorization": false,
     "projection": "CURATED_PUBLIC_SNAPSHOT",
-    "raw_firmware_included": false,
-    "raw_logic_analyzer_captures_included": false,
+    "raw_firmware_included": true,
+    "raw_logic_analyzer_captures_included": true,
     "vendor_documents_included": false
   },
   "source_snapshot": {

@@ -1,0 +1,75 @@
+{
+  "schema": "adcmt7470-public-complete-raw-capture-corpus-v1",
+  "status": "HASH_VERIFIED_COMPLETE_CAPTURE_INVENTORY",
+  "instrument": "ADCMT 7470",
+  "capture_count": 397,
+  "logical_size_bytes": 81734613436,
+  "canonical_timing_capture_count": 179,
+  "supplemental_capture_count": 218,
+  "package_count": 7,
+  "packages": [
+    {
+      "package_id": "legacy-dsl",
+      "filename": "adcmt7470-raw-captures-v1-legacy-dsl.zip",
+      "capture_count": 7,
+      "logical_size_bytes": 40770108,
+      "archive_size_bytes": 567498,
+      "archive_sha256": "732E5B7DE0A3005297AD4B1DCB5DF1C35F1B0EC11001CBD2254425FC6F4E0683"
+    },
+    {
+      "package_id": "live-2026-08-29",
+      "filename": "adcmt7470-raw-captures-v1-live-2026-08-29.zip",
+      "capture_count": 170,
+      "logical_size_bytes": 32843792640,
+      "archive_size_bytes": 32421057,
+      "archive_sha256": "0444D30612C667F7A74582B758A9B4F77172FF9049B934D3D7D7F8608978C0B6"
+    },
+    {
+      "package_id": "live-2026-08-31",
+      "filename": "adcmt7470-raw-captures-v1-live-2026-08-31.zip",
+      "capture_count": 2,
+      "logical_size_bytes": 5000000512,
+      "archive_size_bytes": 14712338,
+      "archive_sha256": "902F2432CC5DE68ABCAFF1D3C2A5C428902E70B80A58E6E7EDB8BD1412EAF36A"
+    },
+    {
+      "package_id": "supplemental-live-2026-08-29",
+      "filename": "adcmt7470-raw-captures-v1-supplemental-live-2026-08-29.zip",
+      "capture_count": 56,
+      "logical_size_bytes": 7993764480,
+      "archive_size_bytes": 7818532,
+      "archive_sha256": "30FA6F4C8D75CEA9EF5E62B75C623F03A68D8A86185330A38612671FED5C1527"
+    },
+    {
+      "package_id": "supplemental-live-2026-08-31",
+      "filename": "adcmt7470-raw-captures-v1-supplemental-live-2026-08-31.zip",
+      "capture_count": 1,
+      "logical_size_bytes": 1500000256,
+      "archive_size_bytes": 1631788,
+      "archive_sha256": "026D3E3795946D886610318DECA23F4D254ABE8D3A2FB2848BFC749461AE1C06"
+    },
+    {
+      "package_id": "supplemental-live-2026-09-01",
+      "filename": "adcmt7470-raw-captures-v1-supplemental-live-2026-09-01.zip",
+      "capture_count": 7,
+      "logical_size_bytes": 4562501120,
+      "archive_size_bytes": 17671594,
+      "archive_sha256": "0E0ABF1BC7035DED9BD9890DF611AD393B2E654DCAE8FD742FF73B1846A926E7"
+    },
+    {
+      "package_id": "supplemental-live-2026-09-02",
+      "filename": "adcmt7470-raw-captures-v1-supplemental-live-2026-09-02.zip",
+      "capture_count": 154,
+      "logical_size_bytes": 29793784320,
+      "archive_size_bytes": 29247622,
+      "archive_sha256": "439EC18F166076A28CC618009AE9FB5168069F884D6AD9D9A47BF5F356956F7E"
+    }
+  ],
+  "evidence_boundary": "Canonical timing membership and supplemental acquisition preservation are distinct. Supplemental inclusion does not confirm semantics or acquisition fitness.",
+  "verification": {
+    "all_source_hashes_recomputed": true,
+    "all_source_hashes_match_available_metadata_or_timing_manifest": true,
+    "raw_bytes_modified": false,
+    "archive_tool": "bsdtar 3.8.8 - libarchive 3.8.8 zlib/1.2.13.1-motley liblzma/5.8.1 bz2lib/1.0.8 libzstd/1.5.7 cng/2.0 libb2/bundled "
+  }
+}

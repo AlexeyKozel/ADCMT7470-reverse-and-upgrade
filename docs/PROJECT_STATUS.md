@@ -1,5 +1,11 @@
 # Project Status
 
+For subsequent research see [A01 execution](A01_EXECUTION.md),
+[startup traces](STARTUP_AND_CALIBRATION.md) and
+[analogue measurements](ANALOG_CHARACTERIZATION.md).
+
+## Historical baseline
+
 Snapshot date: 2026-09-03
 Internal evidence snapshot: `45731df97b75bc4997d97208d0d86dda1e4b6a32`
 Controller manifest v82 SHA-256:

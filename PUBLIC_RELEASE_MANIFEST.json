@@ -1,5 +1,5 @@
 {
-  "file_count": 99,
+  "file_count": 105,
   "files": [
     {
       "path": ".gitattributes",
@@ -33,13 +33,23 @@
     },
     {
       "path": "README.md",
-      "sha256": "299F914C3C85F497F0252D34F5A1DC023EBE0BFBB9BF292D94ED741E1A1B809A",
-      "size_bytes": 5504
+      "sha256": "F635C4309821DF18A1BF733EB121020A18DCF737D2D03B07702D828C71D0AF76",
+      "size_bytes": 6124
     },
     {
       "path": "SECURITY.md",
       "sha256": "DC343809487BA585D5AC7B9C3315852CCF2DFE512ABE2EB02A95737F5B4845C2",
       "size_bytes": 915
+    },
+    {
+      "path": "docs/A01_EXECUTION.md",
+      "sha256": "7195248B4D21C98310CCA3CF0575C4550F7B25714AEFB6195E50E4687A3D4184",
+      "size_bytes": 4440
+    },
+    {
+      "path": "docs/ANALOG_CHARACTERIZATION.md",
+      "sha256": "738A9BDEBAF5F26711C01ED18AC7F31B2E2B1E649A9B86DE2704FB34F034DE3F",
+      "size_bytes": 6714
     },
     {
       "path": "docs/FIVE_WIRE_INTERFACE.md",
@@ -53,23 +63,33 @@
     },
     {
       "path": "docs/PROJECT_STATUS.md",
-      "sha256": "17346E69C8D15F0F8DF4AEB9E97849AC92201BFB3B1D68A29F8079929DA0B5EB",
-      "size_bytes": 5361
+      "sha256": "B5A0909C60875F4668A1E4FFC94D108F4CC4D2A04447A18610A22C29E80D8181",
+      "size_bytes": 5551
     },
     {
       "path": "docs/PROVENANCE.md",
-      "sha256": "BBAB0A5B0D363557AF2F368F5720EF73070FA3E3EB0511F290E8B7AC0670943E",
-      "size_bytes": 3945
+      "sha256": "57A657AB4480DE389AECB8B25FC2FF3B4F0A414210D044C60B907281AF011692",
+      "size_bytes": 4725
+    },
+    {
+      "path": "docs/STARTUP_AND_CALIBRATION.md",
+      "sha256": "EEECBDCA8B82751F47903E1C9D4A627DC7C966C983A046E82A38827B4035A3B2",
+      "size_bytes": 2939
     },
     {
       "path": "docs/U17_FIRMWARE_ANALYSIS.md",
-      "sha256": "46D59C7FB9197B6712E14363B9C05C123E6795F12590312FB53486816E71965D",
-      "size_bytes": 6460
+      "sha256": "C6B427CA95127942CD5CAC9F9B68DEE0FA8C934CADBB9A48B133CDCF305B7CB7",
+      "size_bytes": 6543
     },
     {
       "path": "docs/U1_MULTIPLEXER_UPGRADE_CANDIDATE.md",
       "sha256": "4DD00EBEA4ACA8CF30EE5237E41295E94A7D89AECBDEBF99C2FE1685E3FB3F9B",
       "size_bytes": 4548
+    },
+    {
+      "path": "evidence/ANALOG_OBSERVATIONS.json",
+      "sha256": "0AE8A88199BA0435B514DA40F486EA085E9E7093DC8F136AF27B39460E725D1B",
+      "size_bytes": 147027
     },
     {
       "path": "evidence/README.md",
@@ -165,6 +185,11 @@
       "path": "evidence/manifests/supplemental-live-2026-09-02.json",
       "sha256": "EEC6E621E64C15D1015EFBC33EA9495B0E91A3527770D1F60BAF3D9D1B56C9AD",
       "size_bytes": 217954
+    },
+    {
+      "path": "machine/A01_CALIBRATION_MAP.json",
+      "sha256": "7853A25C11CBEA5DE26301D151EAC7D0AE4DFC935FF168FAD4249FFF6E765520",
+      "size_bytes": 21255
     },
     {
       "path": "machine/ADDT_WORD_FORMAT_CONTRACT.json",
@@ -470,6 +495,11 @@
       "path": "src/pl/sim/tb_afe_submission_slot.sv",
       "sha256": "76AE5247B3890C3F0DFB69199B228306CEEE13544CBFB308E8E75FDF6548F920",
       "size_bytes": 33699
+    },
+    {
+      "path": "tools/evidence/check_research.py",
+      "sha256": "99F8055DDB4D5C8E2F00A9CC16A1E10F54AFE9014077B883E3736C1BC72FCF4C",
+      "size_bytes": 4892
     },
     {
       "path": "tools/evidence/extract_cross_data_edges.py",

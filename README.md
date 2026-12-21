@@ -3,6 +3,19 @@
 Evidence-bound reverse engineering of the ADCMT 7470 digital-to-analog control
 boundary, with an experimental replacement-controller path.
 
+## Research update
+
+- [A01 execution](docs/A01_EXECUTION.md) follows the error dispatcher,
+  calibration records and normal voltage transform.
+- [Startup and calibration](docs/STARTUP_AND_CALIBRATION.md) compares
+  command sequences with four original logic analyser recordings.
+- [Analogue characterisation](docs/ANALOG_CHARACTERIZATION.md) covers
+  current settling, relay isolation, resistance transfer and ADC spread.
+
+Run `python -B tools/evidence/check_research.py` with Python 3.10 or
+later. It reads local evidence only. See [provenance](docs/PROVENANCE.md)
+for the scope of the update.
+
 ## Purpose
 
 This project reconstructs the observable interface between the original
@@ -49,7 +62,7 @@ The complete logic-analyzer acquisition inventory and the U17 binary evidence
 package are documented in [Evidence Corpus](evidence/README.md). Current U17
 static findings are summarized in [U17 Firmware Analysis](docs/U17_FIRMWARE_ANALYSIS.md).
 
-## Current controller and PL status
+## Historical controller and PL status (September snapshot)
 
 The AFE PL v2 tree is an offline design and verification scaffold. It contains
 ABI, ownership, integrity, raw-ring, first-fault, and output-guard primitives,

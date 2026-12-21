@@ -9,6 +9,21 @@ acquisition bytes published here are hash-bound copies of that authority.
 
 The projection is intentionally not a byte-for-byte mirror.
 
+## Research supplement
+
+The review covers 74 commits after the baseline below, ending at
+`ecb825b830faea8be10301ee679fc8414e1ae9c6`. The update extracts
+instrument research only. It preserves the original snapshot identifiers
+in the manifest. File hashes cover the combined public tree.
+
+The [A01 map](../machine/A01_CALIBRATION_MAP.json) records addresses,
+formulas and record digests. The [bench extracts](../evidence/ANALOG_OBSERVATIONS.json)
+contain selected observations and hashes of laboratory sources.
+The [offline checker](../tools/evidence/check_research.py) reproduces
+selected results from public files. It does not reconstruct private
+acquisition logs. The [trace comparison](STARTUP_AND_CALIBRATION.md)
+also includes a later reanalysis of earlier stock recordings.
+
 ## Source snapshot
 
 | Item | Identity |

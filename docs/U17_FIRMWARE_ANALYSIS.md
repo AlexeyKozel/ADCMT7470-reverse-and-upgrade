@@ -97,9 +97,10 @@ The descriptor table uses 28-byte records, with the string pointer at offset
 | `0x15B2F8` | `0x00D4` (212) | `ADTRG line error` | `CONFIRMED` table data |
 | `0x15B314` | `0x00D5` (213) | `ADRST line error` | `CONFIRMED` table data |
 
-The direct dispatcher edge from each routine to its descriptor is still
-`OPEN`. Internal return `0x0063` must not be equated directly with any user
-error code without that missing edge.
+The [dispatcher analysis](A01_EXECUTION.md) resolves the exact 0063
+failure path through the selector field. The aggregate startup call
+selects 0x0A. Error 210 belongs to 0x09. A missing ADDT in ordinary
+operation still has no established mapping to a displayed error.
 
 ## Command construction and failure semantics
 

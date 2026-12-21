@@ -3,6 +3,8 @@
 Evidence-bound reverse engineering of the ADCMT 7470 digital-to-analog control
 boundary, with an experimental replacement-controller path.
 
+> **Active development** — The replacement controller implementation has moved to [ADCMT7470-alternative-controller](https://github.com/AlexeyKozel/ADCMT7470-alternative-controller).
+
 ## Research update
 
 - [A01 execution](docs/A01_EXECUTION.md) follows the error dispatcher,
